@@ -1,0 +1,37 @@
+{
+ "arquivo": "base-m.html",
+ "marca": "Advocacia Gustavo Molonha",
+ "pessoa": "Gustavo Molonha",
+ "titulo": "Dr.",
+ "pessoa_curta": "Gustavo Molonha",
+ "vcard_nome": "Molonha%3BGustavo",
+ "vcf": "Advocacia-Gustavo-Molonha.vcf",
+ "arquivos": {
+  "og-advocacia-gustavo-molonha.jpg": "og-{slug}.jpg"
+ },
+ "dominio": "gustavomolonha.adv.br",
+ "iniciais": "GM",
+ "alt_marca": "Marca do advogado",
+ "alt_foto": "Foto do advogado",
+ "rua_longa": "Avenida São Paulo",
+ "rua_curta": "Av. São Paulo",
+ "numero": "275",
+ "bairro": "[bairro]",
+ "cep": "86320-000",
+ "tel": "43998495705",
+ "cidade": "Congonhinhas",
+ "uf": "PR",
+ "estado": "Paraná",
+ "regiao": "Norte Pioneiro",
+ "vizinhas": [
+  "Santo Antônio do Paraíso",
+  "Cornélio Procópio",
+  "Nova Fátima",
+  "São Jerônimo da Serra"
+ ],
+ "extras": [
+  "Nova Santa Bárbara",
+  "Sapopema",
+  "Santa Cecília do Pavão"
+ ]
+}

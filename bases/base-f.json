@@ -1,0 +1,37 @@
+{
+ "arquivo": "base-f.html",
+ "marca": "Loreci Helena Bortolin Advocacia",
+ "pessoa": "Loreci Helena Bortolin",
+ "titulo": "Dra.",
+ "pessoa_curta": "Loreci Bortolin",
+ "vcard_nome": "Bortolin%3BLoreci%20Helena",
+ "vcf": "Loreci-Helena-Bortolin-Advocacia.vcf",
+ "arquivos": {
+  "og-loreci-helena-bortolin-advocacia.jpg": "og-{slug}.jpg"
+ },
+ "dominio": "lorecibortolin.adv.br",
+ "iniciais": "LB",
+ "alt_marca": "Marca da advogada",
+ "alt_foto": "Foto da advogada",
+ "rua_longa": "Rua Marechal Deodoro",
+ "rua_curta": "R. Mal. Deodoro",
+ "numero": "[número]",
+ "bairro": "Centro",
+ "cep": "96400-400",
+ "tel": "53999723029",
+ "cidade": "Bagé",
+ "uf": "RS",
+ "estado": "Rio Grande do Sul",
+ "regiao": null,
+ "vizinhas": [
+  "Candiota",
+  "Dom Pedrito",
+  "Hulha Negra",
+  "Lavras do Sul"
+ ],
+ "extras": [
+  "Caçapava do Sul",
+  "Aceguá",
+  "Pinheiro Machado"
+ ]
+}
