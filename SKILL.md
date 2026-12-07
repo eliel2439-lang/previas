@@ -32,6 +32,23 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
    - se der OK, fazer commit e push de rodada.json.
 5. Identidade de commit: user.name "eliel2439-lang", user.email "eliel2439-lang@users.noreply.github.com".
 
+## Ordem rápida (sempre em lote, nunca um cliente do começo ao fim)
+O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passos soltos. Por isso:
+1. **Varrer primeiro, sem montar:** passar em todos os WhatsApps anotando cada liberação (telefone, nome do WhatsApp) e salvando a foto de perfil (zoom).
+2. **Painel de todos numa chamada só** (aba do painel já logada):
+   `const r={}; for (const q of ['997019557','999563848']) r[q]=await (await fetch('/api/data?mode=search_contacts&q='+q+'&seg=advogado',{credentials:'same-origin'})).json(); JSON.stringify(r)`
+3. **Google só quando o nome do painel não diz a área** (ex.: "Advogado Previdenciarista" já diz). Uma busca por cliente.
+4. **Ficha sem digitar:** `python3 cliente.py '<item do painel>' --foto <foto> --desc "<descrição do Google>" --origem "WhatsApp N"`.
+   - Ele tira marca, pessoa, gênero, área, endereço, slug e o modo sem endereço.
+   - Linhas `CONFIRA` pedem uma olhada (gênero pelo nome, pessoa ou escritório); corrigir com `--genero`, `--pessoa`, `--curta`, `--marca`, `--escritorio`, `--modelo`.
+5. **Montar e publicar todos de uma vez:** `python3 lote.py /home/claude/clientes/a.json b.json ...`
+   - Monta em paralelo, confere, testa, registra e faz um push só. Linha `ERRO` = não enviar aquele cliente.
+6. **Enquanto o GitHub publica (~1 min):** já abrir a primeira conversa. Conferir cada link numa aba só (navegar de um para o outro).
+7. **Enviar com um passo por mensagem:** no mesmo `browser_batch`, um `javascript_tool` que **para tudo** se a conversa estiver errada, e só depois o Enter:
+   `const h=document.querySelector('#main header').innerText, f=document.querySelector('#main footer').innerText; if(!h.includes('9956-3848') || !f.includes('lucas-canabarro')) throw new Error('conversa errada'); 'ok'`
+8. **Grupo Gustavo no fim:** todos os números da rodada de uma vez (o WA7 tem o grupo).
+9. **Aba do WhatsApp:** usar a que já está no grupo de abas. Abrir aba nova custa 30 a 60 s por navegador (e tira o WhatsApp da aba do Eliel, que passa a mostrar "Usar nesta janela").
+
 ## 2. Passar nos WhatsApps
 - `list_connected_browsers` mostra os navegadores (um por WhatsApp). Passar em todos, um de cada vez, com `select_browser`.
 - Se um navegador não responder, anotar no resumo e seguir para o próximo.
@@ -152,6 +169,16 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 2. Enviar só o número do cliente, como aparece no topo da conversa dele (ex.: +55 31 99951-1172). Sem texto e sem link.
 3. Se o grupo não existir nesse WhatsApp, postar o número pelo WhatsApp de outro navegador que tenha o grupo "Gustavo" (procurar "Gustavo" na busca de cada um até achar) e anotar no resumo por qual foi.
 
+## Rafisa (clientes dos vendedores)
+- O grupo "Rafisa" fica no **WA7** (o WhatsApp Business que também tem o grupo Gustavo).
+- Lá o Guilherme e o Luiz Guilherme postam o print do contato de cada cliente que pediu site. Cada print = um cliente.
+- Para cada print:
+  1. Número: o do print.
+  2. Foto: na aba do WA7, navegar para `https://web.whatsapp.com/send?phone=55DDNNNNNNNNN`. Abre a conversa com o número sem enviar nada; nunca digitar nada nela. Clicar no topo, depois na foto, zoom (scale 1, save_to_disk), Esc.
+  3. Painel, `cliente.py` com `--origem "Rafisa (Guilherme)"` e `lote.py`, como na ordem rápida.
+  4. Responder **no grupo Rafisa**: clique direito no print do cliente, "Responder", digitar **só o link**. Antes do Enter, o `javascript_tool` confere: o topo é "Rafisa", a caixa tem o slug e o número de quem postou o print.
+- Não vai a mensagem padrão, não vai nada direto ao cliente, não entra na lista "Site enviado" nem no grupo Gustavo. Quem encaminha ao cliente é o vendedor.
+
 ## 4. Fim da rodada
 1. `python3 /home/claude/kit/registro.py solta`, depois commit e push de rodada.json.
 2. Fechar as abas que a rodada abriu, menos o WhatsApp. Voltar o filtro da lista de conversas para "Tudo".
@@ -168,6 +195,9 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
   - `finaliza.py` faz fotos ou iniciais, cartão, prévia e zip;
   - `teste.js` abre todas as páginas;
   - `registro.py` cuida da trava e dos enviados;
+  - `cliente.py` faz a ficha do cliente a partir do resultado do painel;
+  - `lote.py` monta, confere, testa e publica vários clientes de uma vez;
+  - `semendereco.py` tira cidade e endereço (cliente sem endereço);
   - `prepara.sh` instala o necessário.
 - **Modelos:**
   - `bases/` tem o modelo geral (base-m masculino, base-f feminino) e o perfil dos modelos por área (base-area.json);

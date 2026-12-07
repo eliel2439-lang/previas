@@ -71,6 +71,17 @@ L = r'A-Za-zÀ-ÿ'
 rx = re.compile('|'.join(f'(?:(?<=%[0-9A-Fa-f]{{2}})|(?<![{L}])){re.escape(k)}(?![{L.lower()}])' if k[:1].isalpha() else re.escape(k) for k in keys))
 s, n = rx.subn(lambda m: D[m.group(0)], s)
 print('trocas', n)
+# rotas com cidade de duas palavras: "advocacia-em-santa maria" -> "advocacia-em-santa-maria"
+# (a cidade de uma palavra da base tem a mesma forma em rota e em texto sem acento; a troca do texto entra nas rotas com espaco)
+for x in [C['cidade']] + VIZ + EXTRA:
+    if ' ' in norm(x): s = s.replace('-' + norm(x), '-' + slug(x))
+# idem nos nomes de classe do CSS e do JavaScript (ex.: class 'maua-h' -> 'santa maria-h'): no codigo vale a forma com hifen
+def _cod(t):
+    for x in [C['cidade']] + VIZ + EXTRA:
+        if ' ' in norm(x): t = t.replace(norm(x), slug(x))
+    return t
+_p = re.split(r'(<style[^>]*>.*?</style>|<script(?![^>]*(?:id="dados"|application/ld\+json|id="cr-geo"))[^>]*>.*?</script>)', s, flags=re.S)
+s = ''.join(_cod(p) if i % 2 else p for i, p in enumerate(_p))
 # texto de busca das perguntas (data-x, minusculo e sem acento): o modelo traz a rua escrita de outro jeito ("rua clarisse ... bedesch, 207, sala 01")
 nuc = norm(B['rua_longa']).split(' ', 1)[1][:-2]
 s = re.sub(r'(?:rua|avenida|av\.?)\s+%s[a-z]*(,\s*%s)?' % (re.escape(nuc), re.escape(norm(B['numero']))),
