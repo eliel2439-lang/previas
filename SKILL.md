@@ -33,21 +33,49 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 5. Identidade de commit: user.name "eliel2439-lang", user.email "eliel2439-lang@users.noreply.github.com".
 
 ## Ordem rápida (sempre em lote, nunca um cliente do começo ao fim)
-O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passos soltos. Por isso:
-1. **Varrer primeiro, sem montar:** passar em todos os WhatsApps anotando cada liberação (telefone, nome do WhatsApp) e salvando a foto de perfil (zoom).
-2. **Painel de todos numa chamada só** (aba do painel já logada):
+O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passos soltos. Meta: 5 clientes em 5 WhatsApps em uns 12 a 15 min.
+Os scripts `.js` do kit são colados inteiros no `javascript_tool` (ler o arquivo e passar o texto). Se um deles der erro ou devolver algo estranho, fazer aquele passo do jeito manual das seções 2 e 3.
+
+### Passo 1. Varrer cada WhatsApp (2 chamadas por WhatsApp, mais 1 por cliente)
+1. `select_browser`, `tabs_context_mcp` e usar a aba do WhatsApp que já está no grupo de abas (abrir aba nova custa 30 a 60 s e tira o WhatsApp da aba do Eliel).
+2. Colar `varre.js`. Ele devolve:
+   - `status: "recarregando"` ou `"carregando"`: esperar uns 30 s e rodar de novo;
+   - `aceites`: quem liberou, já com número, marca (tirada da mensagem do Eliel), `ja_enviado`, `tem_pedido` e as últimas mensagens;
+   - `outras`: as não lidas que não são liberação (vão para o resumo, sem resposta).
+3. Olhar cada aceite: só vale se `tem_pedido` for true, `ja_enviado` false e `conversa_certa` true. Confirmar também com `registro.py checa`.
+4. Foto de cada aceite, num `browser_batch` só: abrir a conversa (busca pelo número e clique no resultado), colar `foto.js`; se ele devolver "foto aberta", `zoom` 448,94,1088,734 (scale 1, save_to_disk) e `key` Escape. "sem foto" = iniciais.
+   - Não apertar Esc antes de a foto abrir: Esc fecha a conversa.
+5. Ir para o próximo WhatsApp.
+
+### Passo 2. Dados e fichas, logo depois da varredura
+1. **Painel de todos numa chamada só** (aba do painel já logada; o navegador do WA7 tem):
    `const r={}; for (const q of ['997019557','999563848']) r[q]=await (await fetch('/api/data?mode=search_contacts&q='+q+'&seg=advogado',{credentials:'same-origin'})).json(); JSON.stringify(r)`
-3. **Google só quando o nome do painel não diz a área** (ex.: "Advogado Previdenciarista" já diz). Uma busca por cliente.
-4. **Ficha sem digitar:** `python3 cliente.py '<item do painel>' --foto <foto> --desc "<descrição do Google>" --origem "WhatsApp N"`.
-   - Ele tira marca, pessoa, gênero, área, endereço, slug e o modo sem endereço.
+2. **Google só quando o nome do painel não diz a área.** Usar a marca que o `varre.js` devolveu, mais o endereço e o telefone. Uma busca por cliente. A descrição pode trazer a OAB (`"oab"` no JSON).
+3. **Ficha sem digitar:** `python3 cliente.py '<item do painel>' --foto <foto> --desc "<descrição do Google>" --origem "WhatsApp N"` (um comando por cliente, todos no mesmo Bash).
    - Linhas `CONFIRA` pedem uma olhada (gênero pelo nome, pessoa ou escritório); corrigir com `--genero`, `--pessoa`, `--curta`, `--marca`, `--escritorio`, `--modelo`.
-5. **Montar e publicar todos de uma vez:** `python3 lote.py /home/claude/clientes/a.json b.json ...`
-   - Monta em paralelo, confere, testa, registra e faz um push só. Linha `ERRO` = não enviar aquele cliente.
-6. **Enquanto o GitHub publica (~1 min):** já abrir a primeira conversa. Conferir cada link numa aba só (navegar de um para o outro).
-7. **Enviar com um passo por mensagem:** no mesmo `browser_batch`, um `javascript_tool` que **para tudo** se a conversa estiver errada, e só depois o Enter:
-   `const h=document.querySelector('#main header').innerText, f=document.querySelector('#main footer').innerText; if(!h.includes('9956-3848') || !f.includes('lucas-canabarro')) throw new Error('conversa errada'); 'ok'`
-8. **Grupo Gustavo no fim:** todos os números da rodada de uma vez (o WA7 tem o grupo).
-9. **Aba do WhatsApp:** usar a que já está no grupo de abas. Abrir aba nova custa 30 a 60 s por navegador (e tira o WhatsApp da aba do Eliel, que passa a mostrar "Usar nesta janela").
+
+### Passo 3. Montar por trás e já ir enviando
+1. Rodar `python3 lote.py /home/claude/clientes/a.json b.json ...` **em segundo plano** (Bash com `run_in_background`). Ele monta até 5 em paralelo, confere, testa, registra e faz um push só (uns 40 a 80 s). Pode rodar mais de um lote ao mesmo tempo: a publicação tem trava.
+2. **Enquanto ele roda:** postar os números no grupo Gustavo (todos de uma vez, no WA7) e ir para o WhatsApp do primeiro cliente.
+3. Quando o lote terminar (a notificação chega sozinha): linha `ERRO` = não enviar aquele cliente.
+4. **Conferir os links pela aba do painel**, numa chamada só (ela espera até ~35 s; se der "ainda não", rodar de novo). A aba do WhatsApp bloqueia esse teste.
+   `const ok=async(s,n)=>{for(let i=0;i<12;i++){try{const r=await fetch('https://eliel2439-lang.github.io/previas/'+s+'/?t='+Date.now(),{cache:'no-store'});if(r.ok&&(await r.text()).includes(n))return s+': no ar'}catch(e){} await new Promise(x=>setTimeout(x,3000))}return s+': ainda não'}; (await Promise.all([ok('<slug>','<nome>')])).join(' | ')`
+
+### Passo 4. Enviar: um `browser_batch` por cliente
+Na ordem, no mesmo `browser_batch` (troque NUM pelo fim do número, ex. 9999-4345, e SLUG pelo slug):
+1. `left_click` na busca (300,86), `type` NUM, `wait` 2.
+2. `javascript_tool`: `const r=[...document.querySelectorAll('#pane-side [role="row"]')].find(x=>x.innerText.includes('NUM')); if(!r) throw new Error('conversa nao achada'); const c=r.querySelector('[role="gridcell"]')||r; ['mousedown','mouseup','click'].forEach(t=>c.dispatchEvent(new MouseEvent(t,{bubbles:true,cancelable:true,view:window}))); 'ok'`
+3. `wait` 2, `left_click` na caixa de mensagem (1000,732).
+4. `type` o parágrafo 1, `key` "shift+Enter shift+Enter", `type` o parágrafo 2 (texto na seção F).
+5. `javascript_tool` (trava se estiver errado): `const h=document.querySelector('#main header').innerText, f=document.querySelector('#main footer').innerText; if(!h.includes('NUM') || !f.startsWith('Segue o seu site')) throw new Error('conversa errada'); 'ok'`
+6. `key` Return, `wait` 1, `type` o link, `wait` 3.
+7. `javascript_tool`: `const h=document.querySelector('#main header').innerText, f=document.querySelector('#main footer').innerText; if(!h.includes('NUM') || !f.includes('SLUG')) throw new Error('conversa errada'); 'ok'`
+8. `key` Return, `wait` 2, `left_click` no X da busca (477,86), `wait` 1.
+9. `javascript_tool` com `lista.js` (trocando NUM): "ok" ou "ja estava" = certo; "sem lista" = criar a lista "Site enviado" uma vez pelo menu (seção G); outro resultado = fazer a seção G do jeito manual.
+O `browser_batch` para no primeiro erro: se parou numa trava, nada foi enviado depois dela. Olhar o screenshot e resolver.
+
+### Passo 5. Fim
+Seção 4 (soltar a trava, fechar abas extras, resumo).
 
 ## 2. Passar nos WhatsApps
 - `list_connected_browsers` mostra os navegadores (um por WhatsApp). Passar em todos, um de cada vez, com `select_browser`.
@@ -201,6 +229,7 @@ O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passo
   - `cliente.py` faz a ficha do cliente a partir do resultado do painel;
   - `lote.py` monta, confere, testa e publica vários clientes de uma vez;
   - `semendereco.py` tira cidade e endereço (cliente sem endereço);
+  - `varre.js` varre um WhatsApp numa chamada; `foto.js` abre a foto de perfil; `lista.js` põe a conversa na lista "Site enviado" (colar no `javascript_tool`);
   - `prepara.sh` instala o necessário.
 - **Modelos:**
   - `bases/` tem o modelo geral (base-m masculino, base-f feminino) e o perfil dos modelos por área (base-area.json);

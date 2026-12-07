@@ -1,0 +1,54 @@
+// varre.js — varredura de UM WhatsApp numa chamada só (colar inteiro no javascript_tool, na aba do WhatsApp).
+// Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], outras:[...]}
+//   status "recarregando": a aba estava em "Usar nesta janela"; esperar ~30 s e rodar de novo.
+//   status "carregando": o WhatsApp ainda nao abriu; esperar e rodar de novo.
+// So abre (e marca como lida) a conversa que parece liberacao. As outras ficam como estao (vao para o resumo).
+// Se der erro, fazer a varredura do jeito manual (filtro "Nao lidas", ler, abrir).
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const norm = t => (t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const usar = [...document.querySelectorAll('button')].find(b => /Usar nesta janela|Usar aqui/.test(b.innerText));
+if (usar) { usar.click(); JSON.stringify({ status: 'recarregando' }); }
+else if (!document.querySelector('#pane-side')) { JSON.stringify({ status: 'carregando' }); }
+else {
+  const clica = el => ['mousedown', 'mouseup', 'click'].forEach(t => el.dispatchEvent(new MouseEvent(t, { bubbles: true, cancelable: true, view: window })));
+  const filtro = txt => [...document.querySelectorAll('#side button, #side [role="tab"]')].find(b => norm(b.innerText.trim()).startsWith(norm(txt)));
+  const fNL = filtro('Não lidas'); if (fNL) { clica(fNL); await sleep(1500); }
+  const pane = document.querySelector('#pane-side');
+  const visto = new Map();
+  for (let i = 0; i < 6; i++) {
+    for (const r of document.querySelectorAll('#pane-side [role="row"], #pane-side [role="listitem"]')) {
+      const linhas = r.innerText.split('\n').map(s => s.trim()).filter(Boolean).filter(l => !/mensage(m|ns) n[aã]o lida/i.test(l));
+      if (!linhas.length) continue;
+      const titulo = linhas[0];
+      const grupo = !!r.querySelector('[data-icon*="group"]') || r.innerHTML.includes('group-filled') || linhas.some(l => l.startsWith('~'));
+      const hora = linhas.findIndex((l, k) => k > 0 && /^(\d{1,2}:\d{2}|ontem|hoje|segunda|terça|terca|quarta|quinta|sexta|sábado|sabado|domingo|\d{2}\/\d{2}\/\d{4})/i.test(l));
+      const preview = linhas.slice(hora > 0 ? hora + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ');
+      if (!visto.has(titulo)) visto.set(titulo, { titulo, preview, grupo, el: r });
+    }
+    const antes = pane.scrollTop; pane.scrollTop += 700; await sleep(500); if (pane.scrollTop === antes) break;
+  }
+  pane.scrollTop = 0;
+  const NEG = /\b(nao|sem interesse|ja tenho|no momento|agradeco mas|obrigad[oa],? mas|dispenso|nao precisa|nao quero)\b/;
+  const POS = /\b(pode|claro|ok|okay|manda|mande|envia|envie|enviar|sim|por favor|quero|aceito|blz|beleza|show|com certeza|fique a vontade|fica a vontade|bora|vamos)\b/;
+  const aceita = t => { const n = norm(t); return n.length > 0 && n.length <= 60 && !n.includes('?') && !NEG.test(n) && POS.test(n); };
+  const aceites = [], outras = [];
+  for (const it of visto.values()) {
+    if (it.grupo) continue;
+    if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview }); continue; }
+    const cel = it.el.querySelector('[role="gridcell"]') || it.el;
+    clica(cel);
+    let h = '';
+    for (let k = 0; k < 16; k++) { await sleep(250); h = (document.querySelector('#main header') || { innerText: '' }).innerText; if (h.includes(it.titulo)) break; }
+    const msgs = [...document.querySelectorAll('#main [role="row"]')].map(m => m.innerText.replace(/\n+/g, ' ').trim()).filter(Boolean);
+    const todas = msgs.join(' \n ');
+    const pedido = msgs.find(m => /Posso te enviar o link|criei uma demonstra/i.test(m)) || '';
+    const marca = (pedido.match(/Encontrei a (.+?) no Google/) || [])[1] || '';
+    aceites.push({
+      numero: h.split('\n')[0], titulo: it.titulo, preview: it.preview, marca,
+      ja_enviado: /eliel2439-lang\.github\.io\/previas|Segue o seu site/.test(todas),
+      tem_pedido: !!pedido, conversa_certa: h.includes(it.titulo), ultimas: msgs.slice(-4).map(m => m.slice(0, 160))
+    });
+  }
+  const fT = filtro('Tudo'); if (fT) clica(fT);
+  JSON.stringify({ status: 'ok', aceites, outras });
+}

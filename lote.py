@@ -5,7 +5,7 @@
 import sys, os, re, json, time, subprocess, argparse
 from concurrent.futures import ThreadPoolExecutor
 KIT = os.path.dirname(os.path.abspath(__file__)); PREV = os.environ.get('PREVIAS', '/home/claude/previas')
-ap = argparse.ArgumentParser(); ap.add_argument('jsons', nargs='+'); ap.add_argument('--origem', default=''); ap.add_argument('--sem-push', action='store_true'); ap.add_argument('--par', type=int, default=3)
+ap = argparse.ArgumentParser(); ap.add_argument('jsons', nargs='+'); ap.add_argument('--origem', default=''); ap.add_argument('--sem-push', action='store_true'); ap.add_argument('--par', type=int, default=0)
 A = ap.parse_args()
 t0 = time.time()
 def roda(cmd, timeout=400):
@@ -31,12 +31,14 @@ def um(cj):
         return slug, C, 'OK %.0fs' % (time.time() - t)
     except subprocess.TimeoutExpired as e:
         return slug, C, 'ERRO tempo esgotado: %s' % e.cmd[1]
-with ThreadPoolExecutor(max_workers=A.par) as ex:
+with ThreadPoolExecutor(max_workers=A.par or min(5, len(A.jsons))) as ex:
     res = list(ex.map(um, A.jsons))
 ok = [(s, C) for s, C, st in res if st.startswith('OK')]
 for s, C, st in res:
     print(('OK   ' if st.startswith('OK') else 'ERRO ') + s + ' | ' + st + (' | https://eliel2439-lang.github.io/previas/%s/' % s if st.startswith('OK') else ''))
 if ok and not A.sem_push:
+    import fcntl  # trava: dois lotes rodando por tras nao publicam ao mesmo tempo
+    _trava = open(f'{PREV}/.git/lote.lock', 'w'); fcntl.flock(_trava, fcntl.LOCK_EX)
     g = lambda *a: subprocess.run(['git', '-c', 'user.name=eliel2439-lang', '-c', 'user.email=eliel2439-lang@users.noreply.github.com', *a], cwd=PREV, capture_output=True, text=True)
     g('pull', '-q', '--rebase', 'origin', 'main')
     for s, C in ok:
