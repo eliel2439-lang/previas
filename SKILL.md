@@ -174,7 +174,7 @@ O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passo
 - Lá o Guilherme e o Luiz Guilherme postam o print do contato de cada cliente que pediu site. Cada print = um cliente.
 - Para cada print:
   1. Número: o do print.
-  2. Foto: na aba do WA7, navegar para `https://web.whatsapp.com/send?phone=55DDNNNNNNNNN`. Abre a conversa com o número sem enviar nada; nunca digitar nada nela. Clicar no topo, depois na foto, zoom (scale 1, save_to_disk), Esc.
+  2. Foto: no WA7, botão "Nova conversa" (use `find` "Nova conversa button"), digitar o número com DDD (ex.: 55996509916) e clicar no resultado. É mais rápido que o link `send?phone=` (que recarrega o WhatsApp, 30 a 60 s). Nunca digitar nada na conversa. Clicar no topo, esperar os dados do contato, clicar na foto, zoom (scale 1, save_to_disk), Esc. Não apertar Esc antes da foto abrir: Esc fecha a conversa.
   3. Painel, `cliente.py` com `--origem "Rafisa (Guilherme)"` e `lote.py`, como na ordem rápida.
   4. Responder **no grupo Rafisa**: clique direito no print do cliente, "Responder", digitar **só o link**. Antes do Enter, o `javascript_tool` confere: o topo é "Rafisa", a caixa tem o slug e o número de quem postou o print.
 - Não vai a mensagem padrão, não vai nada direto ao cliente, não entra na lista "Site enviado" nem no grupo Gustavo. Quem encaminha ao cliente é o vendedor.
