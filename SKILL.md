@@ -176,6 +176,9 @@ O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passo
   1. Número: o do print.
   2. Foto: no WA7, botão "Nova conversa" (use `find` "Nova conversa button"), digitar o número com DDD (ex.: 55996509916) e clicar no resultado. É mais rápido que o link `send?phone=` (que recarrega o WhatsApp, 30 a 60 s). Nunca digitar nada na conversa. Clicar no topo, esperar os dados do contato, clicar na foto, zoom (scale 1, save_to_disk), Esc. Não apertar Esc antes da foto abrir: Esc fecha a conversa.
   3. Painel, `cliente.py` com `--origem "Rafisa (Guilherme)"` e `lote.py`, como na ordem rápida.
+     - Tudo no navegador do WA7 (ele tem o painel logado): uma aba do WhatsApp e uma aba do painel. Trocar de navegador custa passos extras.
+     - Conferir se os links já estão no ar pela aba do painel, numa chamada só (a aba do WhatsApp bloqueia esse fetch):
+       `const ok=async(s,n)=>{for(let i=0;i<12;i++){try{const r=await fetch('https://eliel2439-lang.github.io/previas/'+s+'/?t='+Date.now(),{cache:'no-store'});if(r.ok&&(await r.text()).includes(n))return s+': no ar'}catch(e){} await new Promise(x=>setTimeout(x,3000))}return s+': ainda não'}; (await Promise.all([ok('<slug>','<nome>')])).join(' | ')`
   4. Responder **no grupo Rafisa**: clique direito no print do cliente, "Responder", digitar **só o link**. Antes do Enter, o `javascript_tool` confere: o topo é "Rafisa", a caixa tem o slug e o número de quem postou o print.
 - Não vai a mensagem padrão, não vai nada direto ao cliente, não entra na lista "Site enviado" nem no grupo Gustavo. Quem encaminha ao cliente é o vendedor.
 
