@@ -92,6 +92,10 @@ if C['genero'] == 'f' and MODELO != 'geral':
     from femin import feminino; s = feminino(s)
 if C.get('escritorio'):
     from escritorio import escritorio; s = escritorio(s, C['marca'], 'Advogada' if C['genero'] == 'f' else 'Advogado')
+# numero da OAB, quando o cliente tem (senao fica [número])
+if C.get('oab'):
+    s = re.sub(r'(OAB/%s[^<\[\]"]{0,6})\[número\]' % C['uf'], lambda m: m.group(1) + C['oab'], s)
+    s = re.sub(r'(OAB%%2F%s(?:%%20|\+)(?:n%%C2%%BA%%20)?)%%5Bn%%C3%%BAmero%%5D' % C['uf'], lambda m: m.group(1) + q(C['oab']), s)
 # logo (duas letras) e foto do escritorio
 s = re.sub(r'(<text class="lg-letra"[^>]*x="50"[^>]*>)[^<]*(</text>)', r'\g<1>%s\2' % C['letras'][0], s)
 s = re.sub(r'(<text class="lg-letra"[^>]*x="150"[^>]*>)[^<]*(</text>)', r'\g<1>%s\2' % C['letras'][1], s)

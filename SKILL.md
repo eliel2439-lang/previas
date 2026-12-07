@@ -11,7 +11,7 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 - **Senha:** nunca digitar senha nem escolher senha salva. Se o painel estiver deslogado, usar a busca no Google e avisar no resumo.
 - **O que pode ser enviado ao cliente:** só a mensagem padrão e o link da prévia (seção "Envio"). Nada mais.
   - Se o cliente perguntou preço, domínio, prazo ou qualquer outra coisa, não responder: vai para o resumo. Quem responde é o Eliel.
-- **Liberação:** vale qualquer "sim" simples depois da mensagem em que o Eliel pede para enviar o site ("pode enviar", "pode", "posso", "claro", "envia", "ok", "pode enviar o link", "manda").
+- **Liberação:** vale qualquer "sim" simples depois da mensagem em que o Eliel pede para enviar o site ("pode enviar", "pode", "pode sim", "posso", "claro", "envia", "ok", "pode enviar o link", "manda", "por favor", "Pode, por favor").
   - Resposta com dúvida, condição ou recusa não é liberação.
 - **Sem repetir:** conversa que já está na lista "Site enviado", ou telefone que o `registro.py` aponta como enviado, é pulada.
 - **Dados:**
@@ -36,8 +36,9 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 - `list_connected_browsers` mostra os navegadores (um por WhatsApp). Passar em todos, um de cada vez, com `select_browser`.
 - Se um navegador não responder, anotar no resumo e seguir para o próximo.
 - Em cada navegador:
-  1. Pegar as abas com `tabs_context_mcp` e abrir web.whatsapp.com.
-     - Esperar uns 15 s, até a lista de conversas aparecer.
+  1. Pegar as abas com `tabs_context_mcp`.
+     - Se o grupo já tiver uma aba do WhatsApp, usar essa (não abrir outra).
+     - Senão, abrir web.whatsapp.com numa aba nova e esperar de 30 a 60 s, até a lista de conversas aparecer (ela assume a sessão do WhatsApp daquele navegador, sem QR).
      - Se aparecer "WhatsApp está aberto em outra janela", clicar em "Usar aqui".
   2. Clicar no filtro "Não lidas". Grupos são ignorados.
   3. Para cada conversa não lida, abrir e ler as últimas mensagens com screenshot ou `get_page_text`.
@@ -106,6 +107,7 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
   - pessoa igual à marca;
   - pessoa_curta com o nome curto do escritório.
 - **Faltou dado:** o número vira "[número]", o CEP "[CEP]" e o bairro "[bairro]".
+- **Sem cidade em lugar nenhum** (painel sem endereço, Google, Maps e Instagram sem cidade): não montar. A cidade do painel é a da prospecção e o DDD não diz a cidade, então nenhum dos dois vale. Marcar a conversa como não lida de novo e pôr no resumo "sem cidade: diga a cidade que eu monto".
 - **rua_curta:** abreviar Avenida → Av., Rua → R., Doutor → Dr.
 - **olho:** até 28 caracteres, para caber em uma linha no celular. Se passar, usar o nome mais curto.
 - **slug:** minúsculas, sem acento, com hífen. Se já existir em /home/claude/previas, acrescentar a cidade.
@@ -126,6 +128,7 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 6. Esperar uns 75 s, abrir https://eliel2439-lang.github.io/previas/<slug>/ numa aba e confirmar que o site abriu com o nome do cliente. Se der 404, esperar mais 30 s e tentar de novo, até 3 vezes.
 
 ### F. Envio (na conversa do cliente)
+0. Antes de digitar e antes de cada Enter, conferir com JavaScript que o topo da conversa (`#main header`) é o número do cliente. Abrir a conversa pela busca e pelo `find` (clique no item da lista), nunca por coordenada solta: um clique que não troca de conversa faz a mensagem cair na conversa errada.
 1. Mensagem padrão, digitando cada parágrafo e usando `key` "shift+Enter shift+Enter" entre eles (Enter sozinho envia):
    - parágrafo 1: "Segue o seu site. É um modelo inicial, só para você ter uma ideia de como ficaria. Cores, serviços e layout, tudo pode ser ajustado."
    - parágrafo 2: "Dá uma olhada e depois me fala o que achou."
@@ -141,11 +144,11 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 ### H. Grupo "Gustavo"
 1. Buscar "Gustavo" na pesquisa do WhatsApp e abrir o grupo com esse nome.
 2. Enviar só o número do cliente, como aparece no topo da conversa dele (ex.: +55 31 99951-1172). Sem texto e sem link.
-3. Se o grupo não existir nesse WhatsApp, anotar no resumo.
+3. Se o grupo não existir nesse WhatsApp, postar o número pelo WhatsApp de outro navegador que tenha o grupo "Gustavo" (procurar "Gustavo" na busca de cada um até achar) e anotar no resumo por qual foi.
 
 ## 4. Fim da rodada
 1. `python3 /home/claude/kit/registro.py solta`, depois commit e push de rodada.json.
-2. Fechar as abas que a rodada abriu, menos o WhatsApp.
+2. Fechar as abas que a rodada abriu, menos o WhatsApp. Voltar o filtro da lista de conversas para "Tudo".
 3. Resumo com `SendUserMessage`, curto, por WhatsApp/navegador:
    - **Enviados:** marca, cidade, modelo usado e link;
    - **Para o Eliel responder:** quem perguntou preço, domínio ou outra coisa, com o que a pessoa perguntou;
