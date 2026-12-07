@@ -107,13 +107,19 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
   - pessoa igual à marca;
   - pessoa_curta com o nome curto do escritório.
 - **Faltou dado:** o número vira "[número]", o CEP "[CEP]" e o bairro "[bairro]".
-- **Sem cidade em lugar nenhum** (painel sem endereço, Google, Maps e Instagram sem cidade): não montar. A cidade do painel é a da prospecção e o DDD não diz a cidade, então nenhum dos dois vale. Marcar a conversa como não lida de novo e pôr no resumo "sem cidade: diga a cidade que eu monto".
+- **Sem endereço** (painel sem endereço e o Google não mostra): montar e enviar mesmo assim, **sem nenhum endereço e sem cidade** no site. Nunca usar a cidade do painel nem a do DDD no site.
+  - No JSON: `"sem_endereco": true`, `"olho": "Nome Sobrenome · Advogada"` (ou Advogado), rua/número/bairro/CEP como marcadores.
+  - `cidade` e `uf` no JSON são só internas, para o `monta.py` rodar (pode ser a cidade principal do DDD); o `semendereco.py` apaga tudo dela.
+  - Ordem: `monta.py` → `semendereco.py C.json site.html` (tem que dar CIDADE/ENDERECO 0) → `confere.py` → `finaliza.py` → `teste.js`.
+  - O `semendereco.py` tira as páginas de cidade, o mapa, o "como chegar", os cartões de endereço, o endereço dos dados estruturados e do vCard, e ajusta as frases ("presencial e on-line").
+  - No resumo: "enviado sem endereço".
 - **rua_curta:** abreviar Avenida → Av., Rua → R., Doutor → Dr.
 - **olho:** até 28 caracteres, para caber em uma linha no celular. Se passar, usar o nome mais curto.
 - **slug:** minúsculas, sem acento, com hífen. Se já existir em /home/claude/previas, acrescentar a cidade.
 
 ### E. Montar, conferir e publicar (pasta /home/claude/kit)
 1. `python3 monta.py C.json site.html` (1 s).
+   - Cliente sem endereço: logo depois, `python3 semendereco.py C.json site.html` (CIDADE/ENDERECO 0).
 2. `python3 confere.py C.json site.html`:
    - tem que dar SOBRAS 0;
    - se sobrar algo, corrigir no site.html e conferir de novo;

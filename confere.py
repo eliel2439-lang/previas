@@ -13,6 +13,8 @@ tb = B['tel']
 toks = [B['marca'], B['pessoa'], B['pessoa_curta'], B['cidade'], B['rua_longa'], B['rua_curta'], B['cep'], B['dominio'], B['estado'],
         tb[2:7] + '-' + tb[7:], tb, B['vcard_nome'].split('%3B')[0]] + B['vizinhas'] + B['extras'] + ([B['regiao']] if B.get('regiao') else [])
 toks += [w for w in B['pessoa'].split() if len(w) > 3]
+# rua e numero do modelo escritos de outro jeito (ex.: "rua clarisse de jesus ..." no texto de busca) e numero do endereco
+toks += [' '.join(norm(B['rua_longa']).split()[1:4])] + ([B['numero']] if '[' not in B['numero'] and len(B['numero']) > 4 else [])
 # o que tambem e dado do proprio cliente (mesmo estado, cidade vizinha em comum...) nao conta como sobra
 import os as _os
 _cj = sys.argv[2] + '.cidades.json'

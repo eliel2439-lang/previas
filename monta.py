@@ -71,6 +71,10 @@ L = r'A-Za-zÀ-ÿ'
 rx = re.compile('|'.join(f'(?:(?<=%[0-9A-Fa-f]{{2}})|(?<![{L}])){re.escape(k)}(?![{L.lower()}])' if k[:1].isalpha() else re.escape(k) for k in keys))
 s, n = rx.subn(lambda m: D[m.group(0)], s)
 print('trocas', n)
+# texto de busca das perguntas (data-x, minusculo e sem acento): o modelo traz a rua escrita de outro jeito ("rua clarisse ... bedesch, 207, sala 01")
+nuc = norm(B['rua_longa']).split(' ', 1)[1][:-2]
+s = re.sub(r'(?:rua|avenida|av\.?)\s+%s[a-z]*(,\s*%s)?' % (re.escape(nuc), re.escape(norm(B['numero']))),
+           lambda m: norm(C['rua_longa']) + (', ' + norm(C['numero']) if m.group(1) else ''), s)
 # bairro: o marcador [bairro] troca em todo lugar; bairro real da base so quando vem colado na cidade
 if B['bairro'] == '[bairro]' and C.get('bairro') and C['bairro'] != '[bairro]':
     s = s.replace('[bairro]', C['bairro']).replace('%5Bbairro%5D', q(C['bairro']))
