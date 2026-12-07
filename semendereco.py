@@ -124,6 +124,7 @@ FR = [
     (r'\s*\|\s*%s(?=")' % C_, ''),
     (r'<span class="olho">%s</span>' % C_, ''),
     (r'<small></small>', ''),
+    (r'\s*%s\s*·' % E(CID.upper()), ''),
     # estado (leis estaduais dos modelos)
     (r'\b(?:de|do|da) %s\b' % E(EST), 'do estado'), (r'\bEm %s\b' % E(EST), 'No estado'), (r'\bem %s\b' % E(EST), 'no estado'),
 ]
@@ -133,9 +134,12 @@ def frases(t):
     return t
 # no codigo (JavaScript e CSS) a cidade so aparece no mapa, que saiu: vira um nome neutro
 def codigo(t):
+    t = re.sub(r'\s*%s\s*·' % E(CID.upper()), '', t)  # selo em maiusculas: "... ADVOCACIA · CIDADE ·"
     t = re.sub(r'const LADO = \{[^}]*\};', 'const LADO = {};', t)
     t = re.sub(r'const CURTO = \{[^}]*\};', 'const CURTO = {};', t)
-    for c in sorted(TODAS, key=len, reverse=True): t = re.sub(r'(?<![%s])%s(?![%s])' % (L, E(c), L.lower()), 'cidade', t)
+    for c in sorted(TODAS, key=len, reverse=True):
+        t = re.sub(r'(?<![%s])%s(?![%s])' % (L, E(c), L.lower()), 'cidade', t)
+        t = re.sub(r'(?<![%s])%s(?![%s])' % (L, E(c.upper()), L), 'CIDADE', t)
     t = re.sub(r'(?<![a-z])%s(?![a-z])' % E(slug(CID)), 'cidade', t)
     return frases(t)
 # texto e atributos (fora de <style>, dos scripts de codigo e das imagens embutidas)
@@ -163,12 +167,13 @@ t = re.sub(r'data:[a-z/+;]+base64,[A-Za-z0-9+/=]+', 'DATA', s)
 t = re.sub(r'<script[^>]*id="cr-geo"[^>]*>.*?</script>', '', t, flags=re.S)
 t = re.sub(r'<style[^>]*>.*?</style>', '', t, flags=re.S)
 sob = 0
-for k in TODAS + [EST, '[endereço]', '[bairro]', '[CEP]', 'OAB/' + UF]:
+for k in TODAS + [c.upper() for c in TODAS] + [EST, '[endereço]', '[bairro]', '[CEP]', 'OAB/' + UF]:
     for m in re.finditer(r'(?<![%s])%s(?![%s])' % (L, E(k), L.lower()), t):
         sob += 1
         if sob <= 40: print('FICOU', k, '|', t[max(0, m.start() - 90):m.end() + 50].replace('\n', ' '))
-for k in [norm(CID), slug(CID), q(CID)]:
-    for m in re.finditer(r'(?<![a-z])%s(?![a-z])' % E(k), t):
+tn = norm(t)
+for k in sorted({norm(CID), slug(CID), q(CID).lower(), '[endereco]', '[cep]'}):  # a cidade escrita de qualquer jeito (o estado sem acento, ex. 'para', e palavra comum)
+    for m in re.finditer(r'(?<![a-z])%s(?![a-z])' % E(k), tn):
         sob += 1
         if sob <= 40: print('FICOU', k, '|', t[max(0, m.start() - 90):m.end() + 50].replace('\n', ' '))
 print('CIDADE/ENDERECO', sob)
