@@ -50,12 +50,15 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 - Envio: `javascript_tool` que trava se o topo não for o número do cliente; cada mensagem digitada parágrafo por parágrafo com `key` "shift+Enter shift+Enter" entre eles; conferir que a caixa começa com o início do arquivo; Return. PDF: botão de anexar, "Documento", `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`), conferir o nome na prévia e o topo, Return.
 - No resumo da rodada: "Preço enviado: <nome ou número> (WhatsApp N)".
 
-## Follow-up (só para quem ficou em silêncio) — vale só se existir /home/claude/kit/followup/ativo
-Sem o arquivo `followup/ativo`, nenhum follow-up é enviado.
+## Follow-up (só para quem ficou em silêncio) — só quando o Eliel pede na conversa
+**A rodada de prévias nunca manda follow-up.** Ele sai só quando o Eliel fala na conversa:
+- "follow-up do site": passa em todos os WhatsApps, só na lista "Site enviado";
+- "follow-up da proposta": passa em todos os WhatsApps, só na lista "Proposta enviada".
+Cada comando faz uma passada só, manda o passo que cada cliente tem direito naquele dia e termina com o resumo. Nunca no meio de um envio de prospecção (o envio recarrega o WhatsApp); se a conferência das prévias estiver rodando a cada 10 min, o follow-up entra entre uma rodada e outra.
 
 **Quem recebe:** conversa da lista "Site enviado" ou "Proposta enviada" em que a última mensagem é nossa e o cliente não respondeu nada depois. Respondeu qualquer coisa (até "obrigado"): `registro.py parar <telefone>` e nunca mais follow-up automático; daí é com o Eliel. Se o Eliel escreveu na conversa algo que não é nosso texto automático, ele assumiu: `parar` também.
 
-**Sequência (um passo por dia, de segunda a sábado, das 8h às 19h):**
+**Sequência (no máximo um passo por dia para cada cliente; se o comando for dado duas vezes no mesmo dia, ninguém recebe dois):**
 
 | Lista | Passo 1 (1 dia depois) | Passo 2 (1 dia depois do 1) | Passo 3 (1 dia depois do 2) |
 |---|---|---|---|
@@ -68,15 +71,15 @@ Sem o arquivo `followup/ativo`, nenhum follow-up é enviado.
 - `preco-2.txt` tem a data da promoção: depois de `precos/validade.txt`, não mandar e avisar o Eliel.
 - Vale também quando o preço foi o Eliel que mandou na mão (a conversa tem o PDF "Proposta Comercial" ou o texto de preço): pôr na lista "Proposta enviada" e seguir daí.
 
-**Como fazer em cada WhatsApp (depois da varredura):**
-1. `followup.js` com `LISTA = 'Site enviado'` e depois com `LISTA = 'Proposta enviada'`. Candidatos: `nossa: true`, `nao_lida: false`, `dias >= 1`.
+**Como fazer em cada WhatsApp (um de cada vez, na aba do WhatsApp que já está no grupo):**
+1. `followup.js` com `LISTA = 'Site enviado'` (comando "follow-up do site") ou `LISTA = 'Proposta enviada'` (comando "follow-up da proposta"). Candidatos: `nossa: true`, `nao_lida: false`, `dias >= 1`. WhatsApp sem candidato: ir para o próximo.
 2. Para cada candidato: abrir a conversa, pegar o número no topo, `cd /home/claude/previas && python3 /home/claude/kit/registro.py fu <telefone>`.
    - `PARADO` com data: pular.
    - Passo a mandar = `FU_SITE` (ou `FU_PRECO`) + 1, e só se o último passo (ou o envio do site/preço) foi em outro dia. Passo 4 ou mais: pular.
    - Conferir nas últimas mensagens que o cliente não respondeu nada depois da nossa última mensagem. Se respondeu, `parar` e pular.
 3. Enviar o texto exatamente como está no arquivo, com a trava de sempre (`javascript_tool` que confere o número no topo e o começo do texto na caixa antes do Return). Áudio: botão de anexar, `file_upload` com o arquivo, conferir o topo, Return.
 4. `registro.py fu-marca <telefone> site|preco <passo>`, commit e push de enviados.json.
-5. No resumo: "Follow-up <passo> (site ou preço) para <nome ou número> (WhatsApp N)".
+5. Resumo no fim do comando, por WhatsApp: quantos receberam o passo 1, 2 e 3, quem foi pulado porque respondeu (esses são para o Eliel ver) e se faltou áudio.
 
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.
