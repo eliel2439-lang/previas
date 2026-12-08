@@ -1,7 +1,8 @@
 // varre.js — varredura de UM WhatsApp numa chamada só (colar inteiro no javascript_tool, na aba do WhatsApp).
 // Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], apos_site:[{titulo, quando, mensagem}], outras:[...]}
 //   apos_site = quem ja recebeu o site (lista "Site enviado") e respondeu depois. NAO abre essas conversas: ficam nao lidas.
-//   preco: true = a ultima mensagem parece so pergunta de preco ("quanto fica?", "qual o valor?"). Conferir abrindo a conversa antes de mandar o preco.
+//   pergunta = {assuntos, eliel, motivo}: o que o cliente perguntou (preco, dominio, hospedagem, manutencao, pagamento, prazo, google, dono).
+//   eliel: true = nao responder (vai para o resumo). Conferir abrindo a conversa antes de responder.
 //   status "recarregando": a aba estava em "Usar nesta janela"; esperar ~30 s e rodar de novo.
 //   status "carregando": o WhatsApp ainda nao abriu; esperar e rodar de novo.
 // So abre (e marca como lida) a conversa que parece liberacao. As outras ficam como estao (vao para o resumo).
@@ -27,10 +28,29 @@ else {
       apos_site.push({ titulo: ls[0], quando: h > 0 ? ls[h] : '', mensagem: ls.slice(h > 0 ? h + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ') });
     }
   }
-  const PRECO = /\b(quanto (fica|custa|e|sai|seria|cobra|ficaria|custaria|sairia)|qual (o |e o |seria o )?(valor|preco)|valor|valores|preco|precos|investimento|orcamento)\b/;
-  const OUTRO = /\b(desconto|caro|barato|menos|parcel\w*|loja|ecommerce|fechar|fechado|fecho|contrato|pix|cartao|dominio|hospedagem|aplicativo|app|instagram|trafego|logo|mensal|mensalidade|ja tenho|nao)\b/;
-  const pergPreco = t => { const n = norm(t); return n.length > 0 && n.length <= 80 && PRECO.test(n) && !OUTRO.test(n); };
-  apos_site.forEach(a => { a.preco = pergPreco(a.mensagem); });
+  // classificacao das perguntas (copia de precos/classifica.js)
+  const ASSUNTOS = {
+    preco: /\b(quanto (fica|custa|e|sai|seria|cobra|ficaria|custaria|sairia|voce cobra)|qual (o |e o |seria o )?(valor|preco|investimento)|valor|valores|preco|precos|investimento|orcamento|custo)\b/,
+    dominio: /\b(dominio|registro ?br|\.com(\.br)?|endereco do site|link proprio)\b/,
+    hospedagem: /\b(hospedagem|hospedar|hospeda|mensalidade|mensal|por mes|taxa|anuidade|cobranca todo mes)\b/,
+    manutencao: /\b(manutencao|suporte|alterac\w*|alterar depois|mudar depois|atualizar depois|trocar depois|se eu precisar (mudar|alterar|trocar))\b/,
+    pagamento: /\b(parcel\w*|pix|cartao|forma(s)? de pagamento|como (e o|funciona o)? ?pagamento|como pago|como (eu )?pago|entrada|a vista|boleto)\b/,
+    prazo: /\b(prazo|quanto tempo|quando fica pronto|fica pronto quando|demora|em quantos dias|entrega em)\b/,
+    google: /\b(perfil (no |do )?google|google meu negocio|google maps|atualizacao do (perfil|google)|o que e (essa|a) atualizacao)\b/,
+    dono: /\b((o )?site (e|fica|vai ser) meu|no meu nome|fica comigo|sou dono)\b/
+  };
+  const ELIEL = /\b(desconto|caro|barato|menos|abaixa|faz por|fechar|fechado|fecho|vamos fazer|pode fazer|contrato|vou pensar|pensar|depois (te|eu) (falo|aviso|retorno)|loja|ecommerce|e-commerce|blog|wordpress|e-?mail|instagram|trafego|anuncio|logo|cor|cores|foto minha|minha foto|nao gostei|ja tenho|nao tenho interesse|sem interesse|nao quero|nao preciso|golpe|confi\w*|cnpj|nota fiscal|reuniao|ligar|ligacao|audio)\b/;
+  function classifica(texto) {
+    const n = norm(texto).replace(/\s+/g, ' ').trim();
+    if (!n) return { assuntos: [], eliel: true, motivo: 'vazio' };
+    if (n.length > 160) return { assuntos: [], eliel: true, motivo: 'mensagem longa' };
+    const assuntos = Object.keys(ASSUNTOS).filter(k => ASSUNTOS[k].test(n));
+    const bloqueio = n.match(ELIEL);
+    if (bloqueio) return { assuntos, eliel: true, motivo: 'fala de "' + bloqueio[0] + '"' };
+    if (!assuntos.length) return { assuntos, eliel: true, motivo: 'nao e pergunta da tabela' };
+    return { assuntos, eliel: false, motivo: '' };
+  }
+  apos_site.forEach(a => { a.pergunta = classifica(a.mensagem); });
   const jaRecebeu = new Set(apos_site.map(a => a.titulo));
   // 2) liberacoes: filtro "Nao lidas"
   const fNL = filtro('Não lidas'); if (fNL) { clica(fNL); await sleep(1500); }
@@ -55,7 +75,7 @@ else {
   const aceites = [], outras = [];
   for (const it of visto.values()) {
     if (it.grupo || jaRecebeu.has(it.titulo)) continue;
-    if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview, preco: pergPreco(it.preview) }); continue; }
+    if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview, pergunta: classifica(it.preview) }); continue; }
     const cel = it.el.querySelector('[role="gridcell"]') || it.el;
     clica(cel);
     let h = '';

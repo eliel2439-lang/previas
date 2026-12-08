@@ -28,21 +28,32 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 - Só se o navegador não tiver nenhuma aba do WhatsApp no grupo: `tabs_context_mcp` com `createIfEmpty` e abrir o WhatsApp nessa mesma aba vazia. Nunca duas abas de WhatsApp no mesmo navegador.
 - A aba do WhatsApp nunca é fechada: ela fica para a próxima rodada. No fim, fechar só as outras (painel, Google, prévias).
 
-## Preço (só se existir o arquivo /home/claude/kit/precos/ativo)
-- Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o resumo, como qualquer outra.
-- Quando vale: a última mensagem do cliente é só pergunta de preço ("quanto fica?", "qual o valor?", "valor?"). O `varre.js` marca `preco: true` em `apos_site` e `outras`; abrir a conversa e confirmar lendo as últimas mensagens dele.
-- Não vale (vai para o resumo, com sugestão de resposta): desconto, "achei caro", parcelamento, loja virtual, domínio, mensalidade, "quero fechar", contrato, pergunta misturada com outra coisa, ou conversa em que o Eliel não ofereceu o site.
-- `cd /home/claude/previas && python3 /home/claude/kit/registro.py preco <telefone>`:
-  - PRECO_PODE: mandar;
-  - PRECO_JA: já recebeu o preço uma vez, não mandar de novo (vai para o resumo);
-  - PRECO_VENCIDO: a proposta passou da validade (`precos/validade.txt`), não mandar e avisar o Eliel que precisa do texto e do PDF novos.
-- Envio, nesta ordem, com a conversa do cliente aberta:
-  1. `javascript_tool` que trava se o topo não for o número do cliente.
-  2. O texto de `precos/mensagem-preco.txt`, exatamente como está, um parágrafo por vez com `key` "shift+Enter shift+Enter" entre eles. Conferir com `javascript_tool` que a caixa começa com "Já vou te enviar a minha proposta comercial" e o topo ainda é o número do cliente; `key` Return.
-  3. Anexar o PDF: botão de anexar, "Documento", e `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`). Conferir na prévia o nome "Proposta Comercial.pdf" e o topo; `key` Return.
-  4. `registro.py preco-marca <telefone> "WhatsApp N"`, commit e push de enviados.json.
-- No resumo: "Mandei o preço para <nome ou número> (WhatsApp N)", para o Eliel entrar e fechar.
-- Nunca mudar o texto, nunca negociar, nunca mandar o preço duas vezes para o mesmo cliente.
+## Preço e dúvidas comerciais (só se existir o arquivo /home/claude/kit/precos/ativo)
+Sem o arquivo `precos/ativo`, nada disto é enviado: a pergunta vai para o resumo, como qualquer outra.
+
+**O que o `varre.js` devolve:** em `apos_site` e `outras`, o campo `pergunta` = `{assuntos, eliel, motivo}` (mesma regra de `precos/classifica.js`). É só uma pista: abrir a conversa, ler as últimas mensagens do cliente e decidir pela tabela abaixo.
+
+| O cliente perguntou | O que vai | Arquivo |
+|---|---|---|
+| Preço ("quanto fica?", "qual o valor?"), sozinho ou junto com domínio, hospedagem, manutenção, pagamento, Google ou "é meu?" | Pacote de preço: mensagem 1, mensagem 2 e o PDF (três envios separados) | `mensagem-preco-1.txt`, `mensagem-preco-2.txt`, PDF |
+| Preço junto com prazo | Pacote de preço e, depois, a resposta de prazo | + `respostas/prazo.txt` |
+| Só domínio | Resposta de domínio | `respostas/dominio.txt` |
+| Só hospedagem ou mensalidade | Resposta de hospedagem | `respostas/hospedagem.txt` |
+| Só manutenção ou alterações depois da entrega | Resposta de manutenção | `respostas/manutencao.txt` |
+| Só pagamento, parcelamento, Pix, cartão | Resposta de pagamento | `respostas/pagamento.txt` |
+| Só prazo | Resposta de prazo | `respostas/prazo.txt` |
+| O que é a atualização do Google | Resposta do Google | `respostas/google.txt` |
+| "O site é meu?", "fica no meu nome?" | Resposta de dono | `respostas/dono.txt` |
+| Duas ou mais da lista sem preço (ex.: domínio e prazo) | As respostas juntas numa mensagem só, um parágrafo cada | |
+
+**Vai para o Eliel (não responder, resumo com sugestão de resposta):** desconto, "achei caro", "faz por X", "quero fechar", contrato, "vou pensar", loja virtual, blog, e-mail profissional, Instagram, tráfego, logo, mudança na prévia (cor, foto, texto), nota fiscal, CNPJ, pedido de ligação ou reunião, áudio, recusa, desconfiança, mensagem longa, qualquer pergunta fora da tabela, ou conversa em que o Eliel não ofereceu o site.
+
+**Regras:**
+- Os textos vão exatamente como estão nos arquivos. Nunca inventar, nunca negociar, nunca mudar valor.
+- Cada assunto vai uma vez por cliente: `cd /home/claude/previas && python3 /home/claude/kit/registro.py preco <telefone>` antes, `registro.py preco-marca <telefone> "WhatsApp N" <assunto>` depois. Se o assunto já foi, vai para o resumo.
+- PRECO_VENCIDO (passou de `precos/validade.txt`): não mandar nada desta seção e avisar o Eliel que precisa do texto e do PDF novos.
+- Envio: `javascript_tool` que trava se o topo não for o número do cliente; cada mensagem digitada parágrafo por parágrafo com `key` "shift+Enter shift+Enter" entre eles; conferir que a caixa começa com o início do arquivo; Return. PDF: botão de anexar, "Documento", `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`), conferir o nome na prévia e o topo, Return.
+- No resumo: "Respondi <assunto> para <nome ou número> (WhatsApp N)", e o Eliel entra para fechar.
 
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.
