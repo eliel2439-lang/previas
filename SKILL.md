@@ -197,17 +197,19 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 2. Enviar só o número do cliente, como aparece no topo da conversa dele (ex.: +55 31 99951-1172). Sem texto e sem link.
 3. Se o grupo não existir nesse WhatsApp, postar o número pelo WhatsApp de outro navegador que tenha o grupo "Gustavo" (procurar "Gustavo" na busca de cada um até achar) e anotar no resumo por qual foi.
 
-## Rafisa (clientes dos vendedores)
-- O grupo "Rafisa" fica no **WA7** (o WhatsApp Business que também tem o grupo Gustavo).
-- Lá o Guilherme e o Luiz Guilherme postam o print do contato de cada cliente que pediu site. Cada print = um cliente.
-- Para cada print:
-  1. Número: o do print.
-  2. Foto: no WA7, botão "Nova conversa" (use `find` "Nova conversa button"), digitar o número com DDD (ex.: 55996509916) e clicar no resultado. É mais rápido que o link `send?phone=` (que recarrega o WhatsApp, 30 a 60 s). Nunca digitar nada na conversa. Clicar no topo, esperar os dados do contato, clicar na foto, zoom (scale 1, save_to_disk), Esc. Não apertar Esc antes da foto abrir: Esc fecha a conversa.
-  3. Painel, `cliente.py` com `--origem "Rafisa (Guilherme)"` e `lote.py`, como na ordem rápida.
-     - Tudo no navegador do WA7 (ele tem o painel logado): uma aba do WhatsApp e uma aba do painel. Trocar de navegador custa passos extras.
+## Grupos de vendedores (Rafisa, Raquel, Marcos ou outro)
+- Os vendedores mandam no grupo deles o pedido de cada cliente: **número digitado, print ou cartão de contato**. Cada pedido = um cliente.
+- Onde fica cada grupo: Rafisa no **WA7** (o WhatsApp Business que também tem o grupo Gustavo). Grupo que não se sabe onde fica: procurar o nome na busca de cada WhatsApp até achar, e anotar no resumo em qual estava.
+- O grupo **Gustavo** não é grupo de vendedor: lá só vão os números da rodada do Eliel, nunca link.
+- Pedidos novos: os que ainda não têm resposta com link. Em dúvida, `registro.py checa <telefone>`.
+- Número: texto ou cartão de contato, ler com `javascript_tool` (`#main [role="row"]`); print, ler com `zoom`.
+- Para cada cliente:
+  1. Foto: no mesmo WhatsApp, botão "Nova conversa" (`find` "Nova conversa button"), digitar o número com DDD (ex.: 55996509916) e clicar no resultado. É mais rápido que o link `send?phone=`, que recarrega o WhatsApp (30 a 60 s). Nunca digitar nada na conversa. Clicar no topo, esperar os dados do contato, clicar na foto, zoom (scale 1, save_to_disk), Esc. Não apertar Esc antes da foto abrir: Esc fecha a conversa.
+  2. Painel, `cliente.py` com `--origem "Grupo <nome> (<vendedor>)"` e `lote.py`, como na ordem rápida.
+     - Tudo no mesmo navegador quando ele tiver o painel logado (o do WA7 tem): uma aba do WhatsApp e uma aba do painel.
      - Conferir se os links já estão no ar pela aba do painel, numa chamada só (a aba do WhatsApp bloqueia esse fetch):
        `const ok=async(s,n)=>{for(let i=0;i<12;i++){try{const r=await fetch('https://eliel2439-lang.github.io/previas/'+s+'/?t='+Date.now(),{cache:'no-store'});if(r.ok&&(await r.text()).includes(n))return s+': no ar'}catch(e){} await new Promise(x=>setTimeout(x,3000))}return s+': ainda não'}; (await Promise.all([ok('<slug>','<nome>')])).join(' | ')`
-  4. Responder **no grupo Rafisa**: clique direito no print do cliente, "Responder", digitar **só o link**. Antes do Enter, o `javascript_tool` confere: o topo é "Rafisa", a caixa tem o slug e o número de quem postou o print.
+  3. Responder **no grupo do vendedor**: clique direito no pedido (número, print ou cartão), "Responder", digitar **só o link**. Antes do Enter, o `javascript_tool` confere: o topo é o nome do grupo, a caixa tem o slug e o número (ou nome) de quem mandou o pedido.
 - Não vai a mensagem padrão, não vai nada direto ao cliente, não entra na lista "Site enviado" nem no grupo Gustavo. Quem encaminha ao cliente é o vendedor.
 
 ## 4. Fim da rodada
