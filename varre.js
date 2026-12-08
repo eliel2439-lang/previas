@@ -1,6 +1,7 @@
 // varre.js — varredura de UM WhatsApp numa chamada só (colar inteiro no javascript_tool, na aba do WhatsApp).
 // Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], apos_site:[{titulo, quando, mensagem}], outras:[...]}
 //   apos_site = quem ja recebeu o site (lista "Site enviado") e respondeu depois. NAO abre essas conversas: ficam nao lidas.
+//   preco: true = a ultima mensagem parece so pergunta de preco ("quanto fica?", "qual o valor?"). Conferir abrindo a conversa antes de mandar o preco.
 //   status "recarregando": a aba estava em "Usar nesta janela"; esperar ~30 s e rodar de novo.
 //   status "carregando": o WhatsApp ainda nao abriu; esperar e rodar de novo.
 // So abre (e marca como lida) a conversa que parece liberacao. As outras ficam como estao (vao para o resumo).
@@ -26,6 +27,10 @@ else {
       apos_site.push({ titulo: ls[0], quando: h > 0 ? ls[h] : '', mensagem: ls.slice(h > 0 ? h + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ') });
     }
   }
+  const PRECO = /\b(quanto (fica|custa|e|sai|seria|cobra|ficaria|custaria|sairia)|qual (o |e o |seria o )?(valor|preco)|valor|valores|preco|precos|investimento|orcamento)\b/;
+  const OUTRO = /\b(desconto|caro|barato|menos|parcel\w*|loja|ecommerce|fechar|fechado|fecho|contrato|pix|cartao|dominio|hospedagem|aplicativo|app|instagram|trafego|logo|mensal|mensalidade|ja tenho|nao)\b/;
+  const pergPreco = t => { const n = norm(t); return n.length > 0 && n.length <= 80 && PRECO.test(n) && !OUTRO.test(n); };
+  apos_site.forEach(a => { a.preco = pergPreco(a.mensagem); });
   const jaRecebeu = new Set(apos_site.map(a => a.titulo));
   // 2) liberacoes: filtro "Nao lidas"
   const fNL = filtro('Não lidas'); if (fNL) { clica(fNL); await sleep(1500); }
@@ -50,7 +55,7 @@ else {
   const aceites = [], outras = [];
   for (const it of visto.values()) {
     if (it.grupo || jaRecebeu.has(it.titulo)) continue;
-    if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview }); continue; }
+    if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview, preco: pergPreco(it.preview) }); continue; }
     const cel = it.el.querySelector('[role="gridcell"]') || it.el;
     clica(cel);
     let h = '';

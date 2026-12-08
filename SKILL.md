@@ -10,7 +10,7 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 ## Regras fixas (valem sempre)
 - **Senha:** nunca digitar senha nem escolher senha salva. Se o painel estiver deslogado, usar a busca no Google e avisar no resumo.
 - **O que pode ser enviado ao cliente:** só a mensagem padrão e o link da prévia (seção "Envio"). Nada mais.
-  - Se o cliente perguntou preço, domínio, prazo ou qualquer outra coisa, não responder: vai para o resumo. Quem responde é o Eliel.
+  - Exceção: pergunta de preço pura, quando o envio de preço estiver ligado (seção "Preço"). Fora isso, se o cliente perguntou domínio, prazo ou qualquer outra coisa, não responder: vai para o resumo. Quem responde é o Eliel.
 - **Liberação:** vale qualquer "sim" simples depois da mensagem em que o Eliel pede para enviar o site ("pode enviar", "pode", "pode sim", "posso", "claro", "envia", "ok", "pode enviar o link", "manda", "por favor", "Pode, por favor").
   - Resposta com dúvida, condição ou recusa não é liberação.
 - **Sem repetir:** conversa que já está na lista "Site enviado", ou telefone que o `registro.py` aponta como enviado, é pulada.
@@ -27,6 +27,22 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 - Em cada navegador, `tabs_context_mcp` primeiro. Se o grupo de abas já tem uma aba de web.whatsapp.com, usar sempre essa. Se ela mostrar "Usar nesta janela", clicar e esperar uns 30 s.
 - Só se o navegador não tiver nenhuma aba do WhatsApp no grupo: `tabs_context_mcp` com `createIfEmpty` e abrir o WhatsApp nessa mesma aba vazia. Nunca duas abas de WhatsApp no mesmo navegador.
 - A aba do WhatsApp nunca é fechada: ela fica para a próxima rodada. No fim, fechar só as outras (painel, Google, prévias).
+
+## Preço (só se existir o arquivo /home/claude/kit/precos/ativo)
+- Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o resumo, como qualquer outra.
+- Quando vale: a última mensagem do cliente é só pergunta de preço ("quanto fica?", "qual o valor?", "valor?"). O `varre.js` marca `preco: true` em `apos_site` e `outras`; abrir a conversa e confirmar lendo as últimas mensagens dele.
+- Não vale (vai para o resumo, com sugestão de resposta): desconto, "achei caro", parcelamento, loja virtual, domínio, mensalidade, "quero fechar", contrato, pergunta misturada com outra coisa, ou conversa em que o Eliel não ofereceu o site.
+- `cd /home/claude/previas && python3 /home/claude/kit/registro.py preco <telefone>`:
+  - PRECO_PODE: mandar;
+  - PRECO_JA: já recebeu o preço uma vez, não mandar de novo (vai para o resumo);
+  - PRECO_VENCIDO: a proposta passou da validade (`precos/validade.txt`), não mandar e avisar o Eliel que precisa do texto e do PDF novos.
+- Envio, nesta ordem, com a conversa do cliente aberta:
+  1. `javascript_tool` que trava se o topo não for o número do cliente.
+  2. O texto de `precos/mensagem-preco.txt`, exatamente como está, um parágrafo por vez com `key` "shift+Enter shift+Enter" entre eles. Conferir com `javascript_tool` que a caixa começa com "Já vou te enviar a minha proposta comercial" e o topo ainda é o número do cliente; `key` Return.
+  3. Anexar o PDF: botão de anexar, "Documento", e `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`). Conferir na prévia o nome "Proposta Comercial.pdf" e o topo; `key` Return.
+  4. `registro.py preco-marca <telefone> "WhatsApp N"`, commit e push de enviados.json.
+- No resumo: "Mandei o preço para <nome ou número> (WhatsApp N)", para o Eliel entrar e fechar.
+- Nunca mudar o texto, nunca negociar, nunca mandar o preço duas vezes para o mesmo cliente.
 
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.

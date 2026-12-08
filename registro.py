@@ -7,6 +7,8 @@
 #   python3 registro.py pausa | libera     -> pausa: nenhuma rodada automatica comeca (TRAVADO pausado)
 #   python3 registro.py checa 31999511172 -> JA_ENVIADO <slug> <data> | NOVO
 #   python3 registro.py marca 31999511172 <slug> <whatsapp>
+#   python3 registro.py preco 31999511172          -> PRECO_JA <data> | PRECO_PODE | PRECO_VENCIDO (proposta passou da validade)
+#   python3 registro.py preco-marca 31999511172 <whatsapp>
 import sys, json, hashlib, time, os, re
 REPO = os.environ.get('PREVIAS', '/home/claude/previas')
 ARQ = f'{REPO}/enviados.json'; TRAVA = f'{REPO}/rodada.json'
@@ -29,3 +31,12 @@ elif cmd == 'checa':
 elif cmd == 'marca':
     d = le(ARQ, {}); d[h(sys.argv[2])] = {'slug': sys.argv[3], 'whatsapp': sys.argv[4] if len(sys.argv) > 4 else '', 'data': time.strftime('%Y-%m-%d %H:%M')}
     json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0); print('OK', len(d))
+elif cmd == 'preco':
+    val = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'precos', 'validade.txt')).read().strip()
+    r = le(ARQ, {}).get(h(sys.argv[2]), {})
+    if r.get('preco'): print('PRECO_JA', r['preco'])
+    elif time.strftime('%Y-%m-%d') > val: print('PRECO_VENCIDO', val)
+    else: print('PRECO_PODE')
+elif cmd == 'preco-marca':
+    d = le(ARQ, {}); r = d.setdefault(h(sys.argv[2]), {'slug': '', 'whatsapp': sys.argv[3] if len(sys.argv) > 3 else '', 'data': ''})
+    r['preco'] = time.strftime('%Y-%m-%d %H:%M'); json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0); print('OK')
