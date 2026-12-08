@@ -1,4 +1,6 @@
 {
-  "_leia": "Um item por WhatsApp de prospecção: o número com DDI (como o quem.js devolve), o nome e o limite de mensagens por envio. O Eliel ainda vai mandar a lista.",
+  "_leia": "Limite por WhatsApp de prospecção. 'padrao' vale para todo número que não estiver em 'numeros'. 'fora' = navegador que nunca entra no envio de prospecção.",
+  "padrao": 30,
+  "fora": ["Chrome EVL Consultoria GBM (o primeiro, com a foto do Eliel; é o WhatsApp com os grupos Rafisa, Marcos e Gustavo). Não abrir nada nele na etapa 1 nem usar na etapa 2."],
   "numeros": {}
 }
