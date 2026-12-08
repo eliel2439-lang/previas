@@ -27,8 +27,9 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 2. Kit: `git clone --depth 1 -b kit https://github.com/eliel2439-lang/previas /home/claude/kit`
 3. Rodar `bash /home/claude/kit/prepara.sh`. Tem que terminar com "python ok", "node ok" e "modelo".
 4. Trava, para duas rodadas não mandarem para o mesmo cliente:
-   - rodar `cd /home/claude/previas && python3 /home/claude/kit/registro.py trava`;
-   - se der TRAVADO, outra rodada está em andamento: encerrar dizendo isso no resumo;
+   - a rodada só acontece quando o Eliel pede na conversa. Nesse caso rodar `cd /home/claude/previas && python3 /home/claude/kit/registro.py trava --manual`;
+   - tarefa agendada ou qualquer rodada que o Eliel não pediu na própria conversa usa `registro.py trava` sem `--manual` e nunca passa da pausa;
+   - se der TRAVADO (pausado ou outra rodada em andamento): encerrar sem fazer nada no navegador, sem mensagem e sem notificação;
    - se der OK, fazer commit e push de rodada.json.
 5. Identidade de commit: user.name "eliel2439-lang", user.email "eliel2439-lang@users.noreply.github.com".
 

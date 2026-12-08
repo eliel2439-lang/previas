@@ -2,7 +2,9 @@
 # O telefone e guardado so como codigo (hash), para o numero do cliente nao ficar publico no GitHub.
 # uso:
 #   python3 registro.py trava            -> TRAVADO (outra rodada comecou ha menos de 50 min) ou OK (trava gravada)
+#   python3 registro.py trava --manual   -> o mesmo, mas passa pela pausa (SO quando o proprio Eliel pediu a rodada na conversa)
 #   python3 registro.py solta
+#   python3 registro.py pausa | libera     -> pausa: nenhuma rodada automatica comeca (TRAVADO pausado)
 #   python3 registro.py checa 31999511172 -> JA_ENVIADO <slug> <data> | NOVO
 #   python3 registro.py marca 31999511172 <slug> <whatsapp>
 import sys, json, hashlib, time, os, re
@@ -14,10 +16,13 @@ def le(p, d): return json.load(open(p)) if os.path.exists(p) else d
 cmd = sys.argv[1]
 if cmd == 'trava':
     t = le(TRAVA, {})
+    if t.get('pausado') and '--manual' not in sys.argv: print('TRAVADO pausado: rodada so quando o Eliel pedir na conversa'); sys.exit(1)
     if t.get('ativa') and time.time() - t.get('inicio', 0) < 50 * 60: print('TRAVADO', t); sys.exit(1)
-    json.dump({'ativa': True, 'inicio': time.time()}, open(TRAVA, 'w')); print('OK')
+    json.dump({'ativa': True, 'inicio': time.time(), 'pausado': bool(t.get('pausado'))}, open(TRAVA, 'w')); print('OK')
 elif cmd == 'solta':
-    json.dump({'ativa': False, 'fim': time.time()}, open(TRAVA, 'w')); print('OK')
+    t = le(TRAVA, {}); json.dump({'ativa': False, 'fim': time.time(), 'pausado': bool(t.get('pausado'))}, open(TRAVA, 'w')); print('OK')
+elif cmd in ('pausa', 'libera'):
+    t = le(TRAVA, {}); t['pausado'] = cmd == 'pausa'; json.dump(t, open(TRAVA, 'w')); print('OK', 'pausado' if t['pausado'] else 'liberado')
 elif cmd == 'checa':
     r = le(ARQ, {}).get(h(sys.argv[2]))
     print(f"JA_ENVIADO {r['slug']} {r['data']}" if r else 'NOVO')
