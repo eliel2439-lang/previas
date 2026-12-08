@@ -34,6 +34,8 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 **Só o preço vai sozinho ao cliente.** Quando a mensagem do cliente pergunta o preço ("quanto fica?", "qual o valor?"), sozinha ou junto com domínio, hospedagem, manutenção, pagamento ou Google, vão três envios separados: `precos/mensagem-preco-1.txt`, `precos/mensagem-preco-2.txt` e o PDF. Mais nada.
 **Do preço para a frente, quem responde é o Eliel.** Qualquer outra pergunta ou objeção, antes ou depois do preço, não é respondida: vai para o resumo.
 
+**Aviso no grupo Gustavo para tudo o que é com o Eliel.** Toda resposta de cliente que não é liberação do site nem pergunta de preço (domínio, prazo, "quero fechar", "achei caro", desconto, "me liga", qualquer dúvida) não é respondida, mas vira aviso no grupo Gustavo na mesma rodada: `Responder: <número do cliente> (WhatsApp N) - <assunto em 2 ou 3 palavras>`. Um aviso por cliente por pergunta nova; nunca link nem texto do cliente no grupo. Mesma conferência antes do Enter (topo começa com "Gustavo", caixa tem o número).
+
 **Logo depois de mandar o preço, postar no grupo Gustavo** (o mesmo grupo onde vai o número de quem recebeu o site; se aquele WhatsApp não tiver o grupo, postar por outro que tenha):
 - texto: `Preço enviado: <número do cliente> (WhatsApp N)`;
 - antes do Enter, `javascript_tool` conferindo que o topo começa com "Gustavo" e a caixa tem o número;
@@ -62,12 +64,11 @@ Cada comando faz uma passada só, manda o passo que cada cliente tem direito naq
 
 | Lista | Passo 1 (1 dia depois) | Passo 2 (1 dia depois do 1) | Passo 3 (1 dia depois do 2) |
 |---|---|---|---|
-| Site enviado | `followup/site-1.txt` | `followup/site-2.txt` (trocar [link] pelo link da prévia: `https://eliel2439-lang.github.io/previas/<slug>/`, o slug vem do `registro.py fu`) | áudio `followup/audio-site.*` |
-| Proposta enviada | `followup/preco-1.txt` | `followup/preco-2.txt` | áudio `followup/audio-preco.*` |
+| Site enviado | `followup/site-1.txt` | `followup/site-2.txt` (trocar [link] pelo link da prévia: `https://eliel2439-lang.github.io/previas/<slug>/`, o slug vem do `registro.py fu`) | áudio: **quem manda é o Eliel**. Eu não envio nada; só listo no resumo |
+| Proposta enviada | `followup/preco-1.txt` | `followup/preco-2.txt` | áudio: **quem manda é o Eliel**. Eu não envio nada; só listo no resumo |
 
-- Depois do passo 3, para. Nada mais automático para aquele cliente.
+- Eu mando só os passos 1 e 2. Nunca envio áudio. No resumo, listar "Dia do áudio" com número e WhatsApp de quem recebeu o passo 2 há 1 dia ou mais e continua em silêncio, para o Eliel mandar o áudio na mão. Depois disso, nada mais automático para aquele cliente.
 - Quando o preço vai, o follow-up do site para e começa o do preço (a conversa muda de lista).
-- Áudio que não estiver na pasta `followup/`: o passo 3 não vai e o resumo avisa que falta o áudio.
 - `preco-2.txt` tem a data da promoção: depois de `precos/validade.txt`, não mandar e avisar o Eliel.
 - Vale também quando o preço foi o Eliel que mandou na mão (a conversa tem o PDF "Proposta Comercial" ou o texto de preço): pôr na lista "Proposta enviada" e seguir daí.
 
@@ -75,11 +76,11 @@ Cada comando faz uma passada só, manda o passo que cada cliente tem direito naq
 1. `followup.js` com `LISTA = 'Site enviado'` (comando "follow-up do site") ou `LISTA = 'Proposta enviada'` (comando "follow-up da proposta"). Candidatos: `nossa: true`, `nao_lida: false`, `dias >= 1`. WhatsApp sem candidato: ir para o próximo.
 2. Para cada candidato: abrir a conversa, pegar o número no topo, `cd /home/claude/previas && python3 /home/claude/kit/registro.py fu <telefone>`.
    - `PARADO` com data: pular.
-   - Passo a mandar = `FU_SITE` (ou `FU_PRECO`) + 1, e só se o último passo (ou o envio do site/preço) foi em outro dia. Passo 4 ou mais: pular.
+   - Passo a mandar = `FU_SITE` (ou `FU_PRECO`) + 1, e só se o último passo (ou o envio do site/preço) foi em outro dia. Passo 3: não enviar, só pôr na lista "Dia do áudio" do resumo. Passo 4 ou mais: pular.
    - Conferir nas últimas mensagens que o cliente não respondeu nada depois da nossa última mensagem. Se respondeu, `parar` e pular.
-3. Enviar o texto exatamente como está no arquivo, com a trava de sempre (`javascript_tool` que confere o número no topo e o começo do texto na caixa antes do Return). Áudio: botão de anexar, `file_upload` com o arquivo, conferir o topo, Return.
+3. Enviar o texto exatamente como está no arquivo, com a trava de sempre (`javascript_tool` que confere o número no topo e o começo do texto na caixa antes do Return).
 4. `registro.py fu-marca <telefone> site|preco <passo>`, commit e push de enviados.json.
-5. Resumo no fim do comando, por WhatsApp: quantos receberam o passo 1, 2 e 3, quem foi pulado porque respondeu (esses são para o Eliel ver) e se faltou áudio.
+5. Resumo no fim do comando, por WhatsApp: quantos receberam o passo 1 e o 2, a lista "Dia do áudio" (número e WhatsApp) e quem foi pulado porque respondeu (esses são para o Eliel ver).
 
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.
