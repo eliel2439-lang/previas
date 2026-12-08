@@ -216,14 +216,16 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 ## 4. Fim da rodada
 1. `python3 /home/claude/kit/registro.py solta`, depois commit e push de rodada.json.
 2. Fechar as abas que a rodada abriu, menos o WhatsApp. Voltar o filtro da lista de conversas para "Tudo".
-3. Resumo com `SendUserMessage`, curto, por WhatsApp/navegador:
-   - **Enviados:** marca, cidade, modelo usado e link;
-   - **Responderam depois do site** (vem primeiro no resumo; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para o Eliel copiar.
-     - A sugestão segue a skill `mensagem-cliente-whatsapp`, se ela estiver disponível; senão, o padrão: curta, direta, sem emoji, sem elogio, tratando por "você", sem adiantar o que a pessoa não perguntou.
-     - **Nunca enviar** a sugestão ao cliente. Quem responde é o Eliel. Não abrir essas conversas (ficam não lidas).
-   - **Para o Eliel responder:** quem perguntou preço, domínio ou outra coisa, com o que a pessoa perguntou;
-   - **Pulados ou com erro:** o motivo (sem dados, outro segmento, site não abriu, navegador fora do ar, painel deslogado…).
-   - Se não houve nada novo, dizer em uma linha.
+3. Resumo com `SendUserMessage`, curto. **Só entra o que o Eliel precisa ver ou fazer.** Nada de lista de "obrigado", "oi", recusas, respostas automáticas ou propaganda.
+   - **Responderam depois do site** (vem primeiro; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para copiar.
+     - A sugestão segue a skill `mensagem-cliente-whatsapp`, se ela estiver disponível; senão: curta, direta, sem emoji, sem elogio, tratando por "você", sem adiantar o que a pessoa não perguntou.
+     - **Nunca enviar** a sugestão ao cliente. Não abrir essas conversas (ficam não lidas).
+   - **Enviados:** marca, cidade (ou "sem endereço"), modelo e link.
+   - **Para o Eliel responder:** só cliente que perguntou algo de verdade (preço, domínio, prazo, como funciona) ou demonstrou interesse com condição. Com o que a pessoa perguntou.
+   - **Problemas:** só o que travou a rodada ou um cliente (WhatsApp deslogado, painel deslogado, site que não abriu, outro segmento), em uma linha cada.
+   - **Fica de fora:** "obrigado", "oi", "ok" sem pedido, recusas ("já tenho site", "sem interesse"), respostas automáticas, mensagens de empresa/propaganda, conversas pessoais.
+   - **Se não houve nada disso:** não mandar mensagem nem notificação. Rodada sem novidade é silenciosa.
+   - Notificação (`PushNotification`) só quando houver enviado, cliente para responder ou problema; o texto segue o mesmo filtro.
 
 ## Arquivos do kit
 - **Scripts:**
