@@ -1,6 +1,6 @@
 ---
 name: previa-automatica
-description: Rodada automática de prévias de site da ES Soluções Digitais. Passa nos WhatsApps do Eliel, acha quem liberou o envio ("pode enviar"), monta o site no modelo certo, publica a prévia, envia a mensagem padrão e o link, marca a conversa e deixa o resumo. Use em toda rodada agendada de prévias, ou quando o Eliel pedir para rodar as prévias.
+description: Rodada automática de prévias de site da ES Soluções Digitais. Passa nos WhatsApps do Eliel, acha quem liberou o envio ("pode enviar"), monta o site no modelo certo, publica a prévia, envia a mensagem padrão e o link, marca a conversa e deixa o resumo. Use quando o Eliel pedir na conversa para rodar as prévias. Não roda por tarefa agendada.
 ---
 
 # Prévia automática (ES Soluções Digitais)
@@ -22,6 +22,12 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 - **Foto:** sem foto da pessoa, o site usa as iniciais (o `finaliza.py` faz sozinho). Nunca usar foto de outra pessoa.
 - **Erro:** se um passo falhar duas vezes, pular o cliente, não enviar nada para ele e anotar no resumo. Nunca enviar link de site que não abriu.
 
+## Abas (vale para toda rodada)
+- A rodada só roda quando o Eliel pede, na própria conversa em que ele pediu. Nunca por tarefa agendada: uma sessão nova não enxerga as abas que já estão abertas e acaba abrindo outro WhatsApp em cada navegador.
+- Em cada navegador, `tabs_context_mcp` primeiro. Se o grupo de abas já tem uma aba de web.whatsapp.com, usar sempre essa. Se ela mostrar "Usar nesta janela", clicar e esperar uns 30 s.
+- Só se o navegador não tiver nenhuma aba do WhatsApp no grupo: `tabs_context_mcp` com `createIfEmpty` e abrir o WhatsApp nessa mesma aba vazia. Nunca duas abas de WhatsApp no mesmo navegador.
+- A aba do WhatsApp nunca é fechada: ela fica para a próxima rodada. No fim, fechar só as outras (painel, Google, prévias).
+
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.
 2. Kit: `git clone --depth 1 -b kit https://github.com/eliel2439-lang/previas /home/claude/kit`
@@ -38,7 +44,7 @@ O site leva menos de 30 s para montar; o tempo vai em navegador, esperas e passo
 Os scripts `.js` do kit são colados inteiros no `javascript_tool` (ler o arquivo e passar o texto). Se um deles der erro ou devolver algo estranho, fazer aquele passo do jeito manual das seções 2 e 3.
 
 ### Passo 1. Varrer cada WhatsApp (2 chamadas por WhatsApp, mais 1 por cliente)
-1. `select_browser`, `tabs_context_mcp` e usar a aba do WhatsApp que já está no grupo de abas (abrir aba nova custa 30 a 60 s e tira o WhatsApp da aba do Eliel).
+1. `select_browser`, `tabs_context_mcp` e usar a aba do WhatsApp que já está no grupo de abas, como manda a seção "Abas" (abrir aba nova custa 30 a 60 s e tira o WhatsApp da aba do Eliel).
 2. Colar `varre.js`. Ele devolve:
    - `status: "recarregando"` ou `"carregando"`: esperar uns 30 s e rodar de novo;
    - `aceites`: quem liberou, já com número, marca (tirada da mensagem do Eliel), `ja_enviado`, `tem_pedido` e as últimas mensagens;
@@ -85,7 +91,7 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 - Em cada navegador:
   1. Pegar as abas com `tabs_context_mcp`.
      - Se o grupo já tiver uma aba do WhatsApp, usar essa (não abrir outra).
-     - Senão, abrir web.whatsapp.com numa aba nova e esperar de 30 a 60 s, até a lista de conversas aparecer (ela assume a sessão do WhatsApp daquele navegador, sem QR).
+     - Senão (só nesse caso), `tabs_context_mcp` com `createIfEmpty`, abrir web.whatsapp.com nessa aba vazia e esperar de 30 a 60 s, até a lista de conversas aparecer (ela assume a sessão do WhatsApp daquele navegador, sem QR).
      - Se aparecer "WhatsApp está aberto em outra janela", clicar em "Usar aqui".
   2. Clicar no filtro "Não lidas". Grupos são ignorados.
   3. Para cada conversa não lida, abrir e ler as últimas mensagens com screenshot ou `get_page_text`.
@@ -216,7 +222,7 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 
 ## 4. Fim da rodada
 1. `python3 /home/claude/kit/registro.py solta`, depois commit e push de rodada.json.
-2. Fechar as abas que a rodada abriu, menos o WhatsApp. Voltar o filtro da lista de conversas para "Tudo".
+2. Fechar as abas que a rodada abriu, menos o WhatsApp, que nunca fecha (fica para a próxima rodada). Voltar o filtro da lista de conversas para "Tudo".
 3. Resumo com `SendUserMessage`, curto. **Só entra o que o Eliel precisa ver ou fazer.** Nada de lista de "obrigado", "oi", recusas, respostas automáticas ou propaganda.
    - **Responderam depois do site** (vem primeiro; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para copiar.
      - A sugestão segue a skill `mensagem-cliente-whatsapp`, se ela estiver disponível; senão: curta, direta, sem emoji, sem elogio, tratando por "você", sem adiantar o que a pessoa não perguntou.
