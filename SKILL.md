@@ -39,6 +39,8 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 - antes do Enter, `javascript_tool` conferindo que o topo começa com "Gustavo" e a caixa tem o número;
 - nunca mandar link nem o texto do preço no grupo.
 
+**E mudar a conversa de lista:** `lista.js` com `POR = 'Proposta enviada'` e `TIRA = 'Site enviado'` (sai de "Site enviado", entra em "Proposta enviada"). Se a lista "Proposta enviada" não existir naquele WhatsApp, criar uma vez com "Nova lista", com esse nome exato (seção G).
+
 **Como decidir:** o `varre.js` devolve `pergunta = {assuntos, eliel, motivo}` em `apos_site` e `outras` (regra de `precos/classifica.js`). Só vale quando `assuntos` tem `preco` e `eliel` é false. É pista: abrir a conversa, ler as últimas mensagens do cliente e só mandar se for mesmo pergunta de preço e o Eliel tiver oferecido o site naquela conversa. Desconto, "achei caro", "faz por X", "quero fechar", loja virtual etc. não são pergunta de preço: vão para o Eliel.
 
 **Regras do envio do preço:**
@@ -47,6 +49,34 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 - PRECO_VENCIDO (passou de `precos/validade.txt`): não mandar e avisar o Eliel que precisa do texto e do PDF novos.
 - Envio: `javascript_tool` que trava se o topo não for o número do cliente; cada mensagem digitada parágrafo por parágrafo com `key` "shift+Enter shift+Enter" entre eles; conferir que a caixa começa com o início do arquivo; Return. PDF: botão de anexar, "Documento", `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`), conferir o nome na prévia e o topo, Return.
 - No resumo da rodada: "Preço enviado: <nome ou número> (WhatsApp N)".
+
+## Follow-up (só para quem ficou em silêncio) — vale só se existir /home/claude/kit/followup/ativo
+Sem o arquivo `followup/ativo`, nenhum follow-up é enviado.
+
+**Quem recebe:** conversa da lista "Site enviado" ou "Proposta enviada" em que a última mensagem é nossa e o cliente não respondeu nada depois. Respondeu qualquer coisa (até "obrigado"): `registro.py parar <telefone>` e nunca mais follow-up automático; daí é com o Eliel. Se o Eliel escreveu na conversa algo que não é nosso texto automático, ele assumiu: `parar` também.
+
+**Sequência (um passo por dia, de segunda a sábado, das 8h às 19h):**
+
+| Lista | Passo 1 (1 dia depois) | Passo 2 (1 dia depois do 1) | Passo 3 (1 dia depois do 2) |
+|---|---|---|---|
+| Site enviado | `followup/site-1.txt` | `followup/site-2.txt` (trocar [link] pelo link da prévia: `https://eliel2439-lang.github.io/previas/<slug>/`, o slug vem do `registro.py fu`) | áudio `followup/audio-site.*` |
+| Proposta enviada | `followup/preco-1.txt` | `followup/preco-2.txt` | áudio `followup/audio-preco.*` |
+
+- Depois do passo 3, para. Nada mais automático para aquele cliente.
+- Quando o preço vai, o follow-up do site para e começa o do preço (a conversa muda de lista).
+- Áudio que não estiver na pasta `followup/`: o passo 3 não vai e o resumo avisa que falta o áudio.
+- `preco-2.txt` tem a data da promoção: depois de `precos/validade.txt`, não mandar e avisar o Eliel.
+- Vale também quando o preço foi o Eliel que mandou na mão (a conversa tem o PDF "Proposta Comercial" ou o texto de preço): pôr na lista "Proposta enviada" e seguir daí.
+
+**Como fazer em cada WhatsApp (depois da varredura):**
+1. `followup.js` com `LISTA = 'Site enviado'` e depois com `LISTA = 'Proposta enviada'`. Candidatos: `nossa: true`, `nao_lida: false`, `dias >= 1`.
+2. Para cada candidato: abrir a conversa, pegar o número no topo, `cd /home/claude/previas && python3 /home/claude/kit/registro.py fu <telefone>`.
+   - `PARADO` com data: pular.
+   - Passo a mandar = `FU_SITE` (ou `FU_PRECO`) + 1, e só se o último passo (ou o envio do site/preço) foi em outro dia. Passo 4 ou mais: pular.
+   - Conferir nas últimas mensagens que o cliente não respondeu nada depois da nossa última mensagem. Se respondeu, `parar` e pular.
+3. Enviar o texto exatamente como está no arquivo, com a trava de sempre (`javascript_tool` que confere o número no topo e o começo do texto na caixa antes do Return). Áudio: botão de anexar, `file_upload` com o arquivo, conferir o topo, Return.
+4. `registro.py fu-marca <telefone> site|preco <passo>`, commit e push de enviados.json.
+5. No resumo: "Follow-up <passo> (site ou preço) para <nome ou número> (WhatsApp N)".
 
 ## 1. Preparar a sessão (uma vez por rodada)
 1. Repositório das prévias: `add_repo` eliel2439-lang/previas com `access: "push"`, depois clonar em /home/claude/previas.
@@ -99,7 +129,7 @@ Na ordem, no mesmo `browser_batch` (troque NUM pelo fim do número, ex. 9999-434
 6. `key` Return, `wait` 1, `type` o link, `wait` 3.
 7. `javascript_tool`: `const h=document.querySelector('#main header').innerText, f=document.querySelector('#main footer').innerText; if(!h.includes('NUM') || !f.includes('SLUG')) throw new Error('conversa errada'); 'ok'`
 8. `key` Return, `wait` 2, `left_click` no X da busca (477,86), `wait` 1.
-9. `javascript_tool` com `lista.js` (trocando NUM): "ok" ou "ja estava" = certo; "sem lista" = criar a lista "Site enviado" uma vez pelo menu (seção G); outro resultado = fazer a seção G do jeito manual.
+9. `javascript_tool` com `lista.js` (trocando NUM; `POR = 'Site enviado'`, `TIRA = ''`): "ok" ou "ja estava" = certo; "sem lista" = criar a lista "Site enviado" uma vez pelo menu (seção G); outro resultado = fazer a seção G do jeito manual.
 O `browser_batch` para no primeiro erro: se parou numa trava, nada foi enviado depois dela. Olhar o screenshot e resolver.
 
 ### Passo 5. Fim
@@ -215,10 +245,11 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 2. Em outra mensagem, só o link https://eliel2439-lang.github.io/previas/<slug>/ e Enter.
 3. Conferir no screenshot que as duas mensagens saíram.
 
-### G. Lista "Site enviado"
+### G. Listas "Site enviado" e "Proposta enviada"
 1. Abrir o menu da conversa (clique direito nela na lista, ou a setinha que aparece ao passar o mouse) e escolher "Adicionar à lista".
-2. Marcar "Site enviado".
-3. Se a lista não existir nesse WhatsApp, criar com "Nova lista", com esse nome exato.
+2. Site enviado: marcar "Site enviado". Preço enviado: marcar "Proposta enviada" e desmarcar "Site enviado".
+3. Se a lista não existir nesse WhatsApp, criar com "Nova lista", com o nome exato.
+4. Cada conversa fica numa lista só, a da etapa em que está.
 
 ### H. Grupo "Gustavo"
 1. Buscar "Gustavo" na pesquisa do WhatsApp e abrir o grupo com esse nome.
@@ -244,7 +275,7 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 1. `python3 /home/claude/kit/registro.py solta`, depois commit e push de rodada.json.
 2. Fechar as abas que a rodada abriu, menos o WhatsApp, que nunca fecha (fica para a próxima rodada). Voltar o filtro da lista de conversas para "Tudo".
 3. Resumo com `SendUserMessage`, curto. **Só entra o que o Eliel precisa ver ou fazer.** Nada de lista de "obrigado", "oi", recusas, respostas automáticas ou propaganda.
-   - **Responderam depois do site** (vem primeiro; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para copiar.
+   - **Responderam depois do site ou do preço** (vem primeiro; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para copiar.
      - A sugestão segue a skill `mensagem-cliente-whatsapp`, se ela estiver disponível; senão: curta, direta, sem emoji, sem elogio, tratando por "você", sem adiantar o que a pessoa não perguntou.
      - **Nunca enviar** a sugestão ao cliente. Não abrir essas conversas (ficam não lidas).
    - **Enviados:** marca, cidade (ou "sem endereço"), modelo e link.
@@ -264,7 +295,7 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
   - `cliente.py` faz a ficha do cliente a partir do resultado do painel;
   - `lote.py` monta, confere, testa e publica vários clientes de uma vez;
   - `semendereco.py` tira cidade e endereço (cliente sem endereço);
-  - `varre.js` varre um WhatsApp numa chamada; `foto.js` abre a foto de perfil; `lista.js` põe a conversa na lista "Site enviado" (colar no `javascript_tool`);
+  - `varre.js` varre um WhatsApp numa chamada; `foto.js` abre a foto de perfil; `lista.js` põe a conversa na lista "Site enviado" ou "Proposta enviada"; `followup.js` lista quem está em silêncio numa lista (colar no `javascript_tool`);
   - `prepara.sh` instala o necessário.
 - **Modelos:**
   - `bases/` tem o modelo geral (base-m masculino, base-f feminino) e o perfil dos modelos por área (base-area.json);
