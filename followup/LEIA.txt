@@ -1,0 +1,8 @@
+Follow-up automático (só para quem ficou em silêncio):
+- site-1.txt: 1 dia depois do site | site-2.txt: 1 dia depois do site-1 ([link] = link da prévia) | audio-site.*: 1 dia depois do site-2
+- preco-1.txt: 1 dia depois do preço | preco-2.txt: 1 dia depois do preco-1 | audio-preco.*: 1 dia depois do preco-2
+Os áudios são gravados pelo Eliel e ficam aqui como audio-site.<ext> e audio-preco.<ext>. Se o áudio não estiver aqui, o 3º passo não vai e o resumo avisa.
+Roteiros sugeridos para os áudios:
+- site: "Olá, aqui é o Eliel, da ES Soluções Digitais. Te mandei o site uns dias atrás e queria saber o que você achou. Se quiser ajustar alguma coisa, cor, foto, serviço, é só me falar que eu deixo do seu jeito. Fico no aguardo."
+- preço: "Olá, aqui é o Eliel, da ES Soluções Digitais. Te mandei a proposta do site uns dias atrás e queria saber o que você achou. Lembrando que, fechando até quinta, 10/12, a atualização do seu perfil no Google sai de graça, e você só paga depois que o site estiver pronto e aprovado por você. Se ficou qualquer dúvida, me chama aqui que eu te explico. Fico no aguardo."
+As mensagens com data (preco-2 e mensagem-preco-2) só valem até precos/validade.txt.

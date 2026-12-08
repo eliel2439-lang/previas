@@ -9,6 +9,9 @@
 #   python3 registro.py marca 31999511172 <slug> <whatsapp>
 #   python3 registro.py preco 31999511172          -> assuntos ja respondidos (JA preco,dominio...) e PODE | VENCIDO
 #   python3 registro.py preco-marca 31999511172 <whatsapp> <assunto>
+#   python3 registro.py fu 31999511172            -> estado do follow-up: SLUG <slug> SITE_EM <data> PRECO_EM <data|-> FU_SITE <n> <data|-> FU_PRECO <n> <data|-> PARADO <data|->
+#   python3 registro.py fu-marca 31999511172 site|preco <n>   (n = 1, 2 ou 3, o passo que acabou de ir)
+#   python3 registro.py parar 31999511172         (cliente respondeu ou o Eliel assumiu: nunca mais follow-up automático)
 import sys, json, hashlib, time, os, re
 REPO = os.environ.get('PREVIAS', '/home/claude/previas')
 ARQ = f'{REPO}/enviados.json'; TRAVA = f'{REPO}/rodada.json'
@@ -40,3 +43,16 @@ elif cmd == 'preco-marca':
     d = le(ARQ, {}); r = d.setdefault(h(sys.argv[2]), {'slug': '', 'whatsapp': sys.argv[3] if len(sys.argv) > 3 else '', 'data': ''})
     r.setdefault('respondido', {})[sys.argv[4] if len(sys.argv) > 4 else 'preco'] = time.strftime('%Y-%m-%d %H:%M')
     json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0); print('OK')
+elif cmd == 'fu':
+    r = le(ARQ, {}).get(h(sys.argv[2]), {})
+    fs = r.get('fu_site', {}); fp = r.get('fu_preco', {})
+    print('SLUG', r.get('slug') or '-', 'SITE_EM', (r.get('data') or '-').replace(' ', '_'), 'PRECO_EM', r.get('respondido', {}).get('preco', '-').replace(' ', '_'),
+          'FU_SITE', fs.get('n', 0), fs.get('data', '-').replace(' ', '_'), 'FU_PRECO', fp.get('n', 0), fp.get('data', '-').replace(' ', '_'),
+          'PARADO', r.get('parado', '-').replace(' ', '_'))
+elif cmd == 'fu-marca':
+    d = le(ARQ, {}); r = d.setdefault(h(sys.argv[2]), {'slug': '', 'whatsapp': '', 'data': ''})
+    r['fu_' + sys.argv[3]] = {'n': int(sys.argv[4]), 'data': time.strftime('%Y-%m-%d %H:%M')}
+    json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0); print('OK')
+elif cmd == 'parar':
+    d = le(ARQ, {}); r = d.setdefault(h(sys.argv[2]), {'slug': '', 'whatsapp': '', 'data': ''})
+    r['parado'] = time.strftime('%Y-%m-%d %H:%M'); json.dump(d, open(ARQ, 'w'), ensure_ascii=False, indent=0); print('OK')

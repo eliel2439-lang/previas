@@ -1,6 +1,6 @@
 // varre.js — varredura de UM WhatsApp numa chamada só (colar inteiro no javascript_tool, na aba do WhatsApp).
 // Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], apos_site:[{titulo, quando, mensagem}], outras:[...]}
-//   apos_site = quem ja recebeu o site (lista "Site enviado") e respondeu depois. NAO abre essas conversas: ficam nao lidas.
+//   apos_site = quem ja recebeu o site ou o preco (listas "Site enviado" e "Proposta enviada") e respondeu depois. NAO abre essas conversas: ficam nao lidas.
 //   pergunta = {assuntos, eliel, motivo}: o que o cliente perguntou (preco, dominio, hospedagem, manutencao, pagamento, prazo, google, dono).
 //   eliel: true = nao responder (vai para o resumo). Conferir abrindo a conversa antes de responder.
 //   status "recarregando": a aba estava em "Usar nesta janela"; esperar ~30 s e rodar de novo.
@@ -16,18 +16,29 @@ else {
   const clica = el => ['mousedown', 'mouseup', 'click'].forEach(t => el.dispatchEvent(new MouseEvent(t, { bubbles: true, cancelable: true, view: window })));
   const filtro = txt => [...document.querySelectorAll('#side button, #side [role="tab"]')].find(b => norm(b.innerText.trim()).startsWith(norm(txt)));
   const naoLida = t => /mensage(m|ns) n[aã]o lida/i.test(t);
-  // 1) respostas depois do site: conversas da lista "Site enviado" com mensagem nao lida (NAO abre: continuam nao lidas para o Eliel)
-  const apos_site = [];
-  const fSE = filtro('Site enviado');
-  if (fSE) {
-    clica(fSE); await sleep(1500);
+  // 1) respostas depois do site ou do preço: conversas das listas "Site enviado" e "Proposta enviada" com mensagem nao lida
+  //    (NAO abre: continuam nao lidas para o Eliel). Lista escondida em "Mais listas" tambem vale.
+  const abreLista = async nome => {
+    let f = filtro(nome); if (f) { clica(f); await sleep(1500); return true; }
+    const mais = [...document.querySelectorAll('#side button')].find(b => /Mais listas/i.test(b.getAttribute('aria-label') || b.innerText));
+    if (!mais) return false;
+    clica(mais); await sleep(700);
+    const it = [...document.querySelectorAll('[role="menuitem"], [role="application"] li, div[role="button"]')].find(e => e.innerText.trim() === nome);
+    if (!it) { document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); return false; }
+    clica(it); await sleep(1500); return true;
+  };
+  const apos_site = []; const listas = {};
+  for (const nome of ['Site enviado', 'Proposta enviada']) {
+    listas[nome] = await abreLista(nome);
+    if (!listas[nome]) continue;
     for (const r of document.querySelectorAll('#pane-side [role="row"], #pane-side [role="listitem"]')) {
       if (!naoLida(r.innerText)) continue;
       const ls = r.innerText.split('\n').map(s => s.trim()).filter(Boolean).filter(l => !naoLida(l));
       const h = ls.findIndex((l, k) => k > 0 && /^(\d{1,2}:\d{2}|ontem|hoje|segunda|terça|terca|quarta|quinta|sexta|sábado|sabado|domingo|\d{2}\/\d{2}\/\d{4})/i.test(l));
-      apos_site.push({ titulo: ls[0], quando: h > 0 ? ls[h] : '', mensagem: ls.slice(h > 0 ? h + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ') });
+      apos_site.push({ titulo: ls[0], lista: nome, quando: h > 0 ? ls[h] : '', mensagem: ls.slice(h > 0 ? h + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ') });
     }
   }
+  const fSE = listas['Site enviado'];
   // classificacao das perguntas (copia de precos/classifica.js)
   const ASSUNTOS = {
     preco: /\b(quanto (fica|custa|e|sai|seria|cobra|ficaria|custaria|sairia|voce cobra)|qual (o |e o |seria o )?(valor|preco|investimento)|valor|valores|preco|precos|investimento|orcamento|custo)\b/,
@@ -91,5 +102,5 @@ else {
     });
   }
   const fT = filtro('Tudo'); if (fT) clica(fT);
-  JSON.stringify({ status: 'ok', aceites, apos_site, outras, lista_site_enviado: !!fSE });
+  JSON.stringify({ status: 'ok', aceites, apos_site, outras, listas });
 }
