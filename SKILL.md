@@ -41,7 +41,8 @@ Os scripts `.js` do kit são colados inteiros no `javascript_tool` (ler o arquiv
 2. Colar `varre.js`. Ele devolve:
    - `status: "recarregando"` ou `"carregando"`: esperar uns 30 s e rodar de novo;
    - `aceites`: quem liberou, já com número, marca (tirada da mensagem do Eliel), `ja_enviado`, `tem_pedido` e as últimas mensagens;
-   - `outras`: as não lidas que não são liberação (vão para o resumo, sem resposta).
+   - `apos_site`: quem já recebeu o site (lista "Site enviado") e respondeu depois. O script não abre essas conversas, então continuam não lidas no WhatsApp do Eliel;
+   - `outras`: as não lidas que não são liberação (vão para o resumo, sem resposta). Conferir os números de `outras` com `registro.py checa`: se der JA_ENVIADO, também é resposta depois do site (cliente que recebeu antes de existir a lista).
 3. Olhar cada aceite: só vale se `tem_pedido` for true, `ja_enviado` false e `conversa_certa` true. Confirmar também com `registro.py checa`.
 4. Foto de cada aceite, num `browser_batch` só: abrir a conversa (busca pelo número e clique no resultado), colar `foto.js`; se ele devolver "foto aberta", `zoom` 448,94,1088,734 (scale 1, save_to_disk) e `key` Escape. "sem foto" = iniciais.
    - Não apertar Esc antes de a foto abrir: Esc fecha a conversa.
@@ -217,6 +218,9 @@ Seção 4 (soltar a trava, fechar abas extras, resumo).
 2. Fechar as abas que a rodada abriu, menos o WhatsApp. Voltar o filtro da lista de conversas para "Tudo".
 3. Resumo com `SendUserMessage`, curto, por WhatsApp/navegador:
    - **Enviados:** marca, cidade, modelo usado e link;
+   - **Responderam depois do site** (vem primeiro no resumo; são os clientes quentes): WhatsApp, nome ou número, o que a pessoa escreveu e uma **sugestão de resposta** pronta para o Eliel copiar.
+     - A sugestão segue a skill `mensagem-cliente-whatsapp`, se ela estiver disponível; senão, o padrão: curta, direta, sem emoji, sem elogio, tratando por "você", sem adiantar o que a pessoa não perguntou.
+     - **Nunca enviar** a sugestão ao cliente. Quem responde é o Eliel. Não abrir essas conversas (ficam não lidas).
    - **Para o Eliel responder:** quem perguntou preço, domínio ou outra coisa, com o que a pessoa perguntou;
    - **Pulados ou com erro:** o motivo (sem dados, outro segmento, site não abriu, navegador fora do ar, painel deslogado…).
    - Se não houve nada novo, dizer em uma linha.

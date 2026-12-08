@@ -1,5 +1,6 @@
 // varre.js — varredura de UM WhatsApp numa chamada só (colar inteiro no javascript_tool, na aba do WhatsApp).
-// Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], outras:[...]}
+// Devolve JSON: {status, aceites:[{numero, titulo, preview, marca, ja_enviado, tem_pedido, ultimas}], apos_site:[{titulo, quando, mensagem}], outras:[...]}
+//   apos_site = quem ja recebeu o site (lista "Site enviado") e respondeu depois. NAO abre essas conversas: ficam nao lidas.
 //   status "recarregando": a aba estava em "Usar nesta janela"; esperar ~30 s e rodar de novo.
 //   status "carregando": o WhatsApp ainda nao abriu; esperar e rodar de novo.
 // So abre (e marca como lida) a conversa que parece liberacao. As outras ficam como estao (vao para o resumo).
@@ -12,6 +13,21 @@ else if (!document.querySelector('#pane-side')) { JSON.stringify({ status: 'carr
 else {
   const clica = el => ['mousedown', 'mouseup', 'click'].forEach(t => el.dispatchEvent(new MouseEvent(t, { bubbles: true, cancelable: true, view: window })));
   const filtro = txt => [...document.querySelectorAll('#side button, #side [role="tab"]')].find(b => norm(b.innerText.trim()).startsWith(norm(txt)));
+  const naoLida = t => /mensage(m|ns) n[aã]o lida/i.test(t);
+  // 1) respostas depois do site: conversas da lista "Site enviado" com mensagem nao lida (NAO abre: continuam nao lidas para o Eliel)
+  const apos_site = [];
+  const fSE = filtro('Site enviado');
+  if (fSE) {
+    clica(fSE); await sleep(1500);
+    for (const r of document.querySelectorAll('#pane-side [role="row"], #pane-side [role="listitem"]')) {
+      if (!naoLida(r.innerText)) continue;
+      const ls = r.innerText.split('\n').map(s => s.trim()).filter(Boolean).filter(l => !naoLida(l));
+      const h = ls.findIndex((l, k) => k > 0 && /^(\d{1,2}:\d{2}|ontem|hoje|segunda|terça|terca|quarta|quinta|sexta|sábado|sabado|domingo|\d{2}\/\d{2}\/\d{4})/i.test(l));
+      apos_site.push({ titulo: ls[0], quando: h > 0 ? ls[h] : '', mensagem: ls.slice(h > 0 ? h + 1 : 1).filter(l => !/^\d+$/.test(l)).join(' ') });
+    }
+  }
+  const jaRecebeu = new Set(apos_site.map(a => a.titulo));
+  // 2) liberacoes: filtro "Nao lidas"
   const fNL = filtro('Não lidas'); if (fNL) { clica(fNL); await sleep(1500); }
   const pane = document.querySelector('#pane-side');
   const visto = new Map();
@@ -33,7 +49,7 @@ else {
   const aceita = t => { const n = norm(t); return n.length > 0 && n.length <= 60 && !n.includes('?') && !NEG.test(n) && POS.test(n); };
   const aceites = [], outras = [];
   for (const it of visto.values()) {
-    if (it.grupo) continue;
+    if (it.grupo || jaRecebeu.has(it.titulo)) continue;
     if (!aceita(it.preview)) { outras.push({ titulo: it.titulo, preview: it.preview }); continue; }
     const cel = it.el.querySelector('[role="gridcell"]') || it.el;
     clica(cel);
@@ -50,5 +66,5 @@ else {
     });
   }
   const fT = filtro('Tudo'); if (fT) clica(fT);
-  JSON.stringify({ status: 'ok', aceites, outras });
+  JSON.stringify({ status: 'ok', aceites, apos_site, outras, lista_site_enviado: !!fSE });
 }
