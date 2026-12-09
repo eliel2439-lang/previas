@@ -10,7 +10,8 @@ O Eliel prospecta advogados pelo WhatsApp. Ele pergunta se pode enviar um site s
 ## Regras fixas (valem sempre)
 - **Senha:** nunca digitar senha nem escolher senha salva. Se o painel estiver deslogado, usar a busca no Google e avisar no resumo.
 - **O que pode ser enviado ao cliente:** só a mensagem padrão e o link da prévia (seção "Envio"). Nada mais.
-  - Exceção: pergunta de preço, quando o envio de preço estiver ligado (seção "Preço"), com aviso no grupo Gustavo. Fora isso, se o cliente perguntou domínio, prazo ou qualquer outra coisa, não responder: vai para o resumo. Quem responde é o Eliel.
+  - Exceção: pergunta de preço, quando o envio de preço estiver ligado (seção "Preço"), com aviso no grupo Gustavo.
+  - Exceção: "gostei" e "como funciona" depois do site (seção "Respostas 'gostei' e 'como funciona'"), com aviso no grupo Gustavo. Fora isso, se o cliente perguntou domínio, prazo ou qualquer outra coisa, não responder: vai para o resumo. Quem responde é o Eliel.
 - **Liberação:** vale qualquer "sim" simples depois da mensagem em que o Eliel pede para enviar o site ("pode enviar", "pode", "pode sim", "posso", "claro", "envia", "ok", "pode enviar o link", "manda", "por favor", "Pode, por favor").
   - Resposta com dúvida, condição ou recusa não é liberação.
 - **Sem repetir:** conversa que já está na lista "Site enviado", ou telefone que o `registro.py` aponta como enviado, é pulada.
@@ -34,7 +35,7 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 **Só o preço vai sozinho ao cliente.** Quando a mensagem do cliente pergunta o preço ("quanto fica?", "qual o valor?"), sozinha ou junto com domínio, hospedagem, manutenção, pagamento ou Google, vão três envios separados: `precos/mensagem-preco-1.txt`, `precos/mensagem-preco-2.txt` e o PDF. Mais nada.
 **Do preço para a frente, quem responde é o Eliel.** Qualquer outra pergunta ou objeção, antes ou depois do preço, não é respondida: vai para o resumo.
 
-**Aviso no grupo Gustavo para tudo o que é com o Eliel.** Toda resposta de cliente que não é liberação do site nem pergunta de preço (domínio, prazo, "quero fechar", "achei caro", desconto, "me liga", qualquer dúvida) não é respondida, mas vira aviso no grupo Gustavo na mesma rodada: `Responder: <número do cliente> (WhatsApp N) - <assunto em 2 ou 3 palavras>`. Um aviso por cliente por pergunta nova; nunca link nem texto do cliente no grupo. Mesma conferência antes do Enter (topo começa com "Gustavo", caixa tem o número).
+**Aviso no grupo Gustavo para tudo o que é com o Eliel.** Toda resposta de cliente que não é liberação do site, pergunta de preço, "gostei" nem "como funciona" (domínio, prazo, "quero fechar", "achei caro", desconto, "me liga", qualquer dúvida) não é respondida, mas vira aviso no grupo Gustavo na mesma rodada: `Responder: <número do cliente> (WhatsApp N) - <assunto em 2 ou 3 palavras>`. Um aviso por cliente por pergunta nova; nunca link nem texto do cliente no grupo. Mesma conferência antes do Enter (topo começa com "Gustavo", caixa tem o número).
 
 **Logo depois de mandar o preço, postar no grupo Gustavo** (o mesmo grupo onde vai o número de quem recebeu o site; se aquele WhatsApp não tiver o grupo, postar por outro que tenha):
 - texto: `Preço enviado: <número do cliente> (WhatsApp N)`;
@@ -51,6 +52,18 @@ Sem o arquivo `precos/ativo`, o preço não é enviado: a pergunta vai para o re
 - PRECO_VENCIDO (passou de `precos/validade.txt`): não mandar e avisar o Eliel que precisa do texto e do PDF novos.
 - Envio: `javascript_tool` que trava se o topo não for o número do cliente; cada mensagem digitada parágrafo por parágrafo com `key` "shift+Enter shift+Enter" entre eles; conferir que a caixa começa com o início do arquivo; Return. PDF: botão de anexar, "Documento", `file_upload` com `/mnt/user-data/outputs/Proposta Comercial.pdf` (se não existir, copiar de `precos/Proposta Comercial.pdf`), conferir o nome na prévia e o topo, Return.
 - No resumo da rodada: "Preço enviado: <nome ou número> (WhatsApp N)".
+
+## Respostas "gostei" e "como funciona" (automáticas, só depois do site)
+Valem só para quem já recebeu o site (lista "Site enviado", `apos_site` do `varre.js`). Antes do site, nada disso: aviso no grupo Gustavo. Decidir lendo as últimas mensagens do cliente na conversa, não só pela prévia.
+- **Só aprovação, sem pergunta** ("gostei", "ficou bom", "show", "top", "muito bom", "legal", "bacana", um joinha sozinho): mandar `respostas-auto/gostei.txt`.
+- **Pede explicação** ("como funciona?", "mais informações", "me explica", "quero saber mais", "gostei, como funciona?"): mandar `respostas-auto/como-funciona.txt`. Se o cliente responder "sim, manda os valores" depois dele, é pergunta de preço (seção "Preço").
+- **A mesma mensagem também pergunta o preço:** vai só o preço (seção "Preço"), que já cobre domínio, hospedagem, manutenção e pagamento. Com o preço desligado: aviso no grupo Gustavo.
+- **Qualquer outra coisa junto** (cor, foto, mudança no site, "não gostei", "já tenho site", prazo, fechar, ligar, reunião): não responder; aviso no grupo Gustavo. Na dúvida, não responder e avisar.
+- **Uma vez cada, por cliente:** antes, `cd /home/claude/previas && python3 /home/claude/kit/registro.py preco <telefone>`. Se `gostei` ou `como-funciona` já aparecer depois de JA, não mandar de novo (aviso no Gustavo). Quem já recebeu o "como funciona" não recebe o "gostei". Depois, `registro.py preco-marca <telefone> "WhatsApp N" gostei` (ou `como-funciona`), commit e push de enviados.json.
+- **Envio:** texto exatamente como está no arquivo, parágrafo por parágrafo com `key` "shift+Enter shift+Enter" entre eles, com a trava de sempre (`javascript_tool` que confere o número no topo e o começo do texto na caixa) antes do Return.
+- **Aviso no grupo Gustavo, logo depois:** `Respondido (gostei): <número do cliente> (WhatsApp N)` ou `Respondido (como funciona): <número do cliente> (WhatsApp N)`. Nunca link nem texto do cliente.
+- A conversa continua na lista "Site enviado". O cliente respondeu, então `registro.py parar <telefone>` (sai do follow-up; daí para a frente é com o Eliel, menos o preço).
+- No resumo da rodada: "Gostei respondido" / "Como funciona respondido": número (WhatsApp N).
 
 ## Follow-up (só para quem ficou em silêncio) — só quando o Eliel pede na conversa
 **A rodada de prévias nunca manda follow-up.** Ele sai só quando o Eliel fala na conversa:
