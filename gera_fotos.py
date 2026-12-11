@@ -40,10 +40,20 @@ for i, r in enumerate(refs):
         inp = cv2.GaussianBlur(inp, (0, 0), 18)
         bg = Image.fromarray(cv2.resize(inp, (W, H), interpolation=cv2.INTER_CUBIC)).convert('RGBA')
         os.makedirs(os.path.dirname(cache), exist_ok=True); bg.convert('RGB').save(cache)
+    # foto de busto curto (pouco corpo abaixo do rosto): o rosto fica na altura certa do quadro, nunca empurrado para baixo
+    # (senao fica escondido atras do cartao do nome no celular). Aumenta a escala ate o rosto ocupar no maximo metade da
+    # largura; se ainda faltar corpo, a base do recorte some em degrade em vez de descer a foto.
+    abaixo = cut.height - gcy; curto = cy + abaixo * s_ < H
+    if curto:
+        if r.mode == 'RGBA': cy = min(cy, H * 0.34)  # topo do site: rosto bem acima do cartao do nome
+        s_ = max(s_, min((H - cy) / abaixo, W * 0.5 / fw))
     nw, nh = int(cut.width * s_), int(cut.height * s_)
     pc = cut.resize((nw, nh), Image.LANCZOS)
     ox = int(round(cx - gcx * s_)); oy = int(round(cy - gcy * s_))
-    if oy + nh < H: oy = H - nh  # corpo ate o fim do quadro
+    if oy + nh < H * 0.92 and curto:
+        a = np.array(pc.getchannel('A')).astype(np.float32); fade = int(nh * 0.16)
+        a[nh - fade:] *= np.linspace(1, 0, fade)[:, None]; pc.putalpha(Image.fromarray(a.astype(np.uint8)))
+    elif oy + nh < H: oy = H - nh  # corpo ate o fim do quadro
     bg.alpha_composite(pc, (ox, oy)) if (ox >= 0 and oy >= 0) else None
     if ox < 0 or oy < 0:
         tmp = Image.new('RGBA', (W, H), (0, 0, 0, 0))
