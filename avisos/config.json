@@ -1,0 +1,34 @@
+{
+ "_leia": "Configuração da extensão ES Avisos do WhatsApp. Mudanças aqui chegam em todos os Chromes em até 10 minutos, sem reinstalar.",
+ "ativo": true,
+ "modo": "grupo",
+ "grupo": "",
+ "numero_principal": "",
+ "callmebot": {
+  "phone": "",
+  "apikey": ""
+ },
+ "espera_seg": 90,
+ "avisar": {
+  "site": true,
+  "preco": true,
+  "mensagem": true,
+  "midia": true,
+  "recusa": false,
+  "automatica": false
+ },
+ "whatsapps": {
+  "6645": "WhatsApp 1",
+  "0942": "WhatsApp 2",
+  "8100": "WhatsApp 3",
+  "9801": "WhatsApp 4",
+  "0320": "WhatsApp 5",
+  "0117": "WhatsApp 6",
+  "8755": "WhatsApp 7",
+  "6722": "WhatsApp 8",
+  "2663": "WhatsApp 9",
+  "8037": "WhatsApp 10",
+  "2704": "WhatsApp 11"
+ },
+ "teste": ""
+}
