@@ -30,5 +30,15 @@
   "8037": "WhatsApp 10",
   "2704": "WhatsApp 11"
  },
- "teste": "2026-12-11-1"
+ "teste": "2026-12-11-1",
+ "preco": {
+  "ativo": true,
+  "ate": "2026-12-31",
+  "mensagens": [
+   "Já vou te enviar a minha proposta comercial, mas adianto aqui os principais pontos.\n\nO site sai por *R$ 499*, valor único, sem mensalidade. A hospedagem não tem custo, e o domínio é gratuito no primeiro ano. Só a partir do segundo ano entra o domínio, de cerca de R$ 40 por ano, pago direto no Registro.br, e ele pode ficar no seu nome.\n\nA manutenção depois da finalização do site também é gratuita: troca de telefone, endereço, fotos ou serviços, sem custo.",
+   "Também trabalhamos com a atualização do perfil no Google, que é tão importante quanto o site, porque é a fachada da sua empresa no Google e a primeira coisa que o cliente vê quando pesquisa.\n\nA atualização do perfil é um serviço à parte, de R$ 299, mas estamos com uma promoção: fechando o site até quinta, 31/12, ela sai *gratuita*.\n\nE você não paga nada antecipado. O pagamento é só depois da entrega, em até 12x no cartão ou à vista no Pix."
+  ],
+  "pdf_url": "https://eliel2439-lang.github.io/previas/avisos/Proposta%20Comercial.pdf",
+  "pdf_nome": "Proposta Comercial.pdf"
+ }
 }
