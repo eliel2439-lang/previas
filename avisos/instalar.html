@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Instalar ES Avisos</title>
+<style>
+  :root { --verde: #127a4a; --fundo: #f4f7f5; --texto: #17231d; --suave: #5b6b62; --borda: #d7e1db; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 18px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  p.sub { color: var(--suave); margin: 0 0 28px; }
+  ol { list-style: none; padding: 0; margin: 0; counter-reset: p; }
+  li { counter-increment: p; background: #fff; border: 1px solid var(--borda); border-radius: 12px; padding: 18px 18px 18px 64px; margin-bottom: 14px; position: relative; }
+  li::before { content: counter(p); position: absolute; left: 18px; top: 16px; width: 32px; height: 32px; border-radius: 50%; background: var(--verde); color: #fff; font-weight: 700; display: grid; place-items: center; }
+  b { font-weight: 700; }
+  .copia { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  code { background: #eef3f0; border: 1px solid var(--borda); border-radius: 8px; padding: 8px 10px; font: 16px ui-monospace, Consolas, monospace; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  button { border: 0; border-radius: 8px; background: var(--verde); color: #fff; font: 600 16px system-ui, sans-serif; padding: 8px 14px; cursor: pointer; }
+  button.ok { background: #2f6b4f; }
+  .fim { color: var(--suave); font-size: 16px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Instalar a extensão ES Avisos</h1>
+  <p class="sub">Uma vez em cada Chrome de prospecção. Leva menos de 1 minuto.</p>
+  <ol>
+    <li>Abra a página de extensões: copie o endereço, cole na barra de endereço lá em cima e aperte Enter.
+      <div class="copia"><code id="url">chrome://extensions</code><button data-alvo="url">Copiar</button></div>
+    </li>
+    <li>Ligue <b>Modo do desenvolvedor</b>, no canto de cima à direita da página de extensões.</li>
+    <li>Clique em <b>Carregar sem compactação</b>. Na janela que abrir, cole este caminho na barra de cima, aperte Enter e clique em <b>Selecionar pasta</b>.
+      <div class="copia"><code id="pasta">C:\Users\eliel\Documents\ES Avisos do WhatsApp</code><button data-alvo="pasta">Copiar</button></div>
+    </li>
+    <li>Volte na aba do WhatsApp e aperte <b>F5</b>. Em uns 2 minutos chega no grupo Gustavo: <b>TESTE · Avisos ligados no WhatsApp N</b>.</li>
+  </ol>
+  <p class="fim">Já instalou e a pasta recebeu arquivos novos? Na página de extensões, clique na setinha de recarregar no cartão “ES Avisos do WhatsApp” e dê F5 no WhatsApp.</p>
+</main>
+<script>
+  document.querySelectorAll('button[data-alvo]').forEach(b => b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.alvo).textContent;
+    try { await navigator.clipboard.writeText(t); } catch (e) {
+      const r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.alvo));
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy');
+    }
+    b.textContent = 'Copiado'; b.classList.add('ok');
+    setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 2000);
+  }));
+</script>
+</body>
+</html>
