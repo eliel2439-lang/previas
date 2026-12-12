@@ -2,7 +2,7 @@
  "_leia": "Configuração da extensão ES Avisos do WhatsApp. Mudanças aqui chegam em todos os Chromes em até 10 minutos, sem reinstalar.",
  "ativo": true,
  "modo": "grupo",
- "grupo": "Gustavo",
+ "grupo": "Gustavo11",
  "numero_principal": "",
  "callmebot": {
   "phone": "",
@@ -30,7 +30,7 @@
   "8037": "WhatsApp 10",
   "2704": "WhatsApp 11"
  },
- "teste": "2026-12-11-1",
+ "teste": "2026-12-12-1",
  "preco": {
   "ativo": true,
   "ate": "2026-12-31",
