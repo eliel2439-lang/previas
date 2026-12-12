@@ -42,6 +42,10 @@
   "pdf_nome": "Proposta Comercial.pdf"
  },
  "site": {
-  "ativo": true
+  "ativo": true,
+  "liberar": [
+   "5511989512875"
+  ],
+  "liberar_id": "2026-12-12-barra"
  }
 }
