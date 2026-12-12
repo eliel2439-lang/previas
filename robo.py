@@ -15,6 +15,16 @@ PID = re.sub(r'[^a-z0-9-]', '', str(P.get('pedido', '')).lower())[:40] or ('p' +
 ITEM = P['item'] if isinstance(P['item'], dict) else json.loads(P['item'])
 ORIGEM = str(P.get('origem', ''))[:60] or 'Extensão'
 TEL = re.sub(r'\D', '', ITEM.get('telefone', ''))[-11:]
+# Cadastro com colunas trocadas no painel: o nome vem como endereço ("R. 1011") e o nome de verdade
+# fica no fim do endereço ("..., Brazil, Jamila Moura Advogados"). Destroca; se não der, não monta.
+END_RX = r'^(R\.|Rua|Av\.?|Avenida|Rod\.|Rodovia|Al\.|Alameda|Tv\.|Travessa|Estr\.|Estrada|Pç\.|Praça|Q\.|Quadra)\s'
+_n, _e = ITEM.get('nome', '').strip(), ITEM.get('endereco', '')
+_m = re.search(r',\s*(Brazil|Brasil),\s*([^,]{4,})$', _e)
+NOME_TROCADO = bool(re.match(END_RX, _n, re.I) or re.fullmatch(r'[\d\s.,/-]+', _n))
+if NOME_TROCADO and _m and not re.match(END_RX, _m.group(2).strip(), re.I):
+    ITEM['nome'] = _m.group(2).strip()
+    ITEM['endereco'] = _n + ', ' + _e[:_m.start()].strip() + ', Brasil'
+    NOME_TROCADO = False
 URL = 'https://eliel2439-lang.github.io/previas/%s/'
 t0 = time.time()
 
@@ -43,6 +53,7 @@ def falha(msg):
     publica({'ok': False, 'erro': msg}, []); sys.exit(0)
 
 if len(TEL) < 10: falha('telefone do painel inválido')
+if NOME_TROCADO: falha('o nome no painel parece endereço ("' + _n[:40] + '"), confira o cadastro')
 
 # 1. Já recebeu site? Não monta outro.
 rc, o = roda(['python3', f'{KIT}/registro.py', 'checa', TEL], cwd=PREV)
