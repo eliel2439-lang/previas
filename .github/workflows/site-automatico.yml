@@ -32,10 +32,10 @@ jobs:
             ~/.cache/ms-playwright
             ~/.u2net
             ~/.cache/pip
-          key: robo-1.55.0-u2net-1
+          key: robo-1.55.0-u2net-2
       - name: Preparar
         run: |
-          pip install -q playwright==1.55.0 opencv-python-headless==5.0.0.93 onnxruntime==1.29.0 rembg==2.0.89 pillow
+          pip install -q playwright==1.55.0 opencv-python-headless==4.13.0.92 onnxruntime==1.29.0 rembg==2.0.89 pillow
           mkdir -p ~/.u2net
           [ -s ~/.u2net/u2net_human_seg.onnx ] || curl -sL -o ~/.u2net/u2net_human_seg.onnx https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2net_human_seg.onnx
           npm i -g -s playwright@1.55.0
