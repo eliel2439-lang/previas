@@ -98,4 +98,6 @@ if not NOME: falha('nome do cliente não apareceu no site')
 
 # 8. Registro (telefone só como código) e publicação.
 roda(['python3', f'{KIT}/registro.py', 'marca', TEL, SLUG, ORIGEM], cwd=PREV)
-publica({'ok': True, 'slug': SLUG, 'link': URL % SLUG, 'nome': NOME, 'modelo': C.get('modelo'), 'confira': CONFIRA}, [SLUG, 'enviados.json'])
+TIT = re.search(r'<title>(.*?)</title>', s, re.S)
+publica({'ok': True, 'slug': SLUG, 'link': URL % SLUG, 'nome': NOME, 'titulo': TIT.group(1).strip()[:120] if TIT else '',
+         'modelo': C.get('modelo'), 'confira': CONFIRA}, [SLUG, 'enviados.json'])
