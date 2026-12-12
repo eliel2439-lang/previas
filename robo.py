@@ -57,6 +57,14 @@ def publica(res, arquivos):
 def falha(msg):
     publica({'ok': False, 'erro': msg}, []); sys.exit(0)
 
+def _quebrou(tipo, valor, tb):   # erro inesperado: a extensão recebe o aviso em vez de ficar esperando
+    import traceback
+    onde = [f'{os.path.basename(f.filename)}:{f.lineno}' for f in traceback.extract_tb(tb)]
+    try: publica({'ok': False, 'erro': f'erro interno do robô ({tipo.__name__} em {" > ".join(onde[-3:])})'}, [])
+    except BaseException: pass
+    sys.__excepthook__(tipo, valor, tb)
+sys.excepthook = _quebrou
+
 if len(TEL) < 10: falha('telefone do painel inválido')
 if NOME_TROCADO: falha('o nome no painel parece endereço ("' + _n[:40] + '"), confira o cadastro')
 
@@ -81,17 +89,20 @@ def escolhe_foto():
     if not cands: return '', ''
     try:
         import cv2
-    except Exception:
-        return '', ''
-    cc = cv2.CascadeClassifier(f'{KIT}/ref/haar.xml')
+        cc = cv2.CascadeClassifier(f'{KIT}/ref/haar.xml')
+    except Exception as e:
+        print('FOTO sem detector de rosto:', type(e).__name__); return '', ''
     for origem, arq in cands:
-        img = cv2.imread(arq)
-        if img is None: continue
-        h, w = img.shape[:2]
-        if min(w, h) < 300: continue
-        m = max(60, min(w, h) // 8)
-        fs = cc.detectMultiScale(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), 1.08, 6, minSize=(m, m))
-        if len(fs) == 1: return origem, arq
+        try:
+            img = cv2.imread(arq)
+            if img is None: continue
+            h, w = img.shape[:2]
+            if min(w, h) < 300: continue
+            m = max(60, min(w, h) // 8)
+            fs = cc.detectMultiScale(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), 1.08, 6, minSize=(m, m))
+            if len(fs) == 1: return origem, arq
+        except Exception as e:
+            print('FOTO erro no rosto:', type(e).__name__)
     return '', ''
 FOTO_DE, FOTO = escolhe_foto()
 
