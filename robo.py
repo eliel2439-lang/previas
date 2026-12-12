@@ -29,6 +29,10 @@ if NOME_TROCADO and _m and not re.match(END_RX, _m.group(2).strip(), re.I):
     ITEM['nome'] = _m.group(2).strip()
     ITEM['endereco'] = _n + ', ' + _e[:_m.start()].strip() + ', Brasil'
     NOME_TROCADO = False
+# Sinais no nome que quebram o site (barra, parênteses etc.): "A / B" vira "A e B" e o resto sai.
+_n0 = ITEM.get('nome', '')
+ITEM['nome'] = re.sub(r'\s+', ' ', re.sub(r'[()\[\]{}+*?|\\^$<>"]', ' ', re.sub(r'\s*/\s*', ' e ', _n0))).strip()
+NOME_MEXIDO = ITEM['nome'] != _n0.strip()
 URL = 'https://eliel2439-lang.github.io/previas/%s/'
 t0 = time.time()
 
@@ -117,6 +121,7 @@ def confira(t):   # avisos do cliente.py em linguagem do Eliel
     t = re.sub(r'^gênero pelo nome "(.*)": masculino$', r'tratei como advogado pelo nome "\1"', t)
     return re.sub(r'^pessoa ou escritório\? \(usei pessoa: (.*)\)$', r'tratei como pessoa: \1 (pode ser escritório)', t)
 CONFIRA = [confira(l[8:]) for l in o.splitlines() if l.startswith('CONFIRA ')]
+if NOME_MEXIDO: CONFIRA.append('o nome no painel tinha barra ou parênteses; ficou "' + ITEM['nome'][:90] + '"')
 
 # 3. Monta, tira endereço se não tiver, confere sobras (só "sao paulo" = textos de lei do modelo, pode ficar).
 rc, o = roda(['python3', 'monta.py', CJ, HTML])
