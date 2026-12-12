@@ -6,7 +6,7 @@
 #   {"ok": true, "slug", "link", "nome", "confira": [...]}      site no ar (falta só o Pages publicar)
 #   {"ok": false, "ja": "<slug>", "link"}                       esse telefone já recebeu site antes: não manda de novo
 #   {"ok": false, "erro": "..."}                                não deu: a extensão só avisa o Eliel
-import sys, os, re, json, subprocess, time
+import sys, os, re, json, subprocess, time, urllib.request
 KIT = os.path.dirname(os.path.abspath(__file__))
 PREV = os.environ.get('PREVIAS', '/home/claude/previas')
 SEM_PUSH = '--sem-push' in sys.argv
@@ -14,6 +14,10 @@ P = json.load(open(sys.argv[1], encoding='utf-8'))
 PID = re.sub(r'[^a-z0-9-]', '', str(P.get('pedido', '')).lower())[:40] or ('p' + str(int(time.time())))
 ITEM = P['item'] if isinstance(P['item'], dict) else json.loads(P['item'])
 ORIGEM = str(P.get('origem', ''))[:60] or 'Extensão'
+DESC = re.sub(r'\s+', ' ', str(P.get('desc', '') or ''))[:800]          # descrição do perfil do Google (escolhe a área)
+FOTO_WA = str(P.get('foto_wa', '') or '')                                  # foto de perfil do WhatsApp, enviada pela extensão (fila/<pedido>.jpg)
+FOTOS_G = [u for u in (P.get('fotos_google') or []) if isinstance(u, str) and u.startswith('https://')][:4]
+if FOTO_WA and not re.fullmatch(r'fila/[a-z0-9-]+\.jpg', FOTO_WA): FOTO_WA = ''
 TEL = re.sub(r'\D', '', ITEM.get('telefone', ''))[-11:]
 # Cadastro com colunas trocadas no painel: o nome vem como endereço ("R. 1011") e o nome de verdade
 # fica no fim do endereço ("..., Brazil, Jamila Moura Advogados"). Destroca; se não der, não monta.
@@ -42,6 +46,7 @@ def publica(res, arquivos):
     json.dump(res, open(f'{PREV}/auto/{PID}.json', 'w', encoding='utf-8'), ensure_ascii=False)
     print('RESULTADO', json.dumps(res, ensure_ascii=False))
     if SEM_PUSH: return
+    if FOTO_WA and os.path.exists(f'{PREV}/{FOTO_WA}'): git('rm', '-q', '--cached', FOTO_WA); os.remove(f'{PREV}/{FOTO_WA}')
     git('add', f'auto/{PID}.json', *arquivos)
     git('commit', '-q', '-m', ('Prévia automática: ' + res['nome']) if res.get('ok') else ('Pedido automático: ' + PID))
     for _ in range(4):
@@ -62,7 +67,36 @@ if m:
     publica({'ok': False, 'ja': m.group(1), 'link': URL % m.group(1)}, []); sys.exit(0)
 
 # 2. Ficha do cliente direto do item do painel (área pelo nome; sem área no nome = modelo geral).
-rc, o = roda(['python3', 'cliente.py', json.dumps(ITEM, ensure_ascii=False), '--origem', ORIGEM, '--pasta', '/tmp/clientes'])
+# Foto do advogado: primeiro a do WhatsApp, depois as do perfil do Google. Só vale foto com UM rosto grande
+# (logo, fachada, desenho, foto de grupo ou foto pequena não entram; aí o site sai com as iniciais).
+def escolhe_foto():
+    cands = []
+    if FOTO_WA and os.path.exists(f'{PREV}/{FOTO_WA}'): cands.append(('WhatsApp', f'{PREV}/{FOTO_WA}'))
+    for i, u in enumerate(FOTOS_G):
+        try:
+            dado = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read()
+            open(f'/tmp/foto-g{i}.jpg', 'wb').write(dado); cands.append(('Google', f'/tmp/foto-g{i}.jpg'))
+        except Exception:
+            pass
+    if not cands: return '', ''
+    try:
+        import cv2
+    except Exception:
+        return '', ''
+    cc = cv2.CascadeClassifier(f'{KIT}/ref/haar.xml')
+    for origem, arq in cands:
+        img = cv2.imread(arq)
+        if img is None: continue
+        h, w = img.shape[:2]
+        if min(w, h) < 300: continue
+        m = max(60, min(w, h) // 8)
+        fs = cc.detectMultiScale(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), 1.08, 6, minSize=(m, m))
+        if len(fs) == 1: return origem, arq
+    return '', ''
+FOTO_DE, FOTO = escolhe_foto()
+
+extra = (['--desc', DESC] if DESC else []) + (['--foto', FOTO] if FOTO else [])
+rc, o = roda(['python3', 'cliente.py', json.dumps(ITEM, ensure_ascii=False), '--origem', ORIGEM, '--pasta', '/tmp/clientes'] + extra)
 arq = re.search(r'^ARQUIVO (.+)$', o, re.M)
 if rc or not arq: falha('ficha do cliente: ' + (o.strip().splitlines() or ['?'])[-1][:150])
 CJ = arq.group(1).strip(); C = json.load(open(CJ, encoding='utf-8')); SLUG = C['slug']; HTML = CJ[:-5] + '.html'
@@ -89,6 +123,10 @@ if n.group(1) != '0' and not all(l.startswith('SOBRA sao paulo |') for l in sobr
 
 # 4. Fotos (iniciais), cartão do WhatsApp e versão de prévia em <previas>/<slug>/index.html.
 rc, o = roda(['python3', 'finaliza.py', CJ, HTML])
+if rc and C.get('foto'):            # a foto deu problema no recorte: o site sai com as iniciais
+    C['foto'] = None; FOTO_DE = ''
+    json.dump(C, open(CJ, 'w', encoding='utf-8'), ensure_ascii=False)
+    rc, o = roda(['python3', 'finaliza.py', CJ, HTML])
 if rc: falha('finalização: ' + o.strip().splitlines()[-1][:150])
 IDX = f'{PREV}/{SLUG}/index.html'
 
@@ -116,4 +154,5 @@ if not NOME: falha('nome do cliente não apareceu no site')
 roda(['python3', f'{KIT}/registro.py', 'marca', TEL, SLUG, ORIGEM], cwd=PREV)
 TIT = re.search(r'<title>(.*?)</title>', s, re.S)
 publica({'ok': True, 'slug': SLUG, 'link': URL % SLUG, 'nome': NOME, 'titulo': TIT.group(1).strip()[:120] if TIT else '',
+         'foto': FOTO_DE, 'descricao': bool(DESC),
          'modelo': C.get('modelo'), 'confira': CONFIRA}, [SLUG, 'enviados.json'])
