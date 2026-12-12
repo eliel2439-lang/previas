@@ -1,0 +1,54 @@
+# Prévia automática: a extensão "ES Avisos do WhatsApp" manda os dados do painel de quem pediu o site,
+# e aqui o kit (branch kit) monta, confere, testa e publica. O resultado fica em auto/<pedido>.json.
+name: Site automático
+on:
+  repository_dispatch:
+    types: [site]
+concurrency:
+  group: site-automatico
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pages: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: previas
+          fetch-depth: 1
+      - uses: actions/checkout@v4
+        with:
+          ref: kit
+          path: kit
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-1.55.0
+      - name: Preparar
+        run: |
+          pip install -q pillow==11.3.0 playwright==1.55.0
+          npm i -g -s playwright@1.55.0
+          npx -y playwright@1.55.0 install --with-deps chromium > /dev/null
+          sudo mkdir -p /home/claude /mnt/user-data/outputs
+          sudo chown -R "$USER" /home/claude /mnt/user-data
+          ln -s "$GITHUB_WORKSPACE/previas" /home/claude/previas
+          ln -s "$GITHUB_WORKSPACE/kit" /home/claude/kit
+          echo "NODE_PATH=$(npm root -g)" >> "$GITHUB_ENV"
+      - name: Montar e publicar
+        env:
+          PEDIDO: ${{ toJson(github.event.client_payload) }}
+        run: |
+          printf '%s' "$PEDIDO" > /tmp/pedido.json
+          cd /home/claude/kit && python3 robo.py /tmp/pedido.json | grep -E '^(RESULTADO|PUSH)' | sed -E 's/"(nome|confira)": [^,}]*/"\1": "..."/g'
+      - name: Publicar no Pages
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || true
