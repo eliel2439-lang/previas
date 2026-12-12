@@ -9,7 +9,6 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
-  pages: write
 jobs:
   site:
     runs-on: ubuntu-24.04
@@ -47,8 +46,3 @@ jobs:
           cd /home/claude/kit && python3 robo.py /tmp/pedido.json > /tmp/robo.log 2>&1; rc=$?
           python3 -c "import json,re;l=[x for x in open('/tmp/robo.log') if x.startswith(('RESULTADO','PUSH'))];r=[json.loads(x[10:]) for x in l if x.startswith('RESULTADO')];print({k:v for k,v in (r[0] if r else {}).items() if k in ('ok','slug','ja','erro','segundos')}, *[x.strip() for x in l if x.startswith('PUSH')])"
           exit $rc
-      - name: Publicar no Pages
-        if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" > /dev/null || true
