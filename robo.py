@@ -55,7 +55,12 @@ rc, o = roda(['python3', 'cliente.py', json.dumps(ITEM, ensure_ascii=False), '--
 arq = re.search(r'^ARQUIVO (.+)$', o, re.M)
 if rc or not arq: falha('ficha do cliente: ' + (o.strip().splitlines() or ['?'])[-1][:150])
 CJ = arq.group(1).strip(); C = json.load(open(CJ, encoding='utf-8')); SLUG = C['slug']; HTML = CJ[:-5] + '.html'
-CONFIRA = [l[8:] for l in o.splitlines() if l.startswith('CONFIRA ')]
+def confira(t):   # avisos do cliente.py em linguagem do Eliel
+    t = re.sub(r'^sem descrição do Google: modelo geral$', 'saiu no modelo geral (o nome no painel não diz a área)', t)
+    t = re.sub(r'^gênero pelo nome "(.*)": feminino$', r'tratei como advogada pelo nome "\1"', t)
+    t = re.sub(r'^gênero pelo nome "(.*)": masculino$', r'tratei como advogado pelo nome "\1"', t)
+    return re.sub(r'^pessoa ou escritório\? \(usei pessoa: (.*)\)$', r'tratei como pessoa: \1 (pode ser escritório)', t)
+CONFIRA = [confira(l[8:]) for l in o.splitlines() if l.startswith('CONFIRA ')]
 
 # 3. Monta, tira endereço se não tiver, confere sobras (só "sao paulo" = textos de lei do modelo, pode ficar).
 rc, o = roda(['python3', 'monta.py', CJ, HTML])
