@@ -1,0 +1,101 @@
+# robo.py — prévia automática feita pelo robô do GitHub (sem Claude): o cliente pediu o site no WhatsApp,
+# a extensão "ES Avisos" mandou os dados do painel, e aqui o site é montado, conferido, testado e publicado.
+# uso: python3 robo.py pedido.json [--sem-push]
+#   pedido.json = {"pedido": "<id da extensão>", "item": {<item do painel>}, "origem": "WhatsApp 11 (+55 11 ...)"}
+# Resultado em <previas>/auto/<pedido>.json (público, sem telefone):
+#   {"ok": true, "slug", "link", "nome", "confira": [...]}      site no ar (falta só o Pages publicar)
+#   {"ok": false, "ja": "<slug>", "link"}                       esse telefone já recebeu site antes: não manda de novo
+#   {"ok": false, "erro": "..."}                                não deu: a extensão só avisa o Eliel
+import sys, os, re, json, subprocess, time
+KIT = os.path.dirname(os.path.abspath(__file__))
+PREV = os.environ.get('PREVIAS', '/home/claude/previas')
+SEM_PUSH = '--sem-push' in sys.argv
+P = json.load(open(sys.argv[1], encoding='utf-8'))
+PID = re.sub(r'[^a-z0-9-]', '', str(P.get('pedido', '')).lower())[:40] or ('p' + str(int(time.time())))
+ITEM = P['item'] if isinstance(P['item'], dict) else json.loads(P['item'])
+ORIGEM = str(P.get('origem', ''))[:60] or 'Extensão'
+TEL = re.sub(r'\D', '', ITEM.get('telefone', ''))[-11:]
+URL = 'https://eliel2439-lang.github.io/previas/%s/'
+t0 = time.time()
+
+def roda(cmd, cwd=KIT, timeout=400):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
+    return r.returncode, r.stdout + r.stderr
+
+def git(*a):
+    return subprocess.run(['git', '-c', 'user.name=eliel2439-lang', '-c', 'user.email=eliel2439-lang@users.noreply.github.com', *a],
+                          cwd=PREV, capture_output=True, text=True)
+
+def publica(res, arquivos):
+    os.makedirs(f'{PREV}/auto', exist_ok=True)
+    res['em'] = time.strftime('%Y-%m-%d %H:%M'); res['segundos'] = round(time.time() - t0)
+    json.dump(res, open(f'{PREV}/auto/{PID}.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    print('RESULTADO', json.dumps(res, ensure_ascii=False))
+    if SEM_PUSH: return
+    git('add', f'auto/{PID}.json', *arquivos)
+    git('commit', '-q', '-m', ('Prévia automática: ' + res['nome']) if res.get('ok') else ('Pedido automático: ' + PID))
+    for _ in range(4):
+        if git('push', '-q', 'origin', 'HEAD:main').returncode == 0: print('PUSH ok'); return
+        git('pull', '-q', '--rebase', 'origin', 'main'); time.sleep(3)
+    print('PUSH FALHOU'); sys.exit(1)
+
+def falha(msg):
+    publica({'ok': False, 'erro': msg}, []); sys.exit(0)
+
+if len(TEL) < 10: falha('telefone do painel inválido')
+
+# 1. Já recebeu site? Não monta outro.
+rc, o = roda(['python3', f'{KIT}/registro.py', 'checa', TEL], cwd=PREV)
+m = re.match(r'JA_ENVIADO (\S+)', o.strip())
+if m:
+    publica({'ok': False, 'ja': m.group(1), 'link': URL % m.group(1)}, []); sys.exit(0)
+
+# 2. Ficha do cliente direto do item do painel (área pelo nome; sem área no nome = modelo geral).
+rc, o = roda(['python3', 'cliente.py', json.dumps(ITEM, ensure_ascii=False), '--origem', ORIGEM, '--pasta', '/tmp/clientes'])
+arq = re.search(r'^ARQUIVO (.+)$', o, re.M)
+if rc or not arq: falha('ficha do cliente: ' + (o.strip().splitlines() or ['?'])[-1][:150])
+CJ = arq.group(1).strip(); C = json.load(open(CJ, encoding='utf-8')); SLUG = C['slug']; HTML = CJ[:-5] + '.html'
+CONFIRA = [l[8:] for l in o.splitlines() if l.startswith('CONFIRA ')]
+
+# 3. Monta, tira endereço se não tiver, confere sobras (só "sao paulo" = textos de lei do modelo, pode ficar).
+rc, o = roda(['python3', 'monta.py', CJ, HTML])
+if rc: falha('montagem: ' + o.strip().splitlines()[-1][:150])
+if C.get('sem_endereco'):
+    rc, o = roda(['python3', 'semendereco.py', CJ, HTML])
+    n = re.search(r'CIDADE/ENDERECO (\d+)', o)
+    if rc or not n or n.group(1) != '0': falha('tirar endereço: sobrou cidade/endereço')
+rc, o = roda(['python3', 'confere.py', CJ, HTML])
+sobras = [l for l in o.splitlines() if l.startswith('SOBRA ')]
+n = re.search(r'SOBRAS (\d+)', o)
+if not n: falha('conferência não rodou')
+if n.group(1) != '0' and not all(l.startswith('SOBRA sao paulo |') for l in sobras):
+    falha('sobras do modelo: ' + ' | '.join(l.split('|')[0].strip() for l in sobras)[:200])
+
+# 4. Fotos (iniciais), cartão do WhatsApp e versão de prévia em <previas>/<slug>/index.html.
+rc, o = roda(['python3', 'finaliza.py', CJ, HTML])
+if rc: falha('finalização: ' + o.strip().splitlines()[-1][:150])
+IDX = f'{PREV}/{SLUG}/index.html'
+
+# 5. Ajustes de texto que a conferência não pega (os mesmos da rodada manual).
+s = open(IDX, encoding='utf-8').read(); s0 = s
+b = C.get('bairro', '')
+if ' ' in b and not b.startswith('['):
+    # bairro com %20 no texto visível (fora de links)
+    s = re.sub(r'(>[^<]*?)' + re.escape(b.replace(' ', '%20')), lambda mm: mm.group(1) + b, s)
+if C.get('genero') == 'f' and not C.get('escritorio'):
+    for a, z in [('Contato: advogado', 'Contato: advogada'), ('análise do advogado', 'análise da advogada'), ('com o advogado', 'com a advogada')]:
+        s = s.replace(a, z)
+if s != s0: open(IDX, 'w', encoding='utf-8').write(s)
+
+# 6. Teste do site (PC e celular, todas as páginas).
+rc, o = roda(['node', 'teste.js', IDX])
+n = re.search(r'ERROS (\d+)', o)
+if not n or n.group(1) != '0': falha('teste do site: ' + o.strip()[-150:])
+
+# 7. O nome do cliente tem que estar na página (é o que a extensão confere antes de mandar o link).
+NOME = next((x for x in [C.get('pessoa'), C.get('marca'), C.get('pessoa_curta')] if x and x in s), '')
+if not NOME: falha('nome do cliente não apareceu no site')
+
+# 8. Registro (telefone só como código) e publicação.
+roda(['python3', f'{KIT}/registro.py', 'marca', TEL, SLUG, ORIGEM], cwd=PREV)
+publica({'ok': True, 'slug': SLUG, 'link': URL % SLUG, 'nome': NOME, 'modelo': C.get('modelo'), 'confira': CONFIRA}, [SLUG, 'enviados.json'])
