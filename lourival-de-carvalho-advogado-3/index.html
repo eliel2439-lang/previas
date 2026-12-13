@@ -9309,7 +9309,7 @@ function leque(s) {
     $$('button', abas).forEach(b => b.setAttribute('aria-selected', +b.dataset.i === i));
     const it = L[i].itens, n = it.length, mid = (n - 1) / 2;
     const cols = 3, rows = Math.ceil(n / cols);
-    lq.innerHTML = it.map((x, k) => { const d = k - mid; const c = k % cols, r = (k / cols) | 0; const nc = Math.min(cols, n - r * cols); return `<div class="n3-folha" style="--r:${(d * 7).toFixed(1)};--x:${(d * 30).toFixed(0)};--y:${(Math.abs(d) * 10).toFixed(0)};--gx:${((c - (nc - 1) / 2) * 204).toFixed(0)};--gy:${((r - (rows - 1) / 2) * 162).toFixed(0)};--gr:${(((k * 37) % 5) - 2) * .8};z-index:${10 - Math.abs(Math.round(d))}"><span class="n">Documento ${k + 1} de ${n}</span><p>${esc(x)}</p></div>`; }).join('');
+    lq.innerHTML = it.map((x, k) => { const d = k - mid; const c = k % cols, r = (k / cols) | 0; const nc = Math.min(cols, n - r * cols); return `<div class="n3-folha" style="--r:${(d * 7).toFixed(1)};--x:${(d * 30).toFixed(0)};--y:${(Math.abs(d) * 10).toFixed(0)};--gx:${((c - (nc - 1) / 2) * 204).toFixed(0)};--gy:${((r - (rows - 1) / 2) * 162).toFixed(0)};--gr:${(((k * 37) % 5) - 2) * .8};z-index:${10 - Math.abs(Math.round(d))}"><span class="n">${k + 1} de ${n}</span><p>${esc(x)}</p></div>`; }).join('');
     lq.classList.remove('aberto'); clearTimeout(lq._t); lq._t = setTimeout(() => lq.classList.add('aberto'), RM ? 0 : 650);
     lq.setAttribute('aria-label', 'Documentos para ' + L[i].titulo);
   };
