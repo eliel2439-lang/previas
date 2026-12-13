@@ -171,4 +171,5 @@ roda(['python3', f'{KIT}/registro.py', 'marca', TEL, SLUG, ORIGEM], cwd=PREV)
 TIT = re.search(r'<title>(.*?)</title>', s, re.S)
 publica({'ok': True, 'slug': SLUG, 'link': URL % SLUG, 'nome': NOME, 'titulo': TIT.group(1).strip()[:120] if TIT else '',
          'foto': FOTO_DE, 'descricao': bool(DESC),
+         'recebeu': {'foto_wa': bool(P.get('foto_wa')), 'fotos_google': len(P.get('fotos_google') or []), 'desc': bool(P.get('desc')), 'campos_novos': 'foto_wa' in P},
          'modelo': C.get('modelo'), 'confira': CONFIRA}, [SLUG, 'enviados.json'])
