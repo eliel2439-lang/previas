@@ -53,10 +53,34 @@ def publica(res, arquivos):
     if FOTO_WA and os.path.exists(f'{PREV}/{FOTO_WA}'): git('rm', '-q', '--cached', FOTO_WA); os.remove(f'{PREV}/{FOTO_WA}')
     git('add', f'auto/{PID}.json', *arquivos)
     git('commit', '-q', '-m', ('Prévia automática: ' + res['nome']) if res.get('ok') else ('Pedido automático: ' + PID))
-    for _ in range(4):
-        if git('push', '-q', 'origin', 'HEAD:main').returncode == 0: print('PUSH ok'); return
-        git('pull', '-q', '--rebase', 'origin', 'main'); time.sleep(3)
+    empurra(res)
+
+def empurra(res):
+    meu = git('rev-parse', 'HEAD').stdout.strip()                         # o commit deste pedido
+    for _ in range(5):
+        if git('push', '-q', 'origin', 'HEAD:main').returncode == 0 and no_ar(): print('PUSH ok'); return
+        # Outro pedido publicou antes: recomeça em cima do que está no GitHub e reaplica só o que é deste pedido.
+        git('rebase', '--abort'); git('cherry-pick', '--abort')
+        if git('fetch', '-q', 'origin', 'main').returncode != 0: time.sleep(3); continue
+        git('checkout', '-q', '--detach', 'FETCH_HEAD')
+        if git('cherry-pick', '-n', meu).returncode != 0:
+            # só o registro (enviados.json) pode bater: junta os dois, sem perder o que o outro pedido gravou
+            try:
+                deles = json.loads(git('show', 'FETCH_HEAD:enviados.json').stdout or '{}')
+                meus = json.loads(git('show', meu + ':enviados.json').stdout or '{}')
+                deles.update({k: v for k, v in meus.items() if k not in deles})
+                json.dump(deles, open(f'{PREV}/enviados.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+                git('add', 'enviados.json')
+            except Exception: pass
+            if git('diff', '--name-only', '--diff-filter=U').stdout.strip(): git('cherry-pick', '--abort'); time.sleep(3); continue
+        git('commit', '-q', '-m', ('Prévia automática: ' + res['nome']) if res.get('ok') else ('Pedido automático: ' + PID))
+        time.sleep(2)
     print('PUSH FALHOU'); sys.exit(1)
+
+def no_ar():
+    # Só vale como publicado se o resultado deste pedido está mesmo no GitHub.
+    git('fetch', '-q', 'origin', 'main')
+    return git('cat-file', '-e', f'FETCH_HEAD:auto/{PID}.json').returncode == 0
 
 def falha(msg):
     publica({'ok': False, 'erro': msg}, []); sys.exit(0)
