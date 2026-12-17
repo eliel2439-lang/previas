@@ -158,6 +158,7 @@
   },
   "envio": {
     "ativo": true,
-    "enviar": true
+    "enviar": true,
+    "espera_plano": 240
   }
 }
