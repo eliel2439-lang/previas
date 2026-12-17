@@ -16,6 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main          # sempre o estado mais novo: um pedido que esperou na fila não parte de uma cópia velha
           path: previas
           fetch-depth: 1
       - uses: actions/checkout@v4
