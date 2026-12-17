@@ -57,6 +57,11 @@ for r in ROTAS_CID:
     s, n = tira(s, r'<section\b[^>]*data-rota="%s"' % E(r)); log['pag ' + r] = n
     s, n = tira(s, r'<a\b[^>]*href="#/%s"' % E(r)); log['link ' + r] = n
     s = re.sub(r'\sdata-grupo="%s"' % E(r), '', s)
+# data-grupo com varias rotas (menu do modelo geral): tira da lista so as rotas de cidade
+def _grupo(m):
+    fica = [x for x in m.group(1).split() if x not in ROTAS_CID]
+    return (' data-grupo="%s"' % ' '.join(fica)) if fica else ''
+s = re.sub(r'\sdata-grupo="([^"]*)"', _grupo, s)
 # ---------- 2. blocos de endereco, mapa e como chegar ----------
 for nome, pat in [('mapa', r'<section\b[^>]*class="cr-mapa"'), ('como chegar', r'<section\b[^>]*id="como-chegar"'),
                   ('onde fica', r'<div\b[^>]*class="od-c\b'), ('cartao endereco', r'<div\b[^>]*class="cr-end"'),
@@ -103,6 +108,11 @@ FR = [
     (r'\s*e o escritório no \[bairro\]', ''), (r'O escritório fica no \[bairro\]\.\s*', ''),
     (r'Escritório no \[bairro\], com atendimento', 'Atendimento'),
     (r'<small>\s*·?\s*\[bairro\]\s*</small>', ''),
+    (r',\s*no escritório (?:do|da|no|na|em) \[bairro\](?:,\s*em %s)?,?' % C_, ''),   # "presencial, no escritório do [bairro], em Cidade, ou on-line"
+    (r'\s*·\s*%%5Bbairro%%5D,?\s*(?:em\s+)?%s' % C_, ''),            # cargo "Advogado titular · OAB [número] · %%5Bbairro%%5D, Cidade"
+    (r'<em>\s*(?:\[bairro\]|%5Bbairro%5D)\s*</em>', ''),              # cartão de contato: linha só com o bairro
+    (r'\s+em <small>%s</small>' % C_, ''),                          # selo "Atendimento presencial em <small>Cidade</small>"
+    (r'%%20(?:em|de|no|na)%%20(?:%s|%s)' % (C_, E(q(CID))), ''),      # mensagem pronta do WhatsApp com a cidade no meio do texto codificado
     # endereco por extenso que sobrou em texto
     (r'[^<>".]*\[endereço\][^<>"]*?(?:\[CEP\]|%s\s*-\s*%s)\.?' % (C_, UF), ''),
     (r'\s*·\s*\[bairro\],?\s*(?:em\s+)?%s(?:\s*-\s*%s)?' % (C_, UF), ''),
@@ -121,6 +131,7 @@ FR = [
     (r'\s*·\s*%s(?=<)' % C_, ''), (r'(?<=>)%s\s*·\s*' % C_, ''),
     (r',?\s+(?:em|de|no|na|para|até)\s+%s(?![%s])' % (C_, L), ''),
     (r'(?<=>)em %s(?=<)' % C_, ''),
+    (r'(?<=>)Em %s(?=<)' % C_, 'Na prática'),                        # rótulo "Em Cidade" dos quadros de prazo
     (r'\s*\|\s*%s(?=")' % C_, ''),
     (r'<span class="olho">%s</span>' % C_, ''),
     (r'<small></small>', ''),
@@ -167,7 +178,7 @@ t = re.sub(r'data:[a-z/+;]+base64,[A-Za-z0-9+/=]+', 'DATA', s)
 t = re.sub(r'<script[^>]*id="cr-geo"[^>]*>.*?</script>', '', t, flags=re.S)
 t = re.sub(r'<style[^>]*>.*?</style>', '', t, flags=re.S)
 sob = 0
-for k in TODAS + [c.upper() for c in TODAS] + [EST, '[endereço]', '[bairro]', '[CEP]', 'OAB/' + UF]:
+for k in TODAS + [c.upper() for c in TODAS] + [EST, '[endereço]', '[bairro]', '[CEP]', '%5Bbairro%5D', '%5Bendere%C3%A7o%5D', 'OAB/' + UF]:
     for m in re.finditer(r'(?<![%s])%s(?![%s])' % (L, E(k), L.lower()), t):
         sob += 1
         if sob <= 40: print('FICOU', k, '|', t[max(0, m.start() - 90):m.end() + 50].replace('\n', ' '))
