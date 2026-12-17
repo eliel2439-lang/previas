@@ -158,6 +158,6 @@
   },
   "envio": {
     "ativo": true,
-    "enviar": false
+    "enviar": true
   }
 }
