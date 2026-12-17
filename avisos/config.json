@@ -28,7 +28,13 @@
     "6722": "WhatsApp 8",
     "2663": "WhatsApp 9",
     "8037": "WhatsApp 10",
-    "2704": "WhatsApp 11"
+    "2704": "WhatsApp 11",
+    "2621": "Guilherme 1",
+    "0745": "Guilherme 2",
+    "4386": "Guilherme 3",
+    "4283": "Guilherme 4",
+    "9847": "Guilherme 5",
+    "5689": "Guilherme 6"
   },
   "teste": "2026-12-12-1",
   "preco": {
@@ -159,6 +165,14 @@
   "envio": {
     "ativo": true,
     "enviar": true,
-    "espera_plano": 240
+    "espera_plano": 240,
+    "limites": {
+      "2621": 45,
+      "0745": 45,
+      "4386": 45,
+      "4283": 45,
+      "9847": 45,
+      "5689": 45
+    }
   }
 }
