@@ -152,7 +152,7 @@
     "enviar": true,
     "espera_plano": 240,
     "uf": "RJ",
-    "limite": 45
+    "limite": 37
   },
   "resposta": {
     "ativo": true,
