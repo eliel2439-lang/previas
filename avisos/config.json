@@ -154,6 +154,25 @@
       "email",
       "e-mail",
       "golpe"
+    ],
+    "preco": [
+      "quanto",
+      "valor",
+      "valores",
+      "preco",
+      "precos",
+      "custa",
+      "custo",
+      "custaria",
+      "orcamento",
+      "investimento",
+      "parcela",
+      "parcelas",
+      "parcelado",
+      "r$",
+      "cobra",
+      "cobram",
+      "pagamento"
     ]
   },
   "envio": {
