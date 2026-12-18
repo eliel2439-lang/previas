@@ -198,7 +198,8 @@
   },
   "ia": {
     "ativo": true,
-    "sugerir": true
+    "sugerir": true,
+    "follow": true
   },
   "registro": {
     "ativo": true
