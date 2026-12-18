@@ -219,7 +219,9 @@
     "ativo": true,
     "sugerir": true,
     "follow": true,
-    "preco": true
+    "preco": true,
+    "conferir": true,
+    "site": true
   },
   "registro": {
     "ativo": true
