@@ -199,5 +199,8 @@
   "ia": {
     "ativo": true,
     "sugerir": true
+  },
+  "relatorio": {
+    "ativo": true
   }
 }
