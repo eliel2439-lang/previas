@@ -203,5 +203,8 @@
   },
   "registro": {
     "ativo": true
+  },
+  "relatorio": {
+    "texto": false
   }
 }
