@@ -24,6 +24,7 @@ viz = (mesmo_ddd if len(mesmo_ddd) >= 7 else cand)[:7]
 VIZ = C.get('vizinhas') or [m['nome'] for m in viz[:4]]
 EXTRA = C.get('extras') or [m['nome'] for m in viz if m['nome'] not in VIZ][:3]
 coord = {m['nome']: (float(m['latitude']), float(m['longitude'])) for m in viz}
+coord.update({k: tuple(v) for k, v in (C.get('coords') or {}).items()})  # vizinhas manuais (ex.: DF, que so tem 1 municipio)
 estado = UFC[C['uf']][1]
 
 # ---------- pares de troca ----------
