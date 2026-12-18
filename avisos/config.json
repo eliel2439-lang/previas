@@ -218,7 +218,8 @@
   "ia": {
     "ativo": true,
     "sugerir": true,
-    "follow": true
+    "follow": true,
+    "preco": true
   },
   "registro": {
     "ativo": true
