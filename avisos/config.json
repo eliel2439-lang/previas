@@ -182,9 +182,7 @@
   },
   "follow": {
     "ativo": true,
-    "so": [
-      "9801"
-    ],
+    "so": [],
     "hora_inicio": 7,
     "hora_fim": 20,
     "antigos_dias": 7,
@@ -213,7 +211,8 @@
         "Oi! Conseguiu ver a proposta? Se fizer sentido para você, posso te explicar como é o passo a passo para começar. Quer que eu te explique?",
         "Oi! Só reforçando um ponto da proposta: você só paga depois que o site estiver pronto. Qualquer dúvida, é só me chamar."
       ]
-    }
+    },
+    "conversa": true
   },
   "ia": {
     "ativo": true,
