@@ -222,12 +222,23 @@
     "conferir": true,
     "site": true,
     "contexto": true,
-    "porteiro": true
+    "porteiro": true,
+    "aprender": true
   },
   "registro": {
-    "ativo": true
+    "ativo": true,
+    "pdf_manha": "07:30"
   },
   "relatorio": {
     "texto": false
+  },
+  "encaminhar": {
+    "ativo": true,
+    "tipos": [
+      "ÁUDIO",
+      "FOTO",
+      "VÍDEO",
+      "DOCUMENTO"
+    ]
   }
 }
