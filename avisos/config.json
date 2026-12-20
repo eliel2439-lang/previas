@@ -223,7 +223,8 @@
     "site": true,
     "contexto": true,
     "porteiro": true,
-    "aprender": true
+    "aprender": true,
+    "filtro": true
   },
   "registro": {
     "ativo": true,
