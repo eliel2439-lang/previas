@@ -8,7 +8,7 @@
     "phone": "",
     "apikey": ""
   },
-  "espera_seg": 60,
+  "espera_seg": 20,
   "avisar": {
     "site": true,
     "preco": true,
