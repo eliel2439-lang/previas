@@ -182,7 +182,7 @@
     "ativo": true,
     "enviar": true,
     "espera_plano": 240,
-    "limite": 25
+    "limite": 20
   },
   "follow": {
     "ativo": true,
