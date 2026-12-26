@@ -1,0 +1,32 @@
+{
+ "Belo Horizonte": {
+  "forum": {"nome": "Fórum Lafayette - Comarca de Belo Horizonte", "endereco": "Av. Augusto de Lima, 1.549, Barro Preto", "obs": "O prédio passou por reforma: antes de ir, confira no site do TJMG em que endereço funciona a vara do seu processo.", "fonte": "https://tjmg.jus.br/portal-tjmg/perguntas-frequentes/qual-o-endereco-e-horario-de-funcionamento-dos-servicos-auxiliares-do-foro-lafayette-em-belo-horizonte.htm"},
+  "trabalho": {"nome": "Fórum Trabalhista de Belo Horizonte", "endereco": "Rua dos Goitacazes, 1.475 (1ª a 24ª Varas) e Rua Paracatu, 304 (25ª a 48ª Varas), Barro Preto", "fonte": "https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-institucionais/forum-da-goitacazes-sera-reinaugurado-segunda-e-varas-voltarao-ao-atendimento-presencial"},
+  "conferido": "2026-12"
+ },
+ "Contagem": {
+  "forum": {"nome": "Fórum Doutor Pedro Aleixo - Comarca de Contagem", "endereco": "Av. Maria da Glória Rocha, 425, Centro", "fonte": "https://www.tjmg.jus.br/portal-tjmg/noticias/contagem-inaugura-novo-forum-na-quarta.htm"},
+  "trabalho": {"nome": "Varas do Trabalho de Contagem", "endereco": "Rua Joaquim Rocha, 13, Centro", "fonte": "https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-institucionais/justica-do-trabalho-em-contagem-ganha-sede-propria"},
+  "conferido": "2026-12"
+ },
+ "Nova Lima": {
+  "forum": {"nome": "Fórum Augusto de Lima - Comarca de Nova Lima", "obs": "A comarca atende Nova Lima, Raposos e Rio Acima.", "fonte": "https://www.tjmg.jus.br/portal-tjmg/noticias/tjmg-inaugura-novo-forum-na-comarca-de-nova-lima.htm"},
+  "trabalho": {"nome": "Varas do Trabalho de Nova Lima", "endereco": "Rua Melo Viana, 277, Centro", "obs": "Atendem Nova Lima, Raposos e Rio Acima.", "fonte": "https://portal.trt3.jus.br/internet/institucional/corregedoria/downloads/2a-vt-de-nova-lima-2.pdf"},
+  "conferido": "2026-12"
+ },
+ "Raposos": {
+  "forum": {"nome": "Fórum Augusto de Lima - Comarca de Nova Lima", "obs": "Raposos não tem fórum próprio: faz parte da Comarca de Nova Lima.", "fonte": "https://www.tjmg.jus.br/portal-tjmg/noticias/tjmg-inaugura-novo-forum-na-comarca-de-nova-lima.htm"},
+  "trabalho": {"nome": "Varas do Trabalho de Nova Lima", "endereco": "Rua Melo Viana, 277, Centro, Nova Lima", "obs": "A Justiça do Trabalho de Nova Lima atende quem mora ou trabalha em Raposos.", "fonte": "https://portal.trt3.jus.br/internet/institucional/corregedoria/downloads/2a-vt-de-nova-lima-2.pdf"},
+  "conferido": "2026-12"
+ },
+ "Sabará": {
+  "forum": {"nome": "Fórum da Comarca de Sabará", "endereco": "Praça Melo Viana, 71, Centro", "fonte": "https://tjmg.jus.br/data/files/AB/41/69/B0/996FF9105C87BEF99128CCA8/Sabara%20-%20Portaria%2019.2026.pdf"},
+  "trabalho": {"nome": "Vara do Trabalho de Sabará", "endereco": "Praça Santa Rita, 226", "obs": "Atende Sabará e Caeté. O TRT-MG procura um novo imóvel para a vara: confira o endereço antes de ir.", "fonte": "https://portal.trt3.jus.br/internet/institucional/corregedoria/downloads/atas-correicao/2021/VT_DE_SABARA.pdf"},
+  "conferido": "2026-12"
+ },
+ "Santa Luzia": {
+  "forum": {"nome": "Fórum Desembargador Pedro Viana - Comarca de Santa Luzia", "endereco": "Av. das Indústrias, 210, Vila Olga", "fonte": "https://www.tjmg.jus.br/portal-tjmg/noticias/tjmg-instala-nova-vara-em-santa-luzia.htm"},
+  "trabalho": {"nome": "Vara do Trabalho de Santa Luzia", "endereco": "Rua Bonfim, 179, Centro", "obs": "Atende também Jaboticatubas, Nova União e Taquaraçu de Minas.", "fonte": "https://portal.trt3.jus.br/internet/conheca-o-trt/comunicacao/noticias-institucionais/importadas-2013-2014/trt-instala-pje-na-vara-do-trabalho-de-santa-luzia-13-05-2013-09-00-acs"},
+  "conferido": "2026-12"
+ }
+}
