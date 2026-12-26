@@ -246,5 +246,21 @@
       "DOCUMENTO"
     ]
   },
-  "conserto": false
+  "conserto": false,
+  "lancar": {
+    "ativo": true,
+    "numero": "5511988472360",
+    "grupos": {
+      "Gustavo11": "Eliel",
+      "Raquel": "Raquel",
+      "Rafisa": "Guilherme",
+      "Marcos": "Marcos"
+    },
+    "desde": "2026-12-20",
+    "max_dias": 7,
+    "espera_seg": 60,
+    "abrir_nao_lidas": [
+      "Gustavo11"
+    ]
+  }
 }
