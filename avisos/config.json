@@ -261,6 +261,12 @@
     "espera_seg": 60,
     "abrir_nao_lidas": [
       "Gustavo11"
-    ]
+    ],
+    "financeiro": {
+      "ativo": true,
+      "grupo": "Financeiro",
+      "espera_seg": 15,
+      "max_dias": 7
+    }
   }
 }
