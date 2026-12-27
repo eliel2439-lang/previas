@@ -266,7 +266,7 @@
       "ativo": true,
       "grupo": "Financeiro",
       "espera_seg": 15,
-      "max_dias": 7
+      "max_dias": 7, "manha": "08:00", "manha_ate": "18:00", "manha_dias": [1, 2, 3, 4, 5, 6]
     }
   }
 }
