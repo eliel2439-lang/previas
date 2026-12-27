@@ -263,7 +263,7 @@
       "Gustavo11"
     ],
     "financeiro": {
-      "ativo": false,
+      "ativo": true,
       "grupo": "Financeiro",
       "espera_seg": 15,
       "max_dias": 7
