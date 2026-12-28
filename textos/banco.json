@@ -406,7 +406,7 @@
 "31984586000"
 ],
 [
-"Toque na frase mais parecida com o que você está vivendo. Você vê os documentos do caminho e a mensagem para o escritório já sai pronta.",
+"Qual destas frases lembra o seu caso? Toque nela: aparecem os documentos necessários e a mensagem ao escritório fica pronta.",
 "11900000000"
 ]
 ]
@@ -434,7 +434,7 @@
 "31984586000"
 ],
 [
-"Aposentadoria especial, por tempo de contribuição e por idade: o CNIS e as regras da Reforma da Previdência são analisados para achar o melhor caminho e a melhor data.",
+"Aposentadoria especial, por tempo de contribuição e por idade: o CNIS e as regras da Reforma da Previdência são analisados para definir a data e o caminho mais adequados.",
 "11900000000"
 ]
 ]
@@ -528,7 +528,7 @@
 "31984586000"
 ],
 [
-"Com atendimento on-line e presencial, o escritório está no {bairro}, em {cidade}. Chame o escritório pelo WhatsApp.",
+"Com atendimento on-line e presencial, o escritório está no {bairro}, em {cidade}. Para marcar a conversa, chame o escritório pelo WhatsApp.",
 "11900000000"
 ]
 ]
@@ -1478,7 +1478,7 @@
 "orig": "Advogado tributarista para empresas em {cidade} e on-line",
 "versoes": [
 [
-"Tributarista para empresas em {cidade} e on-line",
+"Advogado tributarista para empresas, on-line e em {cidade}",
 "11900000000"
 ]
 ]
@@ -1508,7 +1508,7 @@
 "orig": "Para entrar com a ação trabalhista depois da saída do emprego.",
 "versoes": [
 [
-"É o prazo para entrar com a ação trabalhista, contado da saída do emprego.",
+"Contado da saída do emprego, é o tempo que a pessoa tem para propor a ação trabalhista.",
 "11900000000"
 ]
 ]
@@ -1788,7 +1788,7 @@
 "orig": "Atendimento para divórcio, pensão alimentícia, inventário e questões sucessórias. Atendimento presencial em {cidade} e on-line.",
 "versoes": [
 [
-"Questões sucessórias, inventário, pensão alimentícia e divórcio. Atendimento on-line e presencial em {cidade}.",
+"Divórcio, pensão alimentícia, inventário e outras questões de sucessões, com acordo ou na Justiça. Atendimento on-line e presencial em {cidade}.",
 "11900000000"
 ]
 ]
@@ -1818,7 +1818,7 @@
 "orig": "O divórcio pode ser feito em cartório, quando há acordo, ou na Justiça, quando o casal não concorda.",
 "versoes": [
 [
-"Com acordo, o divórcio pode ser feito em cartório. Quando o casal não concorda, vai para a Justiça.",
+"Se o casal está de acordo, o cartório resolve o divórcio. Se não está, a decisão fica com a Justiça.",
 "11900000000"
 ]
 ]
@@ -1828,7 +1828,7 @@
 "orig": "Documentos para divórcio, pensão e inventário",
 "versoes": [
 [
-"O que juntar para inventário, pensão e divórcio",
+"Documentos de família e sucessões: o que juntar",
 "11900000000"
 ]
 ]
@@ -1848,7 +1848,7 @@
 "orig": "Dúvidas sobre divórcio, pensão e inventário",
 "versoes": [
 [
-"Inventário, pensão e divórcio: dúvidas comuns",
+"Família e sucessões: dúvidas comuns",
 "11900000000"
 ]
 ]
@@ -1858,7 +1858,7 @@
 "orig": "Artigos sobre divórcio, pensão e inventário",
 "versoes": [
 [
-"Inventário, pensão e divórcio: artigos",
+"Artigos de família e sucessões",
 "11900000000"
 ]
 ]
@@ -2308,7 +2308,7 @@
 "orig": "Isenção de imposto de renda por doença grave, isenções para pessoas com deficiência, INSS pago acima do teto e revisão de tributos de empresas e clínicas.",
 "versoes": [
 [
-"Revisão de tributos de clínicas e empresas, INSS pago acima do teto, isenções para pessoas com deficiência e isenção de imposto de renda por doença grave.",
+"Quatro frentes de atendimento: isenção de imposto de renda para quem tem doença grave, isenções para pessoas com deficiência, devolução de INSS pago acima do teto e revisão dos tributos de clínicas e empresas.",
 "11900000000"
 ]
 ]
@@ -2448,7 +2448,7 @@
 "orig": "Aposentadoria por idade, por tempo de contribuição e especial: análise do CNIS e das regras da Reforma da Previdência para encontrar a melhor data e o melhor caminho.",
 "versoes": [
 [
-"Aposentadoria especial, por tempo de contribuição e por idade: o CNIS e as regras da Reforma da Previdência são analisados para achar o melhor caminho e a melhor data.",
+"Aposentadoria especial, por tempo de contribuição e por idade: o CNIS e as regras da Reforma da Previdência são analisados para definir a data e o caminho mais adequados.",
 "11900000000"
 ]
 ]
@@ -2538,7 +2538,7 @@
 "orig": "Quem fica temporariamente sem condições de trabalhar por doença ou acidente pode receber o auxílio por incapacidade temporária, depois da perícia do INSS.",
 "versoes": [
 [
-"Depois da perícia do INSS, quem está por um tempo sem condições de trabalhar, por acidente ou doença, pode receber o auxílio por incapacidade temporária.",
+"O auxílio por incapacidade temporária é pago a quem, por doença ou acidente, fica um período sem poder trabalhar. Antes, o INSS faz a perícia.",
 "11900000000"
 ]
 ]
@@ -2698,7 +2698,7 @@
 "orig": "O que fazer quando o INSS nega um benefício: como ler a carta de decisão, o prazo do recurso e quando ir à Justiça Federal.",
 "versoes": [
 [
-"O INSS negou o benefício: quando ir à Justiça Federal, qual o prazo do recurso e como ler a carta de decisão.",
+"O INSS negou o benefício? Veja como ler a carta de decisão, qual é o prazo do recurso e em que casos vale ir à Justiça Federal.",
 "11900000000"
 ]
 ]
@@ -2708,7 +2708,7 @@
 "orig": "Como ler a carta de decisão, qual é o prazo do recurso e quando faz sentido ir à Justiça Federal.",
 "versoes": [
 [
-"Quando faz sentido ir à Justiça Federal, qual o prazo do recurso e como ler a carta de decisão.",
+"A carta de decisão explicada, o prazo para recorrer e os casos em que a Justiça Federal é o caminho.",
 "11900000000"
 ]
 ]
@@ -2948,7 +2948,7 @@
 "orig": "Quem tem direito, o papel do laudo, o que fazer com o imposto já pago e como pedir à fonte pagadora.",
 "versoes": [
 [
-"Como pedir à fonte pagadora, o que fazer com o imposto já pago, o papel do laudo e quem tem direito.",
+"Quem pode pedir, para que serve o laudo, como reaver o imposto que já foi pago e como fazer o pedido à fonte pagadora.",
 "11900000000"
 ]
 ]
@@ -2958,7 +2958,7 @@
 "orig": "Vale para aposentadoria, pensão ou reforma de quem tem uma das doenças da Lei 7.713/1988.",
 "versoes": [
 [
-"Alcança a reforma, a pensão ou a aposentadoria de quem tem uma das doenças da Lei 7.713/1988.",
+"A regra cobre quem recebe aposentadoria, pensão ou reforma e tem doença listada na Lei 7.713/1988.",
 "11900000000"
 ]
 ]
@@ -2968,7 +2968,7 @@
 "orig": "O pedido usa laudo de serviço médico oficial, com a doença, o CID e a data do diagnóstico.",
 "versoes": [
 [
-"Para pedir, é preciso laudo de serviço médico oficial com a data do diagnóstico, o CID e a doença.",
+"O laudo precisa vir de serviço médico oficial e trazer a doença, o CID e a data do diagnóstico.",
 "11900000000"
 ]
 ]
@@ -2978,7 +2978,7 @@
 "orig": "O imposto pago depois do diagnóstico pode ser pedido de volta dentro de 5 anos de cada pagamento.",
 "versoes": [
 [
-"Dentro de 5 anos de cada pagamento, dá para pedir de volta o imposto pago depois do diagnóstico.",
+"O que foi pago de imposto após o diagnóstico pode ser reavido, respeitado o limite de 5 anos de cada pagamento.",
 "11900000000"
 ]
 ]
@@ -3088,7 +3088,7 @@
 "orig": "A lei do IPI alcança deficiência física, visual, auditiva, mental severa ou profunda e autismo.",
 "versoes": [
 [
-"Pela lei do IPI, entram autismo e deficiência física, visual, auditiva, mental severa ou profunda.",
+"Autismo e deficiência física, visual, auditiva, mental severa ou profunda estão na lei do IPI.",
 "11900000000"
 ]
 ]
@@ -3098,7 +3098,7 @@
 "orig": "Antes da compra, confira o limite de valor do carro e o intervalo entre uma isenção e outra.",
 "versoes": [
 [
-"Confira, antes de comprar, o intervalo entre uma isenção e outra e o limite de valor do carro.",
+"O carro tem limite de valor e há um intervalo mínimo entre uma isenção e outra: veja os dois antes de comprar.",
 "11900000000"
 ]
 ]
@@ -3168,7 +3168,7 @@
 "orig": "Como organizar recolhimentos, informações contábeis e dados para uma avaliação tributária individual. Atendimento presencial em {cidade} e on-line.",
 "versoes": [
 [
-"Como deixar em ordem os dados, as informações contábeis e os recolhimentos para a avaliação tributária individual. Atendimento on-line e presencial em {cidade}.",
+"Como pôr em ordem os dados, a contabilidade e os recolhimentos para a avaliação tributária da empresa. Atendimento on-line e presencial em {cidade}.",
 "11900000000"
 ]
 ]
@@ -3178,7 +3178,7 @@
 "orig": "As hipóteses mais comuns de tributo pago a mais, os documentos da empresa e o prazo para pedir de volta.",
 "versoes": [
 [
-"O prazo para pedir de volta, os documentos da empresa e os casos mais comuns de tributo pago a mais.",
+"Onde as empresas mais pagam tributo a mais, que documentos reunir e até quando dá para pedir a devolução.",
 "11900000000"
 ]
 ]
@@ -3338,7 +3338,7 @@
 "orig": "A reclamação trabalhista é a ação na Justiça do Trabalho em que o empregado cobra direitos da relação de trabalho. O escritório atende os dois lados: quem trabalhou e quer conferir o que recebeu, e a empresa que precisa se defender.",
 "versoes": [
 [
-"É na reclamação trabalhista, ação que corre na Justiça do Trabalho, que o empregado cobra direitos da relação de trabalho. São atendidos os dois lados: a empresa que precisa se defender e quem trabalhou e quer conferir o que recebeu.",
+"Reclamação trabalhista é o nome da ação em que o empregado cobra, na Justiça do Trabalho, direitos ligados ao emprego. O escritório atende quem trabalhou e quer conferir o que recebeu e também a empresa que precisa se defender.",
 "11900000000"
 ]
 ]
@@ -3418,7 +3418,7 @@
 "orig": "Divórcio com acordo pode ser feito em cartório, com advogado; sem acordo, decide o juiz.",
 "versoes": [
 [
-"Com acordo, o divórcio pode ser feito em cartório, com advogado. Sem acordo, o juiz decide.",
+"Havendo acordo, o cartório faz o divórcio, com advogado presente. Sem acordo, quem decide é o juiz.",
 "11900000000"
 ]
 ]
@@ -3548,7 +3548,7 @@
 "orig": "Compra feita fora da loja física pode ser desfeita em até 7 dias do recebimento.",
 "versoes": [
 [
-"Em até 7 dias do recebimento, a compra feita fora da loja física pode ser desfeita.",
+"Quem compra fora da loja física tem até 7 dias, contados do recebimento, para desistir.",
 "11900000000"
 ]
 ]
@@ -3758,7 +3758,7 @@
 "orig": "Escritório de advocacia em {cidade}, perto de Guarulhos: Tributário, Consumidor, Civil e Trabalhista. Atendimento presencial com hora marcada em {cidade} ou.",
 "versoes": [
 [
-"Perto de Guarulhos, escritório de advocacia em {cidade}: Trabalhista, Civil, Consumidor e Tributário. Atendimento presencial em {cidade}, com hora marcada, ou.",
+"Perto de Guarulhos, escritório em {cidade}: Trabalhista, Civil, Consumidor e Tributário. Atendimento presencial em {cidade}, com hora marcada, ou.",
 "11900000000"
 ]
 ]
@@ -3938,7 +3938,7 @@
 "orig": "Escritório de advocacia em {cidade}, perto de São Caetano do Sul: Tributário, Consumidor, Civil e Trabalhista. Atendimento presencial com hora marcada em São.",
 "versoes": [
 [
-"Perto de São Caetano do Sul, escritório de advocacia em {cidade}: Trabalhista, Civil, Consumidor e Tributário. Atendimento presencial, com hora marcada, em São.",
+"Perto de São Caetano do Sul, escritório em {cidade}: Trabalhista, Civil, Consumidor e Tributário. Atendimento presencial, com hora marcada, em São.",
 "11900000000"
 ]
 ]
@@ -4188,7 +4188,7 @@
 "orig": "Orientação sobre contratos civis e comerciais, divórcio, pensão e inventário. Atendimento presencial em {cidade} e on-line.",
 "versoes": [
 [
-"Inventário, pensão, divórcio e contratos civis e comerciais: orientação. Atendimento on-line e presencial em {cidade}.",
+"Inventário, pensão, divórcio e contratos civis e comerciais: orientação antes de assinar ou decidir. Atendimento on-line e presencial em {cidade}.",
 "11900000000"
 ]
 ]
@@ -4338,7 +4338,7 @@
 "orig": "Isenção de imposto de renda por doença grave, isenções para PCD, INSS acima do teto e tributos de empresas.",
 "versoes": [
 [
-"Tributos de empresas, INSS acima do teto, isenções para PCD e isenção de imposto de renda por doença grave.",
+"Isenção de imposto de renda para quem tem doença grave, isenções para PCD, INSS descontado acima do teto e tributos pagos por empresas.",
 "11900000000"
 ]
 ]
@@ -4388,7 +4388,7 @@
 "orig": "Conheça o advogado {nome} e o escritório no {bairro}, em {cidade}: Tributário, Consumidor, Civil e Trabalhista, presencial e on-line.",
 "versoes": [
 [
-"Veja quem é o advogado da {nome} e como é o escritório no {bairro}, em {cidade}: Trabalhista, Civil, Consumidor e Tributário, on-line e presencial.",
+"Conheça a {nome}, escritório no {bairro}, em {cidade}: Trabalhista, Civil, Consumidor e Tributário, on-line e presencial.",
 "11900000000"
 ]
 ]
