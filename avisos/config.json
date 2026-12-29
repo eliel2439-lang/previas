@@ -231,7 +231,7 @@
   },
   "registro": {
     "ativo": true,
-    "pdf_manha": "07:00"
+    "pdf_dia": "08:00", "pdf_manha": "07:00"
   },
   "relatorio": {
     "texto": false
