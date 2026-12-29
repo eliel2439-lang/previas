@@ -92,7 +92,9 @@ if B['bairro'] == '[bairro]' and C.get('bairro') and C['bairro'] != '[bairro]':
     s = s.replace('[bairro]', C['bairro']).replace('%5Bbairro%5D', q(C['bairro']))
 cid_rx = '|'.join(re.escape(x) for x in [C['cidade'], q(C['cidade']), norm(C['cidade'])])
 s, nb = re.subn(r'(?<![%s])(%s)(?=(?:, | · | - |%%2C%%20|%%20-%%20|%%3B)(?:%s))' % (L, '|'.join(re.escape(x) for x in [B['bairro'], q(B['bairro']), norm(B['bairro'])]), cid_rx),
-                lambda m: {B['bairro']: C['bairro'], q(B['bairro']): q(C['bairro']), norm(B['bairro']): norm(C['bairro'])}[m.group(1)], s)
+                # 29/dez/2026: bairro da base sem acento nem espaço ("Centro") é igual à forma de link dele; o bairro do cliente com acento saía como Cambu%C3%AD no texto visível.
+                # A forma de link só vale quando o que vem depois é pedaço de link (%2C, %20, %3B).
+                lambda m: (q(C['bairro']) if s[m.end():m.end() + 1] == '%' else (norm(C['bairro']) if m.group(1) == norm(B['bairro']) and m.group(1) != B['bairro'] else C['bairro'])), s)
 s = s.replace(f'"[bairro], {C["cidade"]}"', f'"{C["bairro"]}, {C["cidade"]}"')
 print('bairro', nb)
 # estado (UF)
