@@ -265,7 +265,7 @@
       "ativo": true,
       "grupo": "Financeiro",
       "espera_seg": 15,
-      "max_dias": 7, "metas": "08:00", "metas_ate": "15:00", "metas_dias": [0, 1, 2, 3, 4, 5, 6], "manha": "08:00", "manha_ate": "15:00", "prosp": "08:00", "prosp_ate": "15:00", "prosp_dias": [1, 2, 3, 4, 5], "noite": "18:00", "noite_ate": "23:00", "empresa_dias": [1, 2, 3, 4, 5, 6], "manha_dias": [0, 1, 2, 3, 4, 5, 6]
+      "max_dias": 7, "metas": "08:00", "metas_ate": "15:00", "metas_dias": [0, 1, 2, 3, 4, 5, 6], "manha": "08:00", "manha_ate": "15:00", "prosp": "08:00", "prosp_ate": "15:00", "prosp_dias": [0, 1, 2, 3, 4, 5, 6], "noite": "18:00", "noite_ate": "23:00", "empresa_dias": [0, 1, 2, 3, 4, 5, 6], "manha_dias": [0, 1, 2, 3, 4, 5, 6]
     }
   }
 }
