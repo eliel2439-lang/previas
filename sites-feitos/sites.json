@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "direcao": "sobrio",
+  "topo": "t-faixa",
+  "rodape": "r-cartao",
+  "pagcab": "h-lado",
+  "capa": "c-leque",
+  "sit": "s-abas",
+  "areas": "a-galeria",
+  "etapas": "e-zigue",
+  "prof": "p-frase",
+  "onde": "o-vitrine",
+  "art": "ar-cartoes",
+  "faq": "f-centro",
+  "cham": "ch-portas",
+  "fmt_area": "pf-painel",
+  "fmt_art": "pa-leitura",
+  "fmt_cid": "pcid-faixas",
+  "marca": "",
+  "nivel_fx": "marcante",
+  "nivel_notas": {
+   "pedido": "marcante",
+   "minimo": 4,
+   "momentos": [
+    "etapas",
+    "cham",
+    "areas",
+    "onde"
+   ],
+   "trocadas": [
+    "areas"
+   ]
+  },
+  "fx_cena": "fx-cn-nada",
+  "fx_rolagem": "fx-rl-fio",
+  "fx_entrada": "fx-ent-3d",
+  "fx_titulos": "fx-tit-desfoque",
+  "fx_quadros": "fx-q-ergue",
+  "fx_botoes": "fx-bt-brilho",
+  "fx_fundo": "fx-fd-aurora",
+  "fx_texto": "fx-tx-acende",
+  "fx_pagina": "fx-pg-entra",
+  "fx_troca": "fx-tr-lado",
+  "fx_abertura": "fx-ab-letras",
+  "rg_cab": "centro",
+  "rg_raio": "largo",
+  "rg_capa": "inv",
+  "rg_h1": "normal",
+  "rg_ordem": "padrao",
+  "rg_faixa": "0",
+  "rg_onde": "normal",
+  "rg_cham": "centro",
+  "par": "instrument-geist",
+  "cliente": "Bragança & Duarte Advocacia",
+  "cor": "preto/11",
+  "id": "e8cfe854f2bd",
+  "data": "2026-12-29",
+  "fundo_hex": "#0A0A0B",
+  "destaque_hex": "#DA6C7B"
+ }
+]
