@@ -37,7 +37,7 @@
     "pdf_nome": "Proposta Comercial.pdf"
   },
   "site": {
-    "ativo": true
+    "ativo": true, "copia": { "grupo": "Rafisa" }
   },
   "palavras": {
     "site": [
