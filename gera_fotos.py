@@ -14,6 +14,13 @@ s = open(ref_html, encoding='utf-8').read()
 refs = [Image.open(io.BytesIO(base64.b64decode(m.group(2)))) for m in re.finditer(r'data:image/(webp|jpeg|png);base64,([A-Za-z0-9+/=]+)', s)]
 cut = Image.open(cut_png).convert('RGBA')
 fx, fy, fw, fh = face(cut)
+if os.environ.get('FOTO_DUPLA'):  # foto de dupla/casal: centra entre os rostos (todos os rostos de tamanho parecido)
+    _g = cv2.cvtColor(np.array(cut.convert('RGB')), cv2.COLOR_RGB2GRAY)
+    _fs = [f for f in cc.detectMultiScale(_g, 1.08, 6, minSize=(60, 60)) if f[2] >= 0.6 * fw]
+    if len(_fs) >= 2:
+        x0 = min(f[0] for f in _fs); y0 = min(f[1] for f in _fs)
+        x1 = max(f[0] + f[2] for f in _fs); y1 = max(f[1] + f[3] for f in _fs)
+        fx, fy, fw, fh = x0, y0, x1 - x0, y1 - y0
 gcx, gcy = fx + fw / 2, fy + fh / 2
 info = []
 for i, r in enumerate(refs):
