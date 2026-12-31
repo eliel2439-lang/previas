@@ -168,6 +168,8 @@ T['luxo'] = dict(
 .pk-marcantes .tq-moeda,.pk-3d .tq-moeda{animation:tqMoeda 9s ease-in-out infinite alternate}
 @keyframes tqMoeda{from{transform:rotateY(-38deg) rotateX(10deg)}to{transform:rotateY(34deg) rotateX(-6deg)}}
 .pk-3d .tq-face{transform:translateZ(46px)}
+.pk-3d .tq-luxo{perspective:1300px}.pk-3d .tq-lat{transform-origin:left center;animation:tqPilar 12s ease-in-out infinite alternate}.pk-3d .tq-lat.l2{transform-origin:right center;animation-name:tqPilar2}.pk-3d .tq-lat img{opacity:.8;animation:none}
+@keyframes tqPilar{from{transform:rotateY(34deg) translateZ(-60px)}to{transform:rotateY(22deg) translateZ(10px)}}@keyframes tqPilar2{from{transform:rotateY(-22deg) translateZ(10px)}to{transform:rotateY(-34deg) translateZ(-60px)}}
 .tq-lat{position:absolute;top:16%;bottom:10%;left:clamp(1rem,4vw,5rem);width:clamp(120px,13vw,220px);z-index:-1;overflow:hidden;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 50%,transparent)}
 .tq-lat.l2{left:auto;right:clamp(1rem,4vw,5rem);top:24%;bottom:4%}
 .tq-lat img{width:100%;height:100%;object-fit:cover;opacity:.55;animation:tqLat 20s ease-in-out infinite alternate}.tq-lat.l2 img{animation-direction:alternate-reverse}
@@ -175,6 +177,7 @@ T['luxo'] = dict(
 @media (max-width:1100px){.tq-lat{opacity:.5;width:22vw}}
 @media (max-width:860px){.tq-luxo{padding:100px 0 2.4rem}.tq-lat{top:0;bottom:auto;height:38svh;left:0;right:0;width:auto;box-shadow:none}.tq-lat.l2{display:none}.tq-lat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 40%,transparent),var(--bg))}.tq-lat img{opacity:.5}
 .tq-luxo .cp-h1{font-size:clamp(2rem,8.6vw,2.7rem)}.tq-moeda{width:92px}}
+@media (max-width:860px){.pk-3d .tq-luxo{perspective:800px}.pk-3d .tq-lat{top:84px;height:27svh;bottom:auto;left:0;right:auto;width:27vw;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 50%,transparent)}.pk-3d .tq-lat::after{display:none}.pk-3d .tq-lat.l2{display:block;left:auto;right:0;top:84px;bottom:auto}.pk-3d .tq-luxo .tq-in{padding-top:2svh}.pk-3d .tq-selo{margin-bottom:calc(27svh - 128px)}}
 @media (prefers-reduced-motion:reduce){.tq-moeda,.tq-anel.a2,.tq-lat img,.tq-luxo .tq-fio{animation:none}}
 ''')
 # ------------------------------------------------------------------------------------------------ f) Claro e limpo
@@ -307,6 +310,7 @@ def pecas(tid, pk, tem_foto, n_assuntos=6):
         f['marca'] = ''
     elif pk == '3d':
         f.update(areas='a-curva' if n_assuntos >= 4 else f['areas'], etapas='e-vira', cham='ch-camera', prof='p-vira' if tem_foto else 'p-cartao')
+        if f.get('direcao') == 'sobrio': f['direcao'] = 'editorial'   # a direção sóbria tira as peças fortes; no pacote bastante 3D elas são o pedido do cliente
     if not tem_foto and f['prof'] in ('p-retrato', 'p-perfil', 'p-vira'): f['prof'] = 'p-cartao' if pk != 'discretos' else 'p-frase'
     if tem_foto and f['prof'] in ('p-cartao', 'p-painel', 'p-frase', 'p-manifesto') and pk != '3d': f['prof'] = 'p-retrato'
     return f

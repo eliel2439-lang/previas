@@ -1,0 +1,303 @@
+/* BIBLIOTECA DE EFEITOS (lote 2, dez/2026) - um efeito por lugar do site, sorteado por cliente (compor.py, EFEITOS).
+   Ideias tiradas de componentes do 21st.dev (referencias/efeitos.md), refeitas do zero em CSS e JavaScript puros, sem código de fora.
+   Tudo parado com movimento reduzido (a classe .fx só existe com movimento ligado) e efeito de ponteiro só em aparelho com mouse. */
+
+/*@fx-tit-desfoque*/
+.fx.fx-tit-desfoque [data-split] .w{overflow:visible}
+.fx.fx-tit-desfoque [data-split] .w>span{transform:translate3d(0,.32em,0);opacity:0;filter:blur(10px);transition:transform 1.05s var(--ease),opacity .9s var(--ease),filter 1s var(--ease);transition-delay:calc(var(--i,0)*90ms);transition-delay:min(calc(pow(var(--i,0),.72)*90ms),320ms)}
+.fx.fx-tit-desfoque [data-split].vis .w>span{transform:none;opacity:1;filter:none}
+/*@fim*/
+
+/*@fx-tit-giro*/
+.fx.fx-tit-giro [data-split] .w{overflow:visible;perspective:700px}
+.fx.fx-tit-giro [data-split] .w>span{transform:rotateX(-85deg) translate3d(0,.25em,0);transform-origin:50% 100%;opacity:0;transition:transform 1.15s var(--ease),opacity .7s var(--ease);transition-delay:calc(var(--i,0)*95ms);transition-delay:min(calc(pow(var(--i,0),.72)*95ms),320ms)}
+.fx.fx-tit-giro [data-split].vis .w>span{transform:none;opacity:1}
+/*@fim*/
+
+/*@fx-tit-brilho*/
+.fx-tit-brilho em.fx-brilha{background:linear-gradient(105deg,var(--ac) 0 38%,color-mix(in srgb,var(--ac) 35%,#fff) 50%,var(--ac) 62% 100%);background-size:280% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:fx-brilho 7s var(--ease) infinite}
+@keyframes fx-brilho{0%{background-position:100% 0}28%,100%{background-position:0 0}}
+/*@fim*/
+
+/*@fx-q-luz*/
+.fx-luz{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;opacity:0;transition:opacity .45s var(--ease);background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--ac) 28%,transparent),transparent 62%)}
+.fx-luz::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--ac) 85%,transparent),transparent 65%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.fx-tem-luz:hover>.fx-luz{opacity:1}
+/*@fim*/
+
+/*@fx-q-borda*/
+@property --fx-a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.fx-borda{position:absolute;inset:0;border-radius:inherit;padding:2px;pointer-events:none;z-index:3;opacity:0;transition:opacity .45s var(--ease);background:conic-gradient(from var(--fx-a),transparent 0 68%,color-mix(in srgb,var(--ac) 55%,transparent) 78%,var(--ac) 86%,color-mix(in srgb,var(--ac) 30%,#fff) 89%,transparent 93% 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:fx-gira 3.4s linear infinite;animation-play-state:paused}
+.fx-tem-borda:hover>.fx-borda,.fx-tem-borda:focus-within>.fx-borda{opacity:1;animation-play-state:running}
+@keyframes fx-gira{to{--fx-a:360deg}}
+/*@fim*/
+
+/*@fx-q-incl*/
+.fx-tem-incl{rotate:var(--ax,0) var(--ay,1) 0 var(--ang,0deg);transition:rotate .7s var(--ease)}
+.fx-tem-incl.fx-mexe{transition:rotate .12s linear}
+.fx-reflexo{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:2;opacity:0;transition:opacity .4s;background:radial-gradient(520px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.16),transparent 55%)}
+.fx-tem-incl:hover>.fx-reflexo{opacity:1}
+/*@fim*/
+
+/*@fx-q-ergue*/
+@media (hover:hover){
+.fx-q-ergue :is(.cartao,.ec-it,.bk-as,.om-card){transition:translate .55s var(--ease),box-shadow .55s var(--ease),opacity .9s var(--ease),transform 1s var(--ease)}
+.fx-q-ergue :is(.cartao,.ec-it,.bk-as,.om-card):hover{translate:0 -8px;box-shadow:0 34px 60px -34px rgba(0,0,0,.55)}
+.fx-q-ergue .cartao .foto img{transition:transform 1.2s var(--ease)}
+.fx-q-ergue .cartao:hover .foto img{transform:scale(1.07)}
+}
+/*@fim*/
+
+/*@fx-ent-desfoque*/
+@media (min-width:861px){
+.fx.fx-ent-desfoque [data-rev]:not([data-rev=clip]){filter:blur(12px);transform:translate3d(0,16px,0);transition:opacity .95s var(--ease),transform 1.05s var(--ease),filter 1s var(--ease);transition-delay:calc(var(--i,0)*80ms);transition-delay:min(calc(pow(var(--i,0),.72)*80ms),320ms)}
+.fx.fx-ent-desfoque [data-rev]:not([data-rev=clip]).vis{filter:none;transform:none}
+}
+/*@fim*/
+
+/*@fx-ent-escala*/
+.fx.fx-ent-escala [data-stg]>[data-rev]{transform:scale(.9) translate3d(0,22px,0);transform-origin:50% 100%;transition:opacity .8s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*90ms);transition-delay:min(calc(pow(var(--i,0),.72)*90ms),320ms)}
+.fx.fx-ent-escala [data-stg]>[data-rev].vis{transform:none}
+/*@fim*/
+
+/*@fx-ent-foto*/
+.fx.fx-ent-foto [data-stg]>[data-rev] .foto img{clip-path:inset(9% 9% 9% 9% round calc(var(--r) + 14px));scale:1.2;transition:clip-path 1.4s var(--ease),scale 1.7s var(--ease),transform 1.2s var(--ease);transition-delay:calc(var(--i,0)*90ms + 120ms)}
+.fx.fx-ent-foto [data-stg]>[data-rev].vis .foto img{clip-path:inset(0 0 0 0 round 0);scale:1}
+/*@fim*/
+
+/*@fx-bt-brilho*/
+.fx-bt-brilho .bt{overflow:hidden}
+.fx-bt-brilho .bt::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,transparent 32%,rgba(255,255,255,.5) 48%,transparent 64%);transform:translate3d(-130%,0,0)}
+@media (hover:hover){.fx-bt-brilho .bt:hover::after{transform:translate3d(130%,0,0);transition:transform .9s var(--ease)}}
+.fx.fx-bt-brilho .bt:not(.bt-l):not(.bt-t)::after{animation:fx-reluz 7s var(--ease) 2.2s infinite}
+@keyframes fx-reluz{0%{transform:translate3d(-130%,0,0)}18%,100%{transform:translate3d(130%,0,0)}}
+/*@fim*/
+
+/*@fx-bt-luz*/
+.fx-bt-luz .bt{overflow:hidden}
+.fx-bt-luz .bt::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(140px circle at var(--bx,50%) var(--by,50%),rgba(255,255,255,.42),transparent 70%)}
+@media (hover:hover){.fx-bt-luz .bt:hover::before{opacity:1}}
+/*@fim*/
+
+/*@fx-bt-feixe*/
+.fx-feixe{position:absolute;inset:-2px;border-radius:inherit;padding:2px;pointer-events:none;z-index:2;background:conic-gradient(from var(--fx-a),transparent 0 70%,#fff 84%,transparent 92% 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.85}
+.fx .fx-feixe{animation:fx-gira 3.8s linear infinite}
+@property --fx-a{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes fx-gira{to{--fx-a:360deg}}
+/*@fim*/
+
+/*@fx-fundo*/
+.fx-com-fundo{position:relative;isolation:isolate}
+.fx-fundo{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+/*@fim*/
+
+/*@fx-fd-aurora*/
+.fx-fundo i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;opacity:.32;background:radial-gradient(closest-side,color-mix(in srgb,var(--ac) 70%,transparent),transparent);will-change:transform}
+.tema-claro .fx-fundo i{opacity:.26}
+.fx-fundo i:nth-child(1){left:-20vmax;top:-30vmax}
+.fx-fundo i:nth-child(2){right:-25vmax;top:-10vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--ac) 40%,#6aa0ff 30%),transparent);opacity:.2}
+.fx-fundo i:nth-child(3){left:20%;bottom:-45vmax;width:60vmax;height:60vmax;opacity:.18}
+.fx .fx-fundo i:nth-child(1){animation:fx-deriva1 26s ease-in-out infinite alternate}
+.fx .fx-fundo i:nth-child(2){animation:fx-deriva2 32s ease-in-out infinite alternate}
+.fx .fx-fundo i:nth-child(3){animation:fx-deriva1 38s ease-in-out infinite alternate-reverse}
+@keyframes fx-deriva1{to{transform:translate3d(18vmax,10vmax,0) scale(1.15)}}
+@keyframes fx-deriva2{to{transform:translate3d(-16vmax,14vmax,0) scale(.9)}}
+/*@fim*/
+
+/*@fx-fd-pontos*/
+.fx-fundo{--pt:color-mix(in srgb,var(--ink) 22%,transparent)}
+.fx-fundo::before,.fx-fundo::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,var(--pt) 1.1px,transparent 1.7px);background-size:22px 22px;background-position:center}
+.fx-fundo::before{opacity:.55;-webkit-mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent)}
+.fx-fundo::after{--pt:var(--ac);background-image:radial-gradient(circle,var(--pt) 1.6px,transparent 2.3px);opacity:0;transition:opacity .5s;-webkit-mask:radial-gradient(220px circle at var(--fx,50%) var(--fy,50%),#000,transparent 75%);mask:radial-gradient(220px circle at var(--fx,50%) var(--fy,50%),#000,transparent 75%)}
+.fx-com-fundo:hover>.fx-fundo::after{opacity:1}
+/*@fim*/
+
+/*@fx-fd-grade*/
+.fx-fundo{--gl:color-mix(in srgb,var(--ink) 9%,transparent)}
+.fx-fundo::before,.fx-fundo::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--gl) 1px,transparent 1px),linear-gradient(90deg,var(--gl) 1px,transparent 1px);background-size:64px 64px;background-position:center}
+.fx-fundo::before{-webkit-mask:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);mask:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%)}
+.fx-fundo::after{--gl:color-mix(in srgb,var(--ac) 70%,transparent);opacity:0;transition:opacity .5s;-webkit-mask:radial-gradient(200px circle at var(--fx,50%) var(--fy,50%),#000,transparent 80%);mask:radial-gradient(200px circle at var(--fx,50%) var(--fy,50%),#000,transparent 80%)}
+.fx-com-fundo:hover>.fx-fundo::after{opacity:1}
+/*@fim*/
+
+/*@fx-fd-luz*/
+.fx-fundo::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease);background:radial-gradient(640px circle at var(--fx,50%) var(--fy,50%),color-mix(in srgb,var(--ac) 16%,transparent),transparent 62%)}
+.fx-com-fundo:hover>.fx-fundo::before{opacity:1}
+/*@fim*/
+
+/*@fx-pg-entra*/
+.fx.fx-troca section.pg.atual>:first-child{animation:fx-pg .8s var(--ease) both}
+.fx.fx-troca section.pg.atual>:nth-child(2){animation:fx-pg .9s .08s var(--ease) both}
+@keyframes fx-pg{from{opacity:0;transform:translate3d(0,18px,0)}}
+/*@fim*/
+
+/* ---------- TROCA DE PÁGINA (lote 3, dez/2026): variações da cortina da base ---------- */
+/*@fx-tr-lado*/
+.fx-tr-lado .cortina{clip-path:inset(0 100% 0 0);border-bottom:0;border-right:2px solid var(--ac)}
+.fx-tr-lado .cortina.vai{animation-name:trL}.fx-tr-lado .cortina.cobre{animation-name:trLC}
+@keyframes trL{0%,32%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 100%)}}
+@keyframes trLC{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+/*@fim*/
+/*@fx-tr-iris*/
+.fx-tr-iris .cortina{clip-path:circle(0 at 50% 50%);border:0}
+.fx-tr-iris .cortina.vai{animation-name:trI}.fx-tr-iris .cortina.cobre{animation-name:trIC}
+@keyframes trI{0%,32%{clip-path:circle(150% at 50% 50%)}100%{clip-path:circle(0 at 50% 50%)}}
+@keyframes trIC{from{clip-path:circle(0 at 50% 50%)}to{clip-path:circle(150% at 50% 50%)}}
+/*@fim*/
+/*@fx-tr-diagonal*/
+.fx-tr-diagonal .cortina{clip-path:polygon(0 0,0 0,0 100%,0 100%);border:0}
+.fx-tr-diagonal .cortina.vai{animation-name:trD}.fx-tr-diagonal .cortina.cobre{animation-name:trDC}
+@keyframes trD{0%,32%{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}100%{clip-path:polygon(125% 0,125% 0,100% 100%,100% 100%)}}
+@keyframes trDC{from{clip-path:polygon(0 0,0 0,-25% 100%,-25% 100%)}to{clip-path:polygon(0 0,125% 0,100% 100%,0 100%)}}
+/*@fim*/
+/*@fx-tr-portas*/
+.fx-tr-portas .cortina{clip-path:none;background:none;border:0}
+.fx-tr-portas .cortina::before,.fx-tr-portas .cortina::after{content:"";position:absolute;top:0;bottom:0;width:50.2%;background:var(--bg-3);z-index:-1}
+.fx-tr-portas .cortina::before{left:0;transform:translate3d(-101%,0,0);border-right:1px solid var(--ac)}
+.fx-tr-portas .cortina::after{right:0;transform:translate3d(101%,0,0);border-left:1px solid var(--ac)}
+.fx-tr-portas .cortina.vai,.fx-tr-portas .cortina.cobre{animation-name:trNada}
+.fx-tr-portas .cortina.vai::before{animation:trPe .95s var(--ease) both}.fx-tr-portas .cortina.vai::after{animation:trPd .95s var(--ease) both}
+.fx-tr-portas .cortina.cobre::before{animation:trPe .34s var(--ease) reverse both}.fx-tr-portas .cortina.cobre::after{animation:trPd .34s var(--ease) reverse both}
+@keyframes trNada{to{opacity:1}}
+@keyframes trPe{0%,32%{transform:none}100%{transform:translate3d(-101%,0,0)}}
+@keyframes trPd{0%,32%{transform:none}100%{transform:translate3d(101%,0,0)}}
+/*@fim*/
+/*@fx-tr-persiana*/
+.fx-tr-persiana .cortina{clip-path:none;border:0;background:linear-gradient(var(--bg-3) 0 0) 0 100%,linear-gradient(var(--bg-3) 0 0) 25% 100%,linear-gradient(var(--bg-3) 0 0) 50% 100%,linear-gradient(var(--bg-3) 0 0) 75% 100%,linear-gradient(var(--bg-3) 0 0) 100% 100%;background-repeat:no-repeat;background-size:20.2% 0,20.2% 0,20.2% 0,20.2% 0,20.2% 0}
+.fx-tr-persiana .cortina.vai{animation-name:trV}.fx-tr-persiana .cortina.cobre{animation-name:trVC}
+@keyframes trV{0%,30%{background-size:20.2% 100%,20.2% 100%,20.2% 100%,20.2% 100%,20.2% 100%;background-position:0 0,25% 0,50% 0,75% 0,100% 0}
+ 44%{background-size:20.2% 0,20.2% 100%,20.2% 100%,20.2% 100%,20.2% 100%;background-position:0 0,25% 0,50% 0,75% 0,100% 0}
+ 58%{background-size:20.2% 0,20.2% 0,20.2% 100%,20.2% 100%,20.2% 100%;background-position:0 0,25% 0,50% 0,75% 0,100% 0}
+ 72%{background-size:20.2% 0,20.2% 0,20.2% 0,20.2% 100%,20.2% 100%;background-position:0 0,25% 0,50% 0,75% 0,100% 0}
+ 86%{background-size:20.2% 0,20.2% 0,20.2% 0,20.2% 0,20.2% 100%;background-position:0 0,25% 0,50% 0,75% 0,100% 0}
+ 100%{background-size:20.2% 0,20.2% 0,20.2% 0,20.2% 0,20.2% 0;background-position:0 0,25% 0,50% 0,75% 0,100% 0}}
+@keyframes trVC{from{background-size:20.2% 0,20.2% 0,20.2% 0,20.2% 0,20.2% 0}to{background-size:20.2% 100%,20.2% 100%,20.2% 100%,20.2% 100%,20.2% 100%}}
+/*@fim*/
+
+/* ---------- ABERTURA DO SITE (lote 3, dez/2026): uma vez por visita, some sozinha em até 2 s ---------- */
+/*@fx-ab-base*/
+.abre{position:fixed;inset:0;z-index:400;pointer-events:none;background:var(--bg-3);display:grid;place-content:center;justify-items:center;gap:1.1rem;padding:0 1.4rem;text-align:center}
+.abre b{font-family:var(--ft);font-weight:400;font-style:italic;font-size:clamp(1.6rem,1.1rem + 3vw,3.6rem);line-height:1.1;color:var(--ink);max-width:22ch}
+.abre i{display:block;width:min(220px,44vw);height:2px;background:var(--ac)}
+@keyframes abSome{to{visibility:hidden}}
+@keyframes abB{from{opacity:0;transform:translate3d(0,26px,0)}}
+@keyframes abBs{to{opacity:0}}
+@keyframes abFade{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.abre{display:none}}
+@media print{.abre{display:none}}
+/*@fim*/
+/*@fx-ab-nome*/
+.fx-ab-nome .abre{animation:abSobe .6s 1.05s var(--ease) forwards}
+.fx-ab-nome .abre b{animation:abB .7s .08s var(--ease) both}
+.fx-ab-nome .abre i{transform-origin:0 50%;animation:abFio .7s .3s var(--ease) both}
+@keyframes abSobe{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
+@keyframes abFio{from{transform:scaleX(0)}}
+/*@fim*/
+/*@fx-ab-iris*/
+@property --abr{syntax:'<length>';inherits:false;initial-value:0px}
+.fx-ab-iris .abre{-webkit-mask:radial-gradient(circle at 50% 50%,transparent var(--abr),#000 calc(var(--abr) + 1px));mask:radial-gradient(circle at 50% 50%,transparent var(--abr),#000 calc(var(--abr) + 1px));animation:abIris .75s .95s var(--ease) forwards}
+.fx-ab-iris .abre b{animation:abB .6s .08s var(--ease) both,abBs .3s .85s forwards}
+.fx-ab-iris .abre i{width:8px;height:8px;border-radius:50%;animation:abB .5s .3s var(--ease) both,abBs .2s .9s forwards}
+@keyframes abIris{to{--abr:130vmax;visibility:hidden}}
+/*@fim*/
+/*@fx-ab-portas*/
+.fx-ab-portas .abre{background:none;animation:abSome .01s 1.75s forwards}
+.fx-ab-portas .abre::before,.fx-ab-portas .abre::after{content:"";position:absolute;left:0;right:0;height:50.2%;background:var(--bg-3);z-index:-1}
+.fx-ab-portas .abre::before{top:0;animation:abPc .7s 1s var(--ease) forwards}.fx-ab-portas .abre::after{bottom:0;animation:abPb .7s 1s var(--ease) forwards}
+.fx-ab-portas .abre b{animation:abB .6s .08s var(--ease) both,abBs .25s .85s forwards}
+.fx-ab-portas .abre i{position:absolute;left:0;top:50%;width:100%;height:1px;transform-origin:50% 50%;animation:abFioC .8s .2s var(--ease) both,abBs .3s 1.2s forwards}
+@keyframes abPc{to{transform:translate3d(0,-101%,0)}}@keyframes abPb{to{transform:translate3d(0,101%,0)}}
+@keyframes abFioC{from{transform:scaleX(0)}}
+/*@fim*/
+/*@fx-ab-barra*/
+.fx-ab-barra .abre{animation:abFade .5s 1.15s var(--ease) forwards}
+.fx-ab-barra .abre b{animation:abB .6s .08s var(--ease) both}
+.fx-ab-barra .abre i{position:absolute;left:0;bottom:0;width:100%;height:3px;transform-origin:0 50%;animation:abCarga 1s .1s cubic-bezier(.3,.1,.2,1) both}
+@keyframes abCarga{from{transform:scaleX(0)}}
+/*@fim*/
+/*@fx-ab-letras*/
+.fx-ab-letras .abre{animation:abFade .5s 1.15s var(--ease) forwards}
+.fx-ab-letras .abre b{font-style:normal;max-width:none;animation:abLet .95s .05s var(--ease) both}
+.fx-ab-letras .abre i{display:none}
+@keyframes abLet{from{opacity:0;letter-spacing:.42em;filter:blur(8px)}to{letter-spacing:0}}
+@media (max-width:640px){@keyframes abLet{from{opacity:0;letter-spacing:.18em;filter:blur(6px)}to{letter-spacing:0}}}
+/*@fim*/
+
+/*@fx-ent-3d*/
+.fx.fx-ent-3d [data-stg]{perspective:1500px}
+.fx.fx-ent-3d [data-stg]>[data-rev]{opacity:0;transform:rotateX(34deg) translate3d(0,70px,-120px);transform-origin:50% 100%;transition:opacity .9s var(--ease),transform 1.25s var(--ease);transition-delay:calc(var(--i,0)*100ms);transition-delay:min(calc(pow(var(--i,0),.72)*100ms),320ms)}
+.fx.fx-ent-3d [data-stg]>[data-rev].vis{opacity:1;transform:none}
+/* celular (28/dez): o 3D continua, em versão leve. Gira uma vez ao aparecer (não acompanha o dedo), ângulo menor, sem profundidade */
+@media (max-width:860px){.fx.fx-ent-3d [data-stg]{perspective:900px}.fx.fx-ent-3d [data-stg]>[data-rev]{transform:rotateX(20deg) translate3d(0,34px,0);transition-duration:.7s,.9s}}
+/*@fim*/
+/*@fx-ent-leque*/
+.fx.fx-ent-leque [data-stg]{perspective:1600px}
+.fx.fx-ent-leque [data-stg]>[data-rev]{opacity:0;transform:rotateY(-38deg) translate3d(-40px,0,-140px);transform-origin:0 50%;transition:opacity .9s var(--ease),transform 1.3s var(--ease);transition-delay:calc(var(--i,0)*110ms);transition-delay:min(calc(pow(var(--i,0),.72)*110ms),320ms)}
+.fx.fx-ent-leque [data-stg]>[data-rev].vis{opacity:1;transform:none}
+@media (max-width:860px){.fx.fx-ent-leque [data-stg]{perspective:900px}.fx.fx-ent-leque [data-stg]>[data-rev]{transform:rotateY(-18deg) translate3d(-14px,0,0);transition-duration:.7s,.9s}}
+/*@fim*/
+/*@fx-rl-foco*/
+@supports (animation-timeline:view()){@media (min-width:861px) and (prefers-reduced-motion:no-preference){.fx.fx-rl-foco .sec :is(.ezg-f,.qmf-fig .foto,.pr-fig,.pm-fig,.epc-quadro,.hl-fig) img{animation:fxfoco linear both;animation-timeline:view();animation-range:entry 0% cover 45%}}
+@keyframes fxfoco{from{scale:1.16;filter:saturate(.55) brightness(.8)}to{scale:1;filter:none}}}
+/*@fim*/
+/*@fx-rl-zoom*/
+@media (min-width:861px){.fx.fx-rl-zoom .sec :is(.ezg-f,.qmf-fig .foto,.pr-fig,.pm-fig,.epc-quadro,.om-mapa,.hl-fig) img,.fx.fx-rl-zoom .sec .om-mapa>svg{scale:calc(1.22 - var(--p,1)*.22);transition:scale .2s linear}}
+/*@fim*/
+/*@fx-rl-fio*/
+.fx.fx-rl-fio .sec::before{content:"";position:absolute;z-index:2;top:0;left:max(var(--pad),calc((100vw - var(--max))/2));right:max(var(--pad),calc((100vw - var(--max))/2));height:2px;background:linear-gradient(90deg,var(--ac),color-mix(in srgb,var(--ac) 20%,transparent));transform-origin:left;transform:scaleX(var(--p,1));opacity:.75;pointer-events:none}
+.fx.fx-rl-fio .sec{position:relative}
+/*@fim*/
+/*@fx-rl-desliza*/
+@media (min-width:861px){.fx.fx-rl-desliza .sec .cab h2,.fx.fx-rl-desliza .sec .lei-cab h2,.fx.fx-rl-desliza .sec .fg-cab h2{translate:calc((1 - var(--p,1))*4.5vw) 0;transition:translate .25s linear}}   /* desliza para a direita: para a esquerda o título saía da seção e ficava cortado (varredura, 28/dez) */
+/*@fim*/
+
+/* ---------- lote 5 (28/dez/2026): seis efeitos presos à rolagem. Dois lugares: "rolagem" (o que acontece dentro da seção) e "cena" (como a seção inteira chega) ---------- */
+/*@fx-rl-paralaxe*/
+@media (min-width:861px){.fx.fx-rl-paralaxe .sec :is(.cartao,.foto,.ezg-f,.qmf-fig,.epc-quadro,.hl-fig,.bk-as-f,.aru-f) img{scale:1.14;translate:0 calc((1 - var(--p,1))*30px - var(--q,0)*30px);transition:translate .2s linear}}
+/*@fim*/
+/*@fx-rl-degraus*/
+/* só em fileiras de quadros (grade de 3 colunas ou mais): em lista de cima para baixo os itens passavam um por cima do outro (bateria, 28/dez) */
+@media (min-width:1001px){.fx.fx-rl-degraus .sec :is(.fn-grade,.ac-grade,.cn-g,.lei-g,.arq-g)>*{translate:0 calc((1 - var(--p,1))*30px);transition:translate .25s linear}
+.fx.fx-rl-degraus .sec :is(.fn-grade,.ac-grade,.cn-g,.lei-g,.arq-g)>*:nth-child(3n+2){translate:0 calc((1 - var(--p,1))*76px)}
+.fx.fx-rl-degraus .sec :is(.fn-grade,.ac-grade,.cn-g,.lei-g,.arq-g)>*:nth-child(3n){translate:0 calc((1 - var(--p,1))*122px)}}
+/*@fim*/
+/*@fx-rl-gira*/
+@media (min-width:861px){.fx.fx-rl-gira .sec :is(.ezg-f,.qmf-fig,.pr-fig,.pm-fig,.epc-quadro,.om-mapa,.hl-fig,.aru:first-child){transform:perspective(1300px) rotateY(calc((1 - var(--p,1))*-16deg)) rotateX(calc((1 - var(--p,1))*5deg));transform-origin:50% 60%;transition:transform .25s linear}
+.fx.fx-rl-gira .sec :is(.ezg-i:nth-child(even) .ezg-f){transform:perspective(1300px) rotateY(calc((1 - var(--p,1))*16deg)) rotateX(calc((1 - var(--p,1))*5deg))}}
+/*@fim*/
+/*@fx-cn-folha*/
+.fx.fx-cn-folha section.pg .sec{position:relative;background-color:var(--bg);border-radius:clamp(22px,3vw,44px) clamp(22px,3vw,44px) 0 0;margin-top:calc(clamp(22px,3vw,44px)*-1);box-shadow:0 -34px 60px -34px rgba(0,0,0,.55)}
+.fx.fx-cn-folha section.pg .sec.alt{background-color:var(--faixa,var(--bg-2))}.fx.fx-cn-folha section.pg .sec.alt2{background-color:var(--faixa-2,var(--bg-3))}
+.fx.fx-cn-folha section.pg .sec+.sec,.fx.fx-cn-folha section.pg .sec{padding-bottom:calc(var(--sec) + clamp(22px,3vw,44px))}
+@media (min-width:861px){.fx.fx-cn-folha section.pg .sec>.wrap{translate:0 calc((1 - var(--p,1))*70px);transition:translate .25s linear}}
+/*@fim*/
+/*@fx-cn-abre*/
+@media (min-width:861px){.fx.fx-cn-abre section.pg .sec:is(.alt,.alt2){clip-path:inset(0 calc((1 - var(--p,1))*4.5vw) 0 calc((1 - var(--p,1))*4.5vw) round calc((1 - var(--p,1))*46px))}}
+/*@fim*/
+/*@fx-cn-inclina*/
+@media (min-width:861px){.fx.fx-cn-inclina section.pg .sec:not(.a-galeria):not(.e-palco):not(.e-presas):not(.e-pilha)>.wrap{transform:perspective(1700px) rotateX(calc((1 - var(--p,1))*9deg)) translate3d(0,calc((1 - var(--p,1))*46px),0) scale(calc(1 - (1 - var(--p,1))*.1));transform-origin:50% 0;transition:transform .25s linear}}   /* 31/dez: a escala segura a largura enquanto a seção chega inclinada (ela passava 6 px da tela e a borda do quadro era cortada) */
+/*@fim*/
+/*@fx-cn-nada*/
+/*@fim*/
+
+/*@fx-cel-3d*/
+/* 3D leve no celular para todo site com efeitos normais (28/dez/2026): as fotos grandes chegam viradas e se endireitam UMA vez, ao aparecer.
+   Não acompanha o dedo (efeito preso à rolagem pesa no celular); usa a mesma classe .vis das entradas. */
+@media (max-width:860px){.fx:not(.mov-discreto) .sec :is(.ezg-f,.qmf-fig,.pr-fig,.epc-quadro,.hl-fig,.om-mapa)[data-rev],.fx:not(.mov-discreto) .sec [data-rev]>:is(.ezg-f,.qmf-fig,.pr-fig){transform:perspective(900px) rotateY(-14deg) rotateX(4deg);transition:transform 1s var(--ease),opacity .7s var(--ease)}
+.fx:not(.mov-discreto) .sec :is(.ezg-f,.qmf-fig,.pr-fig,.epc-quadro,.hl-fig,.om-mapa)[data-rev].vis,.fx:not(.mov-discreto) .sec [data-rev].vis>:is(.ezg-f,.qmf-fig,.pr-fig){transform:none}}
+@media (prefers-reduced-motion:reduce){.fx .sec :is(.ezg-f,.qmf-fig,.pr-fig,.epc-quadro,.hl-fig,.om-mapa){transform:none!important}}
+/*@fim*/
+
+/*@fx-analista*/
+/* receita do analista de efeitos (scripts/analista.py): "menos" assenta tudo o que é preso à chegada daquela seção; entradas e partes presas continuam */
+.fx .sec[data-fxa~="menos"],.fx .capa[data-fxa~="menos"]{--p:1!important}
+.fx .sec[data-fxa~="calma"]{clip-path:none!important}.fx .sec[data-fxa~="calma"]>.wrap{transform:none!important;translate:none!important}
+@media (max-width:860px){.fx .sec[data-fxa~="menos-cel"]{--p:1!important}}
+@media (min-width:861px){.fx .sec[data-fxa~="menos-pc"]{--p:1!important}}
+@media (min-width:1001px){.sec[data-fxa~="desigual"] :is(.fn-grade,.ac-grade,.cn-g,.lei-g,.arq-g,.bk-cart-grade,.bk-as-grade)>:first-child{grid-column:span 2}}   /* analista de layout: grade desigual no meio de três grades iguais */
+/* analista de layout, fundo em faixas: outro tom do site para a seção que ficou igual à vizinha */
+.sec[data-fxa~="tom-0"]{background-color:var(--bg)!important;background-image:none!important}
+.sec[data-fxa~="tom-a"]{background-color:var(--faixa,var(--bg-2))!important;background-image:none!important}
+.sec[data-fxa~="tom-b"]{background-color:var(--faixa-2,var(--bg-3))!important;background-image:none!important}
+.tema-claro .sec[data-fxa~="tom-b"]{background-color:var(--bg-2)!important}
+/*@fim*/
