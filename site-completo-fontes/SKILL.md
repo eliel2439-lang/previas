@@ -54,6 +54,8 @@ O que conta como 3D é MEDIDO no navegador (`pedido.py`), nunca declarado pela p
 - **Atendimento 24 horas todos os dias**: o horário de abrir e fechar deixa de ser cobrado; o site tem que dizer 24 h.
 - **Regras antigas que perderam para as novas** (a mais nova vale): marcantes pedia 4 peças fortes e capa 3D, agora pede capa com movimento e 2 peças fortes, e a capa 3D só é obrigatória no bastante 3D; "capa chapada" não reprova a capa dos templates (o Cinema é foto em tela cheia a pedido); parte presa à rolagem conta como tela com vida.
 
+**Lote 8 de efeitos (31/dez, noite): CONJUNTOS.** O site não recebe mais um efeito sorteado por lugar: recebe um conjunto inteiro, no mesmo ritmo (títulos, quadros, entrada, rolagem, seção, botões, texto, página interna, troca e abertura), o menos usado do pacote pedido. Discretos: Sereno, Clássico. Marcantes: Editorial, Palco. Bastante 3D: Profundo, Vitrine. Oito efeitos novos nos lugares que tinham um só (quadros, botões, texto, página interna), todos sem mouse e com celular; dois aposentados (brilho passando no botão e no título). Tabela, sites lidos e o que foi descartado em `referencias/efeitos.md`. Efeito novo entra sempre dentro de um conjunto e num dos 3 pacotes. Cliente refeito mantém o desenho da memória; para ver o conjunto novo num cliente antigo: `--novo-layout`.
+
 ## 1. O padrão do Eliel (não se sorteia)
 - Topo com logo, links à vista no computador e botão do WhatsApp. Menu de tela cheia só no celular.
 - Fundo preto ou azul pela logo; fundo claro é a tonalidade da logo, nunca branco. A página alterna faixas de cor: duas vizinhas nunca iguais.

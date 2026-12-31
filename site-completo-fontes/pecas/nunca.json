@@ -1,0 +1,25 @@
+{
+ "_sobre": "LISTA ÚNICA do que o Eliel já reprovou. A montagem (compor.py) lê este arquivo: nada daqui entra no sorteio, só com --forcar. Reprovou algo novo? Acrescente aqui, com a data e a frase dele, e em nenhum outro lugar.",
+ "pecas": {
+  "t-barra": "menu só com o botão Menu (dez/2026: 'menu escondido')", "t-capsula": "idem",
+  "r-nome": "rodapé com o nome gigante", "r-contato": "rodapé com telefone gigante", "r-gigante": "nome gigante no fundo (28/dez: 'horrível')",
+  "a-indice": "áreas em lista sem foto", "s-lista": "situações em lista sem foto", "ar-lista": "artigos sem foto (28/dez)",
+  "e-linha": "etapas em linha fina", "e-cartoes": "quadradinho só com ícone e texto (28/dez: 'muito simples')",
+  "p-carta": "quem atende em carta ('nada a ver')", "h-tipo": "topo de página sem foto (só privacidade, termos e 404)",
+  "c-nome": "nome gigante no fundo da capa", "c-simbolo": "foto dentro do símbolo da logo (ficou ruim)",
+  "c-luz": "capa chapada: uma foto com escuro por cima", "c-metade": "capa chapada", "c-editorial": "capa chapada",
+  "ch-iris": "bloco inteiro na cor da logo (28/dez: 'contraste muito forte')"
+ },
+ "efeitos": {
+  "fx-fd-pontos": "pontos no fundo", "fx-fd-grade": "quadriculado no fundo", "fx-fd-luz": "luz que segue o mouse", "fx-q-luz": "luz que segue o mouse no quadro",
+  "fx-q-incl": "quadro que inclina com o mouse", "fx-q-borda": "feixe na borda", "fx-bt-luz": "luz no botão que segue o mouse", "fx-bt-feixe": "feixe girando no botão",
+  "fx-tit-giro": "título girando", "fx-bt-brilho": "aposentado em 31/dez (lote 8): saía em todo site e é brilho passando", "fx-tit-brilho": "aposentado em 31/dez (lote 8): brilho passando no título", "mk-manchas": "segue o mouse", "mk-revela": "segue o mouse", "mk-liquida": "segue o mouse", "mk-particulas": "segue o mouse", "mk-letreiro": "letreiro passando"
+ },
+ "regras": [
+  "faixa de luz passando pela tela", "qualquer coisa que segue o mouse (inclusive cursor personalizado)", "letreiro passando em qualquer lugar",
+  "grade ou pontos no fundo", "nome gigante no fundo", "bloco inteiro na cor da logo", "quadradinho só com ícone e texto", "sumário preso ao lado",
+  "logo e número romano em cada quadro", "mais de 8 quadros à vista", "foto em preto e branco tingido", "foto com texto em inglês ou cara de outro país",
+  "calculadora de valor ou de data, e página de ferramentas", "perguntas frequentes na página inicial", "tudo branco: fundo claro é a tonalidade da logo, com faixas de cor",
+  "capa parada sem o mouse, no computador ou no celular", "foto de pessoa quando o cliente não mandou foto", "texto em cima do rosto do cliente"
+ ]
+}

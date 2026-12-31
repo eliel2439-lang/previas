@@ -61,3 +61,10 @@ const FX={R:matchMedia('(prefers-reduced-motion: reduce)').matches,HOV:matchMedi
 /* na troca de página, o começo da página nova entra subindo (na primeira abertura não, para a página abrir na hora) */
 addEventListener('hashchange',()=>document.body.classList.add('fx-troca'),{once:true});
 /*@fim*/
+
+/*@fx-pg-leitura*/
+/* fio de leitura das páginas internas (na página inicial fica zerado) */
+(()=>{const b=document.createElement('i');b.className='fx-lei';b.setAttribute('aria-hidden','true');document.body.appendChild(b);let t=0;
+const f=()=>{t=0;const pg=document.querySelector('section.pg:not([hidden])'),home=!pg||!pg.dataset.rota,h=document.documentElement.scrollHeight-innerHeight;b.style.transform='scaleX('+(home||h<=0?0:Math.min(1,Math.max(0,scrollY/h)))+')'};
+addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(f)},{passive:true});addEventListener('hashchange',()=>setTimeout(f,80));f()})();
+/*@fim*/

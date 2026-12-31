@@ -301,3 +301,64 @@
 .sec[data-fxa~="tom-b"]{background-color:var(--faixa-2,var(--bg-3))!important;background-image:none!important}
 .tema-claro .sec[data-fxa~="tom-b"]{background-color:var(--bg-2)!important}
 /*@fim*/
+
+/* ===== LOTE 8 (31/dez/2026): lugares que tinham um efeito só (quadros, botões, texto, páginas internas). Nada segue o mouse; tudo tem versão de celular. ===== */
+/*@fx-q-moldura*/
+/* uma moldura fina na cor da logo se desenha por dentro do quadro quando ele aparece (uma vez; não gira nem pisca) */
+.fx.fx-q-moldura [data-stg]>.cartao::after{content:"";position:absolute;inset:9px;border:1px solid color-mix(in srgb,var(--ac) 78%,transparent);border-radius:inherit;pointer-events:none;z-index:3;clip-path:inset(0 100% 0 0);transition:clip-path 1.15s var(--ease) calc(.25s + var(--i,0)*70ms)}
+.fx.fx-q-moldura [data-stg]>.cartao.vis::after{clip-path:inset(0)}
+@media (max-width:860px){.fx.fx-q-moldura [data-stg]>.cartao::after{inset:7px}}
+/*@fim*/
+
+/*@fx-q-foco*/
+/* o quadro que está no meio da tela fica inteiro; os que estão entrando ou saindo ficam um pouco menores e apagados (preso à rolagem; no celular vale para a página rolando) */
+@supports (animation-timeline:view()){
+.fx.fx-q-foco [data-stg]>.cartao{animation:fxQFoco linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+@keyframes fxQFoco{0%{scale:.955;filter:brightness(.74)}30%,70%{scale:1;filter:none}100%{scale:.955;filter:brightness(.74)}}
+@media (max-width:860px){@keyframes fxQFoco{0%{scale:.97}30%,70%{scale:1}100%{scale:.97}}}
+}
+/*@fim*/
+
+/*@fx-bt-seta*/
+/* o botão se enche de leve da esquerda para a direita e o ícone anda um passo (mouse em cima, foco do teclado ou dedo apertando) */
+.fx-bt-seta .bt{overflow:hidden}
+.fx-bt-seta .bt::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:rgba(255,255,255,.17);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}
+.fx-bt-seta .bt>svg{transition:translate .45s var(--ease)}
+.fx-bt-seta .bt:is(:focus-visible,:active)::after{transform:scaleX(1)}
+.fx-bt-seta .bt:is(:focus-visible,:active)>svg{translate:3px 0}
+@media (hover:hover){.fx-bt-seta .bt:hover::after{transform:scaleX(1)}.fx-bt-seta .bt:hover>svg{translate:3px 0}}
+/*@fim*/
+
+/*@fx-bt-pulso*/
+/* só o botão principal da capa e o da chamada final soltam um anel suave de tempos em tempos (sem mouse; os outros botões ficam quietos) */
+.fx.fx-bt-pulso :is(.capa,.cham,[class*="ch-"]) .bt:not(.bt-l):not(.bt-t){animation:fxBtPulso 6s ease-out 2.4s infinite}
+@keyframes fxBtPulso{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ac) 58%,transparent)}24%,100%{box-shadow:0 0 0 15px transparent}}
+/*@fim*/
+
+/*@fx-tx-sublinha*/
+/* a parte em destaque dos títulos (itálico) ganha um traço na cor da logo que se desenha quando o título chega na tela */
+.fx-tx-sublinha .sec h2 em{background:linear-gradient(var(--ac),var(--ac)) 0 97%/100% 2px no-repeat;padding-bottom:.04em}
+@supports (animation-timeline:view()){.fx.fx-tx-sublinha .sec h2 em{animation:fxTxSub linear both;animation-timeline:view();animation-range:entry 30% cover 38%}
+@keyframes fxTxSub{from{background-size:0% 2px}to{background-size:100% 2px}}}
+/*@fim*/
+
+/*@fx-tx-linha*/
+/* o texto de abertura de cada parte sobe e clareia conforme a página rola (preso à rolagem, leve) */
+@supports (animation-timeline:view()){.fx.fx-tx-linha section.sec .cab>p.lead{animation:fxTxLin linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+@keyframes fxTxLin{from{opacity:.2;translate:0 16px}to{opacity:1;translate:0 0}}}
+/*@fim*/
+
+/*@fx-pg-leitura*/
+/* páginas internas: um fio na cor da logo no alto da tela mostra quanto da página já foi lido; a página nova entra subindo */
+.fx-lei{position:fixed;left:0;top:0;width:100%;height:3px;background:var(--ac);transform:scaleX(0);transform-origin:0 50%;z-index:70;pointer-events:none}
+.fx.fx-troca section.pg.atual>:first-child{animation:fx-pg .8s var(--ease) both}
+.fx.fx-troca section.pg.atual>:nth-child(2){animation:fx-pg .9s .08s var(--ease) both}
+/*@fim*/
+
+/*@fx-pg-capitulo*/
+/* páginas internas: a foto do topo chega aproximada e assenta, o título sobe depois dela, e a segunda parte entra em seguida (como abrir um capítulo) */
+.fx.fx-troca section.pg.atual .pcab img{animation:fxPgCapI 1.7s var(--ease) both}
+.fx.fx-troca section.pg.atual .pcab h1{animation:fx-pg .95s .12s var(--ease) both}
+.fx.fx-troca section.pg.atual>:nth-child(2){animation:fx-pg 1s .22s var(--ease) both}
+@keyframes fxPgCapI{from{scale:1.16;opacity:.4}to{scale:1;opacity:1}}
+/*@fim*/

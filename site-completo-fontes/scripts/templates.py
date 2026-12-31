@@ -106,8 +106,8 @@ T['revista'] = dict(
 .tq-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);gap:clamp(1.4rem,3.4vw,3.4rem);align-items:start;border-top:1px solid var(--line);padding-top:1.6rem}
 .tq-c1 .cp-lead{margin:0;font-size:1.12rem;line-height:1.6}.tq-c1 .cp-lead::first-letter{font-family:var(--ft);font-size:3.6em;line-height:.8;float:left;padding:.08em .12em 0 0;color:var(--ac)}
 .tq-c2 .cp-bts{margin-top:0;flex-direction:column;align-items:stretch}.tq-c2 .bt{justify-content:center}
-.tq-c3{margin:0}.tq-revista .tq-foto{display:block;aspect-ratio:4/5;overflow:hidden}.tq-revista .tq-foto img{width:100%;height:100%;object-fit:cover;animation:tqRev 18s ease-in-out infinite alternate}
-@keyframes tqRev{from{transform:scale(1.02)}to{transform:scale(1.16)}}
+.tq-c3{margin:0}.tq-revista .tq-foto{display:block;aspect-ratio:4/5;overflow:hidden}.tq-revista .tq-foto img{width:100%;height:100%;object-fit:cover;animation:tqRev 9s ease-in-out infinite alternate}
+@keyframes tqRev{from{transform:scale(1.03) translate3d(0,1.5%,0)}to{transform:scale(1.2) translate3d(0,-2%,0)}}
 .tq-c3 figcaption{margin-top:.6rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
 @media (max-width:860px){.tq-revista{padding:104px 0 2.4rem}.tq-revista .cp-h1{font-size:clamp(2.6rem,13vw,3.9rem)}.tq-cols{grid-template-columns:1fr;gap:1.2rem;padding-top:1.1rem}.tq-c3{display:none}.tq-c1 .cp-lead{font-size:1rem}.tq-cab span:nth-child(2){display:none}}
 @media (prefers-reduced-motion:reduce){.tq-revista .tq-foto img{animation:none}}
@@ -259,7 +259,7 @@ T['historia'] = dict(
 ''')
 
 COMUM = '''\n[class*="tpl-"] .pcab h1{text-wrap:balance}[class*="tpl-"] .olho{font-size:max(.8rem,12.8px)}@media (max-width:1100px) and (min-width:861px){[class*="tpl-"] .tp-nav li>a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}}@media (max-width:860px){section.pg[data-rota="contato"] .sec{padding-block:1.9rem}section.pg[data-rota="contato"] .fq-lista.fq-corta>.fq:nth-child(n+4){display:none}}[class*="tpl-"] .c-tpl .cp-h1{text-wrap:balance;hyphens:manual;overflow-wrap:normal}\n'''
-COMUM_FIM = '''\n@media (max-width:860px){[class*="tpl-"] .sec h2,[class*="tpl-"] .sec-c h2{font-size:var(--h2)}section.pg[data-rota="o-escritorio"] .sec,section.pg[data-rota^="advog"] .sec,section.pg[data-rota^="advocacia-em"] .sec{padding-block:2rem}section.pg[data-rota="o-escritorio"] .eq .eq-f,section.pg[data-rota="o-escritorio"] .eq .eq-s{display:none}section.pg[data-rota="o-escritorio"] .sec{padding-block:1.6rem}}\n.cp-vida,.cp-vida i,.cp-malha{pointer-events:none}\n.capa.c-tpl:not(:has(>.tq-fim))>*{visibility:hidden}\nbody:not(:has(#fim-doc)) :is(.cp-vida,.cp-malha){visibility:hidden}\n'''   # no celular o tamanho de título é o do sistema (o ritmo do template vale no computador): as páginas passavam do limite de telas
+COMUM_FIM = '''\n@media (max-width:860px){[class*="tpl-"] .sec h2,[class*="tpl-"] .sec-c h2{font-size:var(--h2)}section.pg[data-rota="o-escritorio"] .sec,section.pg[data-rota^="advog"] .sec,section.pg[data-rota^="advocacia-em"] .sec{padding-block:2rem}section.pg[data-rota="o-escritorio"] .eq .eq-f,section.pg[data-rota="o-escritorio"] .eq .eq-s{display:none}section.pg[data-rota="o-escritorio"] .sec{padding-block:1.6rem}}\n.cp-vida,.cp-vida i,.cp-malha{pointer-events:none}\n.tq-retrato .tq-r{z-index:2;translate:0 0 2px}.tq-retrato .tq-fundo{z-index:0}\n.pcab h1{text-wrap:balance}\n.capa.c-tpl:not(:has(>.tq-fim))>*{visibility:hidden}\nbody:not(:has(#fim-doc)) :is(.cp-vida,.cp-malha){visibility:hidden}\n'''   # no celular o tamanho de título é o do sistema (o ritmo do template vale no computador): as páginas passavam do limite de telas
 for _k in T: T[_k]['css'] = COMUM + T[_k]['css'] + COMUM_FIM
 ORDEM_IDS = ['camadas', 'cinema', 'revista', 'retrato', 'luxo', 'claro', 'mosaico', 'historia']
 ESTILO_DE = {k: v['estilos'] for k, v in T.items()}

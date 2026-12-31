@@ -225,6 +225,14 @@ EFEITOS = {
  'fx-fd-luz':       dict(lugar='fundo',   nivel='discreto', desc='luz grande e suave que segue o mouse no fundo das faixas de cor', ref='https://21st.dev/@ibelick/components/spotlight'),
  'fx-tx-acende':    dict(lugar='texto',   nivel='normal',   desc='a frase de abertura de cada parte acende palavra por palavra ao rolar', ref='https://21st.dev/@goosen-x/components/gooseui-scroll-word-reveal'),
  'fx-tx-nada':      dict(lugar='texto',   nivel='discreto', desc='textos parados (sem efeito na leitura)', ref=''),
+ 'fx-q-moldura':    dict(lugar='quadros', nivel='discreto', desc='uma moldura fina na cor da logo se desenha por dentro do quadro quando ele aparece', ref='ideia: molduras que se desenham nos cartões (Ario Law Firm, Wordstone; Awwwards)'),
+ 'fx-q-foco':       dict(lugar='quadros', nivel='normal',   desc='o quadro do meio da tela fica inteiro e os que entram ou saem ficam um pouco menores e apagados, preso à rolagem', ref='ideia: cartões que ganham foco ao rolar (Oaksun Studio, Norea, Luminar; Awwwards)'),
+ 'fx-bt-seta':      dict(lugar='botoes',  nivel='discreto', desc='o botão se enche de leve da esquerda para a direita e o ícone anda um passo (mouse, teclado ou dedo)', ref='ideia: botão que se preenche (Oaksun Studio; Awwwards)'),
+ 'fx-bt-pulso':     dict(lugar='botoes',  nivel='discreto', desc='só o botão principal da capa e o da chamada final soltam um anel suave de tempos em tempos', ref='ideia: chamada principal com pulso (Jamie, MindMarket; Awwwards)'),
+ 'fx-tx-sublinha':  dict(lugar='texto',   nivel='discreto', desc='a parte em destaque dos títulos ganha um traço na cor da logo que se desenha quando o título chega', ref='ideia: sublinhado que se desenha (Oaksun Studio; Awwwards)'),
+ 'fx-tx-linha':     dict(lugar='texto',   nivel='normal',   desc='o texto de abertura de cada parte sobe e clareia conforme a página rola', ref='ideia: texto revelado pela rolagem (Angle Brewery, Wordstone; Awwwards)'),
+ 'fx-pg-leitura':   dict(lugar='pagina',  nivel='discreto', desc='páginas internas com um fio no alto da tela mostrando quanto já foi lido; a página nova entra subindo', ref='ideia: progresso de leitura das páginas de serviço (Ciridae, BCR Law; Awwwards)'),
+ 'fx-pg-capitulo':  dict(lugar='pagina',  nivel='normal',   desc='páginas internas abrem como capítulo: a foto do topo chega aproximada e assenta, o título sobe depois', ref='ideia: abertura das páginas internas (GRLICA Law, Ario Law Firm; Awwwards)'),
  'fx-pg-entra':     dict(lugar='pagina',  nivel='discreto', desc='ao trocar de página, o começo da página nova entra subindo', ref='https://21st.dev/@cnippet-dev/components/scroll-progress'),
  'fx-tr-cortina':   dict(lugar='troca',   nivel='discreto', desc='troca de página com cortina que sobe, com o nome do escritório (a da base)', ref=''),
  'fx-tr-lado':      dict(lugar='troca',   nivel='normal',   desc='troca de página com cortina que varre de lado, com fio na cor da logo', ref='ideia: Inkfish (Site do Mês, Awwwards)'),
@@ -265,6 +273,17 @@ def perfil_fx(E, M, X, tem_foto):
     grades = sum([E.get('sit') in ('s-quadros', 's-abas'), E.get('areas') in ('a-cartoes', 'a-mosaico'), E.get('art') == 'ar-cartoes' and len(M.get('artigos') or []) >= 2, E.get('etapas') == 'e-fotos'])
     partes = len(X.get('home') or []) or 8
     return dict(presas=presas, fotos=fotos, grades=grades, partes=partes, pouco=X.get('texto') == 'pouco' or X.get('tamanho') == 'enxuto', claro=X.get('fundo') == 'claro')
+# 31/dez/2026 (lote 8): CONJUNTOS. O site recebe um conjunto inteiro de efeitos que andam no mesmo ritmo (títulos, quadros, entrada, rolagem, seção,
+# botões, texto, página interna, troca e abertura), em vez de um efeito sorteado por lugar. O conjunto é o menos usado entre os do pacote que o cliente pediu.
+# O analista continua valendo: se ele cortou um efeito do conjunto por causa do perfil do site (peso, partes presas, pouco texto), entra o que o analista deixou.
+CONJUNTOS = {
+ 'sereno':    dict(pacote='discretos', nome='Sereno', fx=dict(titulos='fx-tit-desfoque', quadros='fx-q-moldura', entrada='fx-ent-escala', botoes='fx-bt-seta', texto='fx-tx-sublinha', pagina='fx-pg-leitura', troca='fx-tr-cortina', abertura='fx-ab-nada')),
+ 'classico':  dict(pacote='discretos', nome='Clássico', fx=dict(titulos='fx-tit-mascara', quadros='fx-q-ergue', entrada='fx-ent-foto', botoes='fx-bt-pulso', texto='fx-tx-sublinha', pagina='fx-pg-entra', troca='fx-tr-cortina', abertura='fx-ab-nada')),
+ 'editorial': dict(pacote='marcantes', nome='Editorial', fx=dict(titulos='fx-tit-mascara', quadros='fx-q-foco', entrada='fx-ent-foto', rolagem='fx-rl-paralaxe', cena='fx-cn-abre', botoes='fx-bt-seta', texto='fx-tx-linha', pagina='fx-pg-capitulo', troca='fx-tr-persiana', abertura='fx-ab-letras')),
+ 'palco':     dict(pacote='marcantes', nome='Palco', fx=dict(titulos='fx-tit-desfoque', quadros='fx-q-moldura', entrada='fx-ent-leque', rolagem='fx-rl-degraus', cena='fx-cn-folha', botoes='fx-bt-pulso', texto='fx-tx-acende', pagina='fx-pg-leitura', troca='fx-tr-portas', abertura='fx-ab-portas')),
+ 'profundo':  dict(pacote='3d', nome='Profundo', fx=dict(titulos='fx-tit-mascara', quadros='fx-q-ergue', entrada='fx-ent-3d', rolagem='fx-rl-gira', cena='fx-cn-inclina', botoes='fx-bt-pulso', texto='fx-tx-acende', pagina='fx-pg-capitulo', troca='fx-tr-diagonal', abertura='fx-ab-iris')),
+ 'vitrine':   dict(pacote='3d', nome='Vitrine', fx=dict(titulos='fx-tit-desfoque', quadros='fx-q-foco', entrada='fx-ent-leque', rolagem='fx-rl-paralaxe', cena='fx-cn-inclina', botoes='fx-bt-seta', texto='fx-tx-linha', pagina='fx-pg-leitura', troca='fx-tr-iris', abertura='fx-ab-letras')),
+}
 def escolhe_efeitos(E, X, usos, forcar, pega, M=None, tem_foto=False):
     """ANALISTA DE EFEITOS, parte 1 (28/dez/2026, pedido do Eliel: "não é pouco por site, é o necessário para o site ficar bom").
     Cada lugar continua com o efeito menos usado, mas só entre os que COMBINAM com este site: o perfil (partes presas, fotos grandes,
@@ -280,6 +299,8 @@ def escolhe_efeitos(E, X, usos, forcar, pega, M=None, tem_foto=False):
         c2 = [k for k in cs if k in fica]
         if c2 and len(c2) < len(cs) and ('fx_' + lug) not in forcar: N.append(porque); return c2
         return cs
+    _pk = 'discretos' if disc else ('3d' if nivel_fx(X) == 'tresd' else 'marcantes'); _cj = [k for k, v in CONJUNTOS.items() if v['pacote'] == _pk]
+    E['conjunto'] = pega('conjunto', _cj) if _cj else ''; CJ = (CONJUNTOS.get(E['conjunto']) or {}).get('fx', {}); _fora_cj = []
     for lug in ['cena', 'rolagem', 'entrada'] + [l for l in LUGARES_FX if l not in ('cena', 'rolagem', 'entrada')]:
         cs = base(lug)
         if not disc:
@@ -294,7 +315,11 @@ def escolhe_efeitos(E, X, usos, forcar, pega, M=None, tem_foto=False):
                 if E.get('fx_cena') == 'fx-cn-inclina' or E.get('fx_rolagem') == 'fx-rl-gira': cs = corta(lug, cs, ('fx-ent-escala', 'fx-ent-foto', 'fx-ent-desfoque'), 'já existe um 3D ao rolar: os quadros entram sem girar (3D em cima de 3D embaralha)')
                 elif P['grades'] >= 1: cs = corta(lug, cs, ('fx-ent-3d', 'fx-ent-leque', 'fx-ent-foto'), 'há grades de quadros: eles entram em perspectiva ou com a foto se abrindo')
             if lug == 'texto' and P['pouco']: cs = corta(lug, [k for k, v in EFEITOS.items() if v['lugar'] == 'texto'], ('fx-tx-nada',), 'site de pouco texto: sem efeito na leitura')
-        E['fx_' + lug] = pega('fx_' + lug, cs)
+        if CJ.get(lug) and ('fx_' + lug) not in forcar and CJ[lug] in cs: E['fx_' + lug] = CJ[lug]
+        else:
+            E['fx_' + lug] = pega('fx_' + lug, cs)
+            if CJ.get(lug) and ('fx_' + lug) not in forcar: _fora_cj.append(lug)
+    if E.get('conjunto'): N.append(f"conjunto de efeitos {CONJUNTOS[E['conjunto']]['nome']} (pacote {_pk})" + (f"; o analista trocou o efeito de: {', '.join(_fora_cj)}" if _fora_cj else ', inteiro'))
     if not disc:
         # sempre um 3D ao rolar; e a conta do peso: o necessário, sem empilhar movimento grande em página comprida
         if not any(E.get('fx_' + l) in FX_3D for l in ('entrada', 'rolagem', 'cena')) and 'fx_entrada' not in forcar:
@@ -2184,6 +2209,31 @@ class Site:
                 if 30 <= len(t + suf) <= 60 and suf.strip(' |') and suf.strip(' |').lower() not in t.lower(): return 'data-title="' + esc(t + suf) + '"'
             return m.group(0)
         corpo = re.sub(r'data-title="([^"]*)"', _tit, corpo)
+        if s.claro:   # 31/dez (lote 8): no fundo claro duas seções vizinhas não ficam com o mesmo tom (a faixa na cor da logo antes da chamada na cor da logo; a faixa clara ao lado dos quadros de situação, que já têm esse tom)
+            def _tom(c):
+                k = c.split()
+                if 'faixa-m' in k or 'dq-lei' in k or 'ch-gigante' in k: return 'M'
+                if 'alt2' in k: return 'B'
+                if 'alt' in k or 's-quadros' in k: return 'A'
+                return '0'
+            _fixo = lambda c: any(x in c.split() for x in ('s-quadros', 'dq-lei', 'ch-gigante', 'capa')) or ' ch-' in ' ' + c
+            def _poe(c, t):
+                k = [x for x in c.split() if x not in ('alt', 'alt2', 'faixa-m')]
+                return ' '.join(k + ({'A': ['alt'], 'B': ['alt2'], '0': []}[t]))
+            _pgs = re.split(r'(?=<section class="pg")', corpo)
+            for _ip, _pg in enumerate(_pgs):
+                _ms = list(re.finditer(r'<section((?:\s+data-s="\d+")?)\s+class="(sec(?:-c)?\s[^"]*)"', _pg)); _cl = [m.group(2) for m in _ms]
+                for i in range(1, len(_cl)):
+                    if _tom(_cl[i]) != _tom(_cl[i - 1]): continue
+                    j = i if not _fixo(_cl[i]) else (i - 1 if not _fixo(_cl[i - 1]) else None)
+                    if j is None: continue
+                    viz = {_tom(_cl[j - 1]) if j > 0 else '', _tom(_cl[j + 1]) if j + 1 < len(_cl) else ''}
+                    novo = next((t for t in ('0', 'A', 'B') if t not in viz), None)
+                    if novo: _cl[j] = _poe(_cl[j], novo)
+                for m, c in reversed(list(zip(_ms, _cl))):
+                    if c != m.group(2): _pg = _pg[:m.start(2)] + c + _pg[m.end(2):]
+                _pgs[_ip] = _pg
+            corpo = ''.join(_pgs)
         corpo = re.sub(r'<section class="sec(?![\w-])([^>]*)>', lambda m: m.group(0) if 'data-prog' in m.group(0) else f'<section class="sec{m.group(1)} data-prog>', corpo)
         _ns = [0]
         def _num(m): _ns[0] += 1; return f'<section data-s="{_ns[0]}" class="{m.group(1)}"'
@@ -2353,7 +2403,10 @@ def main():
     mem = memoria.carrega(puxa=True); eu = memoria.chave(M['cli'])
     meu = next((u for u in mem if u.get('id') == eu), None); outros = [u for u in mem if u.get('id') != eu]
     usos_local = usos; proprio = ([meu] if meu else []) + [u for u in usos if u.get('cliente') == M['cli']['nome']]
-    usos = outros + [u for u in usos if u.get('cliente') != M['cli']['nome']]
+    # 31/dez (lote 8): a memória é a ordem verdadeira dos últimos sites; o registro desta conversa vai ANTES dela e sem os clientes que a memória já tem
+    # (antes ele ia depois e os 'últimos 3 sites' eram montagens velhas do registro: dois clientes seguidos saíam no mesmo template)
+    _na_mem = {o.get('cliente') for o in outros}
+    usos = [u for u in usos if u.get('cliente') != M['cli']['nome'] and u.get('cliente') not in _na_mem] + outros
     if a.novo_layout and proprio: usos = usos + proprio[-1:]   # 29/dez: layout novo para o mesmo cliente tem que sair diferente do que ele já tinha (o anterior conta como o último site feito)
     forcar = dict(x.split('=') for x in a.forcar.split(',') if '=' in x)
     if meu and not a.novo_layout:
