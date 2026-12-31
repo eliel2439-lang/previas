@@ -407,6 +407,8 @@ footer.rodape{position:relative;z-index:1;background:var(--bg-2);border-top:1px 
 .am-n1 .am-it{grid-column:span 6;grid-row:span 2}
 .am-n5 .am-0{grid-column:span 4;grid-row:span 2}.am-n5 .am-1,.am-n5 .am-2{grid-column:span 2}.am-n5 .am-3,.am-n5 .am-4{grid-column:span 3}
 @media (max-width:860px){.am-grade{grid-template-columns:1fr;grid-auto-rows:auto}.am-grade .am-it{grid-column:auto!important;grid-row:auto!important;aspect-ratio:4/3.4}}
+/* 31/dez: serviços do formulário na página da área; no celular o bloco é baixo para a página não passar do limite de telas */
+@media (max-width:860px){.sec.sv-cli{padding-block:1.3rem}.sv-cli .cab{margin-bottom:.7rem}.sv-cli .cab .olho{display:none}.sv-cli .cab h2{font-size:1.35rem;margin:0}.sv-cli .am-grade .am-it{min-height:0!important;height:124px!important;aspect-ratio:auto!important}.sv-cli .am-it h3{font-size:1.02rem}.sv-cli .am-d{display:none}.sv-cli .car-pts{margin-top:.35rem}}
 /*@fim*/
 
 /*@a-indice*/
@@ -470,6 +472,8 @@ footer.rodape{position:relative;z-index:1;background:var(--bg-2);border-top:1px 
 .pf-mono{width:100%;height:100%;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,var(--ac-g),transparent 70%),var(--bg-3)}
 .pf-mono .mono{height:auto;width:42%}
 .pf-mono .mono-t{border:0;font-size:clamp(3rem,7vw,6rem);min-width:0;height:auto}
+.qm-hist{max-width:62ch;margin:1rem 0 0;font-size:clamp(1rem,1.15vw,1.12rem);line-height:1.65}
+.sv-cli .am-d{opacity:.85}
 /*@fim*/
 
 /*@p-manifesto*/
@@ -721,7 +725,7 @@ a.or-pt:hover{color:var(--ac)}
 /*@fim*/
 /*@pf-guia*/
 /* sem sumário preso ao lado (reprovado em dez/2026: tirava largura do conteúdo e deixava tudo miúdo) */
-.pf-guia>section.bk.alt:not(.dq){background-color:var(--faixa)}
+.pf-guia>section.bk.alt:not(.dq){background-color:var(--faixa,var(--bg-2))}
 .pf-guia .estreito{max-width:820px}
 /*@fim*/
 /*@pa-leitura*/
@@ -1907,8 +1911,8 @@ section.sec,section.sec-c,header.pcab{overflow-x:clip}.op-cid{max-width:100%;fle
 }
 @media (max-width:860px){.chc-pres{min-height:66svh}.fx .chc-foto[data-rev]{opacity:1;transform:none}.fx .chc-foto[data-rev] img{transform:scale(1.22);transition:transform 1.6s var(--ease)}.fx .chc-foto[data-rev].vis img{transform:none}}
 /* pacote bastante 3D: a câmera anda de verdade em profundidade (a foto vem do fundo e os aros passam em planos diferentes), não só um zoom */
-@media (min-width:861px) and (min-height:560px){.pk-3d.fx .chc-pres{perspective:1000px}.pk-3d.fx .chc-foto{transform:translateZ(calc(-340px + var(--a)*340px))}
-.pk-3d.fx .chc-aros{transform-style:preserve-3d}.pk-3d.fx .chc-aros i{transform:translateZ(calc(var(--j)*-150px + var(--q,0)*560px));opacity:calc(.85 - var(--j)*.15 - max(var(--q,0)*1.2 - var(--j)*.2,0))}}
+@media (min-width:861px) and (min-height:560px){.pk-3d.fx .chc-pres,.pk-marcantes.home-curta.fx .chc-pres{perspective:1000px}.pk-3d.fx .chc-foto,.pk-marcantes.home-curta.fx .chc-foto{transform:translateZ(calc(-340px + var(--a)*340px))}
+.pk-3d.fx .chc-aros,.pk-marcantes.home-curta.fx .chc-aros{transform-style:preserve-3d}.pk-3d.fx .chc-aros i,.pk-marcantes.home-curta.fx .chc-aros i{transform:translateZ(calc(var(--j)*-150px + var(--q,0)*560px));opacity:calc(.85 - var(--j)*.15 - max(var(--q,0)*1.2 - var(--j)*.2,0))}}
 /*@fim*/
 
 /*@c-leque*/
@@ -2058,6 +2062,8 @@ h1,h2,h3,h4,.bt{hyphens:manual;-webkit-hyphens:manual}
 .alivia *{box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:none!important}
 .alivia .cp-vida,.alivia .cp-malha{display:none!important}.alivia .sec,.alivia .sec-c{background-image:none!important}
 .alivia :is(.tq-lat,.tq-tela,.tq-tile .foto,.tq-revista .tq-foto,.cp-fundo) img{animation:none!important}
+/* 31/dez: no fundo claro os tons alt e alt2 eram a MESMA cor (duas seções vizinhas ficavam iguais); alt2 passa a puxar um pouco para a cor da logo */
+.tema-claro .sec.alt2,.tema-claro .sec-c.alt2,.tema-claro .bk.alt2{background-color:color-mix(in srgb,var(--bg-2) 84%,var(--ac))}
 /*@fim*/
 /*@celular-regras*/
 /* as mesmas regras da skill site-celular (regras/site-completo.css): o site já nasce com elas. Mudou lá, copiar para cá. */

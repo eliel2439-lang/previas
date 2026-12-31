@@ -1,0 +1,60 @@
+/*@mk-manchas*/
+.mk-manchas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;mix-blend-mode:color;opacity:0;transition:opacity 1.4s var(--ease)}
+.mk-manchas.ok{opacity:.95}
+.c-luz .mk-manchas,.c-selo .mk-manchas{z-index:0}
+@media (max-width:860px){.mk-manchas.ok{opacity:.8}}
+/* capa sem foto de fundo: as manchas ficam do lado da imagem, longe do texto */
+.capa:not(:has(.cp-fundo)) .mk-manchas{mix-blend-mode:normal;-webkit-mask-image:linear-gradient(90deg,transparent 47%,#000 70%);mask-image:linear-gradient(90deg,transparent 47%,#000 70%)}
+.capa:not(:has(.cp-fundo)) .mk-manchas.ok{opacity:.8}
+@media (max-width:860px){.capa:not(:has(.cp-fundo)) .mk-manchas{-webkit-mask-image:linear-gradient(180deg,transparent 50%,#000 72%);mask-image:linear-gradient(180deg,transparent 50%,#000 72%)}.capa:not(:has(.cp-fundo)) .mk-manchas.ok{opacity:.55}}
+/*@fim*/
+/*@mk-revela*/
+.mk-rev{position:absolute;inset:0;z-index:1;pointer-events:none;--mx:60%;--my:45%;--r:0px;
+  -webkit-mask-image:radial-gradient(circle var(--r) at var(--mx) var(--my),#000 86%,transparent 100%);
+  mask-image:radial-gradient(circle var(--r) at var(--mx) var(--my),#000 86%,transparent 100%)}
+.mk-rev img{width:100%;height:100%;object-fit:cover;filter:none!important;mix-blend-mode:normal!important}
+.mk-rev::after{content:"";position:absolute;inset:0;background:radial-gradient(circle var(--r) at var(--mx) var(--my),transparent 84%,var(--ac) 86%,transparent 92%)}
+.mk-rev img{filter:saturate(1.05) contrast(1.05)!important}
+.c-selo.com-revela .cp-fundo{opacity:1}
+.c-selo.com-revela .cp-fundo>img{opacity:.22}
+.c-selo.com-revela .mk-rev{opacity:.78}
+/*@fim*/
+/*@mk-liquida*/
+.mk-liq{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1s var(--ease)}
+.mk-liq.ok{opacity:1}
+.cp-fig{position:relative}
+.ft-noite .mk-liq{filter:saturate(.72) contrast(1.06) brightness(.84)}
+.ft-quente .mk-liq{filter:sepia(.16) saturate(.9) contrast(1.05) brightness(.93)}
+.ft-contraste .mk-liq{filter:grayscale(.9) contrast(1.22) brightness(.88)}
+.ft-duo .mk-liq{filter:grayscale(1) contrast(1.14) brightness(1.06);mix-blend-mode:luminosity}
+.c-selo.com-liquida .cp-fundo{opacity:.4}
+/*@fim*/
+/*@mk-letreiro*/
+.mk-letreiro{position:relative;z-index:2;width:min(100% - 2*var(--pad),var(--max));margin:clamp(1.5rem,4vw,3.5rem) auto 0;overflow:visible;line-height:.82;pointer-events:none;user-select:none}
+.mk-letreiro span{display:block;white-space:nowrap;font-family:var(--ft);font-weight:var(--tw);letter-spacing:-.045em;color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--ink) 38%,transparent)}
+.mk-letreiro i{display:inline-block;font-style:normal;transform:translate3d(0,var(--y),0) rotate(var(--r));opacity:0;transition:transform 1.3s var(--ease) var(--d),opacity .9s var(--ease) var(--d),color .6s}
+.mk-letreiro.vis i{transform:none;opacity:1}
+.mk-letreiro.livre i{transition:color .6s}
+.mk-letreiro i:nth-child(3n+1){color:color-mix(in srgb,var(--ac) 22%,transparent)}
+.capa:has(.mk-letreiro){flex-direction:column;justify-content:center}
+@media (max-width:860px){.mk-letreiro span{-webkit-text-stroke-width:.8px}}
+/*@fim*/
+/*@mk-particulas*/
+.mk-part-box{position:relative}
+.mk-part{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.mk-part-box.mk-part-ok>.cp-face,.mk-part-box.mk-part-ok>.mono,.mk-part-box.mk-part-ok>.mono-t{opacity:0}
+.mk-part-box>.cp-face,.mk-part-box>.mono,.mk-part-box>.mono-t{transition:opacity .6s}
+/*@fim*/
+/*@mk-portal*/
+.com-portal .mk-pt{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-origin:50% 50%;will-change:transform}
+.com-portal .cp-fundo.mk-pt{inset:-6%}
+.com-portal .mk-pt img{scale:1.08}
+.com-portal .mk-pt::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(60% 50% at var(--gx,50%) var(--gy,40%),rgba(255,255,255,.16),transparent 70%);mix-blend-mode:soft-light}
+.com-portal .cp-fig.mk-pt{box-shadow:0 60px 120px -60px var(--ac-g),inset 0 0 0 1px var(--line-2)}
+/*@fim*/
+/*@dir-pista*/
+.dir-pista :is(h1,h2,.cp-h1){text-transform:uppercase;font-stretch:74%;font-weight:800;letter-spacing:-.012em;line-height:.9}
+.dir-pista :is(h1,h2) em{font-style:italic;font-weight:800;color:var(--ac)}
+.dir-pista h3{font-stretch:88%;font-weight:700}
+.dir-pista .olho{letter-spacing:.22em}
+/*@fim*/

@@ -215,6 +215,16 @@ rc_t, out_t = roda(py + [f'{AQUI}/telas.py', f'{S}/index.html', '--saida', S], t
 _mt = re.search(r'FALHAS: (\d+)', out_t); tel_falhas = int(_mt.group(1)) if _mt else 1
 tel_linhas = [l for l in out_t.strip().splitlines() if l.startswith(('Tamanhos:', 'FALHA ', 'AVISO '))] or ['não rodou: ' + out_t.strip()[-200:]]
 print('\n'.join(tel_linhas[:12])); marca('tamanhos (celular, tablet, notebook, computador)')
+# 31/dez: foto que o banco marca como reprovada (fora) ou preto e branco (pb) nunca fica no site: entra outra já vista do mesmo tema, ou uma neutra
+try:
+    from banco import carrega as _bc, do_tema as _dt
+    _Bk = _bc(); _h = open(f'{S}/index.html', encoding='utf-8').read(); _us = list(dict.fromkeys(re.findall(r'photo-[0-9a-f]+-[0-9a-f]+', _h))); _tr = []
+    for _r in [x for x in _us if (_Bk.get(x) or {}).get('status') in ('fora', 'pb')]:
+        _c = [y for t in (_Bk[_r].get('temas') or []) for y in _dt(t, _Bk) if y not in _us and (_Bk.get(y) or {}).get('status') == 'ok']
+        _c = _c or [k for k, v in _Bk.items() if v.get('status') == 'ok' and not v.get('rosto') and (v.get('temas') or [''])[0] in ('documentos', 'assinatura', 'agenda', 'atendimento', 'reuniao', 'trabalho-escritorio') and k not in _us]
+        if _c: _h = _h.replace(_r, _c[0]); _us.append(_c[0]); _tr.append((_r, _c[0]))
+    if _tr: open(f'{S}/index.html', 'w', encoding='utf-8').write(_h); print(f'fotos: {len(_tr)} foto(s) reprovada(s) no banco trocada(s) por foto já vista')
+except Exception as _e: print('troca de foto reprovada não rodou:', _e)
 with zipfile.ZipFile(zipn, 'w', zipfile.ZIP_DEFLATED) as z: z.write(f'{S}/index.html', 'index.html')   # o zip leva o site já com os ajustes de tamanho
 from banco import carrega as banco_carrega   # fotos que já estão no banco de fotos vistas não precisam ser vistas de novo
 _B = banco_carrega(); _usadas = set(re.findall(r'photo-[0-9a-f]+-[0-9a-f]+', open(f'{S}/index.html', encoding='utf-8').read()))

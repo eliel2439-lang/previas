@@ -128,12 +128,14 @@ T['retrato'] = dict(
 .tq-retrato .cp-h1{font-size:min(clamp(2.4rem,1.2rem + 3.2vw,4.3rem),8.6vh);max-width:14ch;line-height:1.04}
 .tq-fig{margin:0;perspective:1200px}.tq-retrato .tq-eixo{position:relative;width:min(100%,440px,calc((100svh - 290px)*.74));margin-inline:auto;aspect-ratio:4/5.2;transform-style:preserve-3d}
 .tq-fundo{position:absolute;inset:8% -7% -5% 12%;border-radius:999px 999px 14px 14px;background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 46%,var(--bg)),color-mix(in srgb,var(--ac) 10%,var(--bg)));animation:tqResp 9s ease-in-out infinite alternate}
-@keyframes tqResp{from{transform:translate3d(0,0,-80px) scale(1)}to{transform:translate3d(10px,-12px,-80px) scale(1.04)}}
+@keyframes tqResp{from{transform:translate3d(-10px,8px,-80px) scale(.98)}to{transform:translate3d(18px,-22px,-80px) scale(1.07)}}
 .tq-mold{position:absolute;inset:-3% 9% 9% -5%;border-radius:999px 999px 14px 14px;border:1px solid color-mix(in srgb,var(--ac) 70%,transparent);transform:translateZ(-30px)}
 .tq-ret{position:absolute;inset:0 4% 6% 0;display:block;overflow:hidden;border-radius:999px 999px 14px 14px;box-shadow:0 50px 80px -50px #000;transform:translateZ(0)}
 .tq-ret img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .tq-nome{position:absolute;right:-4%;bottom:-3%;display:grid;gap:.15rem;padding:.95rem 1.25rem;border-radius:12px;background:var(--bg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 55%,transparent),0 24px 40px -26px #000;transform:translateZ(70px)}
 .tq-nome b{font-family:var(--ft);font-weight:var(--tw,400);font-size:1.2rem}.tq-nome span{font-size:.84rem;color:var(--ink-2)}
+.pk-marcantes .tq-retrato .tq-eixo{animation:tqRetBoia 5.5s ease-in-out infinite alternate}.pk-marcantes .tq-fundo{animation-duration:5s}.pk-marcantes .tq-mold{animation:tqRetMold 6.5s ease-in-out infinite alternate}
+@keyframes tqRetBoia{from{transform:translate3d(0,10px,0)}to{transform:translate3d(0,-14px,0)}}@keyframes tqRetMold{from{transform:translate3d(-8px,10px,-30px)}to{transform:translate3d(10px,-12px,-30px)}}
 .pk-3d .tq-retrato .tq-eixo{animation:tqRetGira 12s ease-in-out infinite alternate}
 @keyframes tqRetGira{from{transform:rotateY(-21deg) rotateX(4deg)}to{transform:rotateY(-13deg) rotateX(1deg)}}
 .pk-3d .tq-fundo{animation:none;transform:translateZ(-150px)}.pk-3d .tq-mold{transform:translateZ(-70px)}.pk-3d .tq-nome{transform:translateZ(120px)}
@@ -165,7 +167,7 @@ T['luxo'] = dict(
 .tq-face img,.tq-face svg{max-width:62%;max-height:62%}
 .tq-anel{position:absolute;inset:-16%;border-radius:50%;border:1px solid color-mix(in srgb,var(--ac) 50%,transparent);transform:translateZ(-60px)}.tq-anel.a2{inset:-34%;border-style:dashed;opacity:.6;transform:translateZ(-130px);animation:tqAnel 40s linear infinite}
 @keyframes tqAnel{to{transform:translateZ(-130px) rotate(360deg)}}
-.pk-marcantes .tq-moeda,.pk-3d .tq-moeda{animation:tqMoeda 9s ease-in-out infinite alternate}
+.pk-marcantes .tq-moeda,.pk-3d .tq-moeda{animation:tqMoeda 9s ease-in-out infinite alternate}.pk-marcantes .tq-lat img{animation:tqLatM 7s ease-in-out infinite alternate}.pk-marcantes .tq-lat.l2 img{animation-delay:-3.5s}@keyframes tqLatM{from{transform:scale(1.02) translateY(1.5%)}to{transform:scale(1.14) translateY(-3%)}}
 @keyframes tqMoeda{from{transform:rotateY(-38deg) rotateX(10deg)}to{transform:rotateY(34deg) rotateX(-6deg)}}
 .pk-3d .tq-face{transform:translateZ(46px)}
 .pk-3d .tq-luxo{perspective:1300px}.pk-3d .tq-lat{transform-origin:left center;animation:tqPilar 12s ease-in-out infinite alternate}.pk-3d .tq-lat.l2{transform-origin:right center;animation-name:tqPilar2}.pk-3d .tq-lat img{opacity:.8;animation:none}
@@ -256,8 +258,9 @@ T['historia'] = dict(
 .tpl-historia .capa .cp-h1{font-size:clamp(2.7rem,1rem + 5.4vw,6.4rem);line-height:.98;letter-spacing:-.025em}
 ''')
 
-COMUM = '''\n[class*="tpl-"] .pcab h1{text-wrap:balance}[class*="tpl-"] .olho{font-size:max(.8rem,12.8px)}@media (max-width:1100px) and (min-width:861px){[class*="tpl-"] .tp-nav li>a{min-height:44px;display:inline-flex;align-items:center}}@media (max-width:860px){section.pg[data-rota="contato"] .sec{padding-block:1.9rem}section.pg[data-rota="contato"] .fq-lista.fq-corta>.fq:nth-child(n+4){display:none}}[class*="tpl-"] .c-tpl .cp-h1{text-wrap:balance;hyphens:manual;overflow-wrap:normal}\n'''
-for _k in T: T[_k]['css'] = COMUM + T[_k]['css']
+COMUM = '''\n[class*="tpl-"] .pcab h1{text-wrap:balance}[class*="tpl-"] .olho{font-size:max(.8rem,12.8px)}@media (max-width:1100px) and (min-width:861px){[class*="tpl-"] .tp-nav li>a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}}@media (max-width:860px){section.pg[data-rota="contato"] .sec{padding-block:1.9rem}section.pg[data-rota="contato"] .fq-lista.fq-corta>.fq:nth-child(n+4){display:none}}[class*="tpl-"] .c-tpl .cp-h1{text-wrap:balance;hyphens:manual;overflow-wrap:normal}\n'''
+COMUM_FIM = '''\n@media (max-width:860px){[class*="tpl-"] .sec h2,[class*="tpl-"] .sec-c h2{font-size:var(--h2)}section.pg[data-rota="o-escritorio"] .sec,section.pg[data-rota^="advog"] .sec,section.pg[data-rota^="advocacia-em"] .sec{padding-block:2rem}section.pg[data-rota="o-escritorio"] .eq .eq-f,section.pg[data-rota="o-escritorio"] .eq .eq-s{display:none}section.pg[data-rota="o-escritorio"] .sec{padding-block:1.6rem}}\n.cp-vida,.cp-vida i,.cp-malha{pointer-events:none}\n.capa.c-tpl:not(:has(>.tq-fim))>*{visibility:hidden}\nbody:not(:has(#fim-doc)) :is(.cp-vida,.cp-malha){visibility:hidden}\n'''   # no celular o tamanho de título é o do sistema (o ritmo do template vale no computador): as páginas passavam do limite de telas
+for _k in T: T[_k]['css'] = COMUM + T[_k]['css'] + COMUM_FIM
 ORDEM_IDS = ['camadas', 'cinema', 'revista', 'retrato', 'luxo', 'claro', 'mosaico', 'historia']
 ESTILO_DE = {k: v['estilos'] for k, v in T.items()}
 
@@ -302,7 +305,7 @@ def escolhe(X, tem_foto, tem_logo, n_areas, usos, semente=0, forcar=None):
     return tid, motivo, aviso
 
 
-def pecas(tid, pk, tem_foto, n_assuntos=6):
+def pecas(tid, pk, tem_foto, n_assuntos=6, home=None):
     """as peças do template já ajustadas ao pacote de efeito. Discretos: nada 3D nem preso à rolagem. Bastante 3D: três peças 3D além da capa."""
     f = dict(T[tid]['forcar'])
     if pk == 'discretos':
@@ -313,6 +316,16 @@ def pecas(tid, pk, tem_foto, n_assuntos=6):
     elif pk == '3d':
         f.update(areas='a-curva' if n_assuntos >= 4 else f['areas'], etapas='e-vira', cham='ch-camera', prof='p-vira' if tem_foto else 'p-cartao')
         if f.get('direcao') == 'sobrio': f['direcao'] = 'editorial'   # a direção sóbria tira as peças fortes; no pacote bastante 3D elas são o pedido do cliente
+    if pk == 'marcantes':   # pelo menos dois efeitos fortes ao rolar (partes presas à rolagem ou em 3D), em qualquer template
+        tem = lambda k: not home or k == 'cham' or k in home   # 31/dez: só conta a parte que o cliente marcou para a página inicial (no site enxuto são poucas); a chamada final entra sempre
+        # as portas (ch-portas) não são medidas como parte presa nem como 3D pela conferência do pedido: só a câmera conta
+        forte = lambda: sum([tem('areas') and f['areas'] in ('a-galeria', 'a-curva'), tem('etapas') and f['etapas'] in ('e-palco', 'e-vira', 'e-presas', 'e-pilha', 'e-tunel'),
+                             f['cham'] == 'ch-camera', tem('prof') and f['prof'] == 'p-vira', f.get('capa') == 'c-janela'])
+        if forte() < 2 and tem('etapas') and f['etapas'] not in ('e-palco', 'e-vira', 'e-presas', 'e-pilha', 'e-tunel'): f['etapas'] = 'e-palco'
+        if forte() < 2: f['cham'] = 'ch-camera'
+        if forte() < 2 and tem('areas'): f['areas'] = 'a-galeria'
+        if forte() < 2 and tem('prof') and tem_foto: f['prof'] = 'p-vira'
+        if f.get('direcao') == 'sobrio': f['direcao'] = 'editorial'
     if not tem_foto and f['prof'] in ('p-retrato', 'p-perfil', 'p-vira'): f['prof'] = 'p-cartao' if pk != 'discretos' else 'p-frase'
     if tem_foto and f['prof'] in ('p-cartao', 'p-painel', 'p-frase', 'p-manifesto') and pk != '3d': f['prof'] = 'p-retrato'
     return f

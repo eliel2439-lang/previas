@@ -552,7 +552,8 @@ def main():
         M['fotos_extra'] = geral   # fotos da área sem pessoa: o compor usa no lugar de foto repetida
         log.append(f'fotos sem rosto: {trocadas} trocadas por fotos da mesma área sem pessoa ({len(geral)} fotos sem rosto disponíveis)')
     M['redir'] = {k: v for k, v in redir.items()}
-    M['estrutura'] = dict(X, areas=[a['nome'] for a in M['areas']], removidas=removidas, sem_rosto=sem_rosto)
+    M['estrutura'] = dict(X, areas=[a['nome'] for a in M['areas']], removidas=removidas, sem_rosto=sem_rosto,
+                          servicos_area={a.get('nome', ''): [x for x in (a.get('inclui') or []) if x] for a in (E.get('areas') or []) if isinstance(a, dict)})
     # 31/dez: a mesma situação trazida duas vezes (do modelo geral e do modelo da área) saía repetida no funil ("Quero me divorciar" em dois quadros)
     _v = set(); _s = []
     for x_ in M.get('situacoes') or []:

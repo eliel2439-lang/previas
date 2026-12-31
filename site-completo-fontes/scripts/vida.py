@@ -98,7 +98,7 @@ async def internas(b, arq, vw, vh, cel):
         d = await pg.evaluate(JS_INT); d['rota'] = r; res.append(d)
     await pg.close(); return res
 
-MIN_NIVEL = dict(discreto=0, equilibrado=2, marcante=4, tresd=3)   # bastante 3D: as três peças fora a capa; quem prova o 3D é a medida do pedido.py   # partes da página inicial em 3D ou presas à rolagem, contando a capa
+MIN_NIVEL = dict(discreto=0, equilibrado=2, marcante=2, tresd=3)   # 31/dez (regra nova do Eliel, vence a de 28/dez que pedia 4): marcantes = capa com movimento e pelo menos DOIS efeitos fortes ao rolar   # bastante 3D: as três peças fora a capa; quem prova o 3D é a medida do pedido.py   # partes da página inicial em 3D ou presas à rolagem, contando a capa
 NOME_NIVEL = dict(discreto='discretos', equilibrado='equilibrados', marcante='marcantes', tresd='bastante 3D')
 async def roda(arq, nivel=None):
     out = {}; folhas = {}
@@ -114,8 +114,8 @@ async def roda(arq, nivel=None):
           ['fx-ent-3d','fx-ent-leque','fx-ent-foto','fx-ent-escala','fx-ent-desfoque','fx-rl-zoom','fx-rl-fio','fx-rl-desliza','fx-rl-paralaxe','fx-rl-degraus','fx-rl-gira','fx-cn-folha','fx-cn-abre','fx-cn-inclina','fx-tx-acende'].forEach(k=>{if(c.includes(k))t.add(k)});
           if(document.querySelector('[data-hs]'))t.add('galeria-presa');if(document.querySelector('[data-hl]'))t.add('palavras');if(document.querySelector('[data-rev=clip]'))t.add('recorte');
           const home=document.querySelector('section.pg:not([hidden])')||document.body;
-          const mom=[...home.querySelectorAll(':scope>section,:scope>footer')].filter(s=>s.matches('[data-fx="3d"],[data-presa],[data-hs]')||s.querySelector('[data-cena3d],[data-rev=vira],[data-hs],[data-presa]')).map(s=>(s.className||'').split(' ').filter(c=>/^[a-z]{1,2}-[a-z]/.test(c)&&!/^(tom|fx|rg)-/.test(c))[0]||s.className);
-          const capa3d=!!document.querySelector('.capa[data-fx="3d"]');
+          const mom=[...home.querySelectorAll(':scope>section,:scope>footer')].filter(s=>s.matches('[data-fx="3d"],[data-presa],[data-hs]')||s.querySelector('[data-cena3d],[data-rev=vira],[data-hs],[data-presa]')||(s.getBoundingClientRect().height>innerHeight*1.4&&[...s.querySelectorAll('*')].slice(0,300).some(e=>getComputedStyle(e).position==='sticky'&&e.getBoundingClientRect().height>innerHeight*.5))).map(s=>(s.className||'').split(' ').filter(c=>/^[a-z]{1,2}-[a-z]/.test(c)&&!/^(tom|fx|rg)-/.test(c))[0]||s.className);
+          const capa3d=!!document.querySelector('.capa[data-fx="3d"],body.pk-3d .capa.c-tpl');/* capa de template no pacote 3D: quem mede o 3D dela é o pedido.py */
           const tem3d=t.has('3d')||/fx-ent-3d|fx-ent-leque|fx-rl-gira|fx-cn-inclina/.test(c)||!!document.querySelector('[data-rev=vira],.cp3-cena,.cp-moeda');return {tipos:[...t],tem3d,momentos:mom,capa3d,retrato:!!document.querySelector('.capa .cp-ret,.capa .cp-fig-ret,.capa .cp-meia-ret')}}""")
         await pg.close()
         await b.close()
@@ -151,7 +151,7 @@ async def roda(arq, nivel=None):
     if nivel in MIN_NIVEL:
         mom = fxs.get('momentos') or []; out['nivel'] = dict(pedido=nivel, minimo=MIN_NIVEL[nivel], momentos=mom)
         if len(mom) < MIN_NIVEL[nivel]: F.append(f'o cliente pediu efeitos {NOME_NIVEL[nivel]} e a página inicial só tem {len(mom)} parte(s) em 3D ou presa(s) à rolagem (mínimo {MIN_NIVEL[nivel]}): {", ".join(mom) or "nenhuma"}')
-        if nivel == 'marcante' and not fxs.get('capa3d'): F.append('o cliente pediu efeitos marcantes e a capa não é em 3D')
+        if nivel == 'tresd' and not fxs.get('capa3d') and not fxs.get('capa_tpl'): F.append('o cliente pediu bastante 3D e a capa não é em 3D')   # 31/dez: capa 3D obrigatória só no pacote bastante 3D; no marcante a capa tem que se mexer (medido acima)
         if nivel == 'discreto' and len(mom) > 2: F.append(f'o cliente pediu efeitos discretos e a página inicial tem {len(mom)} partes em 3D ou presas à rolagem: {", ".join(mom)}')
     out['falhas'] = F
     return out, folhas

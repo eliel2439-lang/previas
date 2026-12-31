@@ -876,10 +876,17 @@ class Site:
             if tp.get('capa') and not ex.get('capa'):   # 31/dez: a capa é do template (HTML e CSS dele, com a versão de celular)
                 V = {'olho': s.olho(s.local() if s.cid else s.area_nome()), 'h1': h1, 'lead': lead, 'botoes': bts, 'cartao': cartao, 'logo': s.marca(), 'marca': s.marca(True) if s.mono else esc(s.iniciais()),
                      'retrato': s.retrato(0, 'tq-r') if s.retratos else '', 'nome': esc(c.get('pessoa') or c['nome']), 'cidade': esc(s.local() if s.cid else 'Atendimento on-line'), 'oab': esc(c.get('oab') or '')}
-                for i in range(4): V[f'foto{i + 1}'] = img(s.foto_banco(i), '', '(max-width:860px) 100vw, 50vw', prio=(i == 0))
+                _fb = list(s.banco or [])
+                try:   # 31/dez: foto de banco com rosto de pessoa nunca vai na capa (regra do Eliel: sem foto do cliente, nenhuma foto de pessoa)
+                    from banco import carrega as _bc; _Bk = _bc(); _id = lambda u: (re.search(r'photo-[0-9a-f]+-[0-9a-f]+', u or '') or [''])[0]
+                    _sr = [u for u in _fb if not (_Bk.get(_id(u)) or {}).get('rosto')]; _fb = _sr if len(_sr) >= 2 else _fb
+                except Exception: pass
+                for i in range(4): V[f'foto{i + 1}'] = img(_fb[i % len(_fb)] if _fb else s.foto_banco(i), '', '(max-width:860px) 100vw, 50vw', prio=(i == 0))
                 tl, nt = TP.tiles(s) if '{{tiles}}' in tp['capa'] else ('', 0); V['tiles'] = tl
                 s.E['capa'] = 'c-tpl-' + s.E['template']
-                return re.sub(r'\{\{(\w+)\}\}', lambda m: V.get(m.group(1), ''), tp['capa']).replace('class="tq-grade"', f'class="tq-grade n{nt}"')
+                cap_ = re.sub(r'\{\{(\w+)\}\}', lambda m: V.get(m.group(1), ''), tp['capa']).replace('class="tq-grade"', f'class="tq-grade n{nt}"').rstrip()
+                # 31/dez: com a internet lenta a capa era pintada pela metade e pulava quando o resto chegava; ela só aparece inteira (marcador no fim)
+                return (cap_[:-len('</section>')] + '<i class="tq-fim" hidden></i></section>') if cap_.endswith('</section>') else cap_
         if k == 'c-triptico':   # a mesma foto vista por três arcos desencontrados, com moldura fina na cor da logo e um aro girando devagar atrás
             fundo = s.foto_banco(0)
             arco = lambda x, w, y0, y1: f'<path vector-effect="non-scaling-stroke" d="M{x:.3f},{y1:.3f} L{x:.3f},{y0 + w / 2:.3f} A{w / 2:.3f},{w / 2:.3f} 0 0 1 {x + w:.3f},{y0 + w / 2:.3f} L{x + w:.3f},{y1:.3f} Z"/>'
@@ -1144,6 +1151,11 @@ class Site:
         h = s._prof(); fr = s.c.get('frase')
         if fr and esc(fr) not in h and '</h2>' in h:
             s.css('p-perfil'); h = h.replace('</h2>', f'</h2><blockquote class="pp-cit" data-rev><p>{esc(fr)}</p><cite>{esc(s.c.get("pessoa") or s.c["nome"])}</cite></blockquote>', 1)
+        so = ' '.join(str(s.c.get('sobre') or '').split())   # 31/dez: a história que o cliente escreveu aparece sempre (no site enxuto não há página do escritório e ela sumia)
+        if so and '</h2>' in h:
+            _n = lambda x: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', x.lower()).encode('ascii', 'ignore').decode())
+            if _n(so)[:30] not in _n(re.sub(r'<[^>]+>', ' ', H.unescape(h))):
+                h = h.replace('</h2>', f'</h2><p class="qm-hist" data-rev>{esc(so)}</p>', 1)
         return h
     def _prof(s):
         k = s.E['prof']; c = s.c; h2, ps = s.quem_txt()
@@ -1339,6 +1351,7 @@ class Site:
         if s.E.get('sit_max') and s.E['sit_max'] < len(s.M['situacoes']):   # menos situações na página inicial (faltou foto): as primeiras e a de "não sei"
             S = s.M['situacoes']; ult = len(S) - 1; nao_sei = (S[ult].get('area') or '').lower() == 'atendimento' or 'não sei' in S[ult]['titulo'].lower()
             so = list(range(s.E['sit_max'] - (1 if nao_sei else 0))) + ([ult] if nao_sei else [])
+        if so is None and len(s.M['situacoes']) > 8: so = list(range(7)) + [len(s.M['situacoes']) - 1]   # 31/dez: no máximo 8 quadros com foto de uma vez na página inicial (as outras situações estão nas páginas das áreas)
         F = {'capa': s.capa, 'sit': (lambda: s.situacoes(so=so)), 'areas': s.areas, 'etapas': s.etapas, 'prof': s.prof, 'onde': s.onde, 'art': s.artigos, 'faq': s.faq, 'cham': s.chamada}
         F.update({'equipe': s.equipe, 'numeros': (lambda: s.numeros_reais(None)), 'aval': s.avaliacoes_google})
         if s.X.get('home'):   # 31/dez: partes que o formulário online deixa marcar e que não estão na ordem padrão entram no lugar certo
@@ -1773,6 +1786,27 @@ class Site:
         corpo = ''.join(f'<p>{esc(x)}</p>' for x in (b.get('ps') or [])) + (f'<ul>{"".join(f"<li>{esc(x)}</li>" for x in b["lis"][:12])}</ul>' if b.get('lis') else '')
         return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="texto">{corpo}</div></div></section>' if corpo.strip() else ''
 
+    def servicos_area(s, p, feito):
+        """31/dez: os serviços que o cliente escreveu no formulário para a área aparecem DENTRO da página dela, com as palavras dele
+        (regra do Eliel: uma página por área, com os serviços dentro, nunca uma página por serviço). Só entra o que a página ainda não mostra."""
+        SA = s.X.get('servicos_area') or {}
+        if not SA: return ''
+        _n = lambda x: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', str(x).lower()).encode('ascii', 'ignore').decode()).strip()
+        nome = next((a['nome'] for a in s.M['areas'] if a.get('rota') == p['rota']), p.get('h1') or '')
+        ls = next((v for k, v in SA.items() if _n(k) == _n(nome)), None) or next((v for k, v in SA.items() if _n(k) in _n(nome) or _n(nome) in _n(k)), None) or []
+        txt = _n(re.sub(r'<[^>]+>', ' ', H.unescape(feito)))
+        if not ls or all(_n(x) in txt for x in ls): return ''
+        ls = ls[:8]; s.css('areas', 'a-mosaico')
+        from banco import foto_por_texto
+        usados = set(); it = ''
+        for i, t in enumerate(ls):
+            f = foto_por_texto(t + ' ' + nome, s.c.get('tel') or s.c['nome'], tirar=usados) or next((x for x in (s.foto_banco(i + k) for k in range(len(s.banco or []) or 1)) if x and x not in usados), None) or s.foto_banco(i)
+            usados.add(f)
+            it += (f'<a class="am-it am-{i % 5} cartao" href="{esc(s.wa(f"Olá! Vim pelo site e gostaria de falar sobre {t}."))}" target="_blank" rel="noopener"><span class="foto">{img(f, "", "(max-width:860px) 82vw, 40vw")}</span>'
+                   f'<span class="sobre-foto"><h3>{esc(t)}</h3><span class="am-d">Falar sobre este serviço no WhatsApp</span></span></a>')
+        cab = f'<div class="cab cab-l"><div>{s.olho(nome)}{s.titulo("Serviços nesta área")}</div></div>'
+        return f'<section class="sec a-mosaico sv-cli"><div class="wrap">{cab}<div class="am-grade am-n{min(len(ls), 5)}" data-car data-stg>{it}</div><div class="car-pts"></div></div></section>'
+
     def pagina(s, p, idx):
         if p['tipo'] == '404':
             s.css('pagcab')
@@ -1786,6 +1820,9 @@ class Site:
         if p['tipo'] in ('cidade', 'online', 'area') and not any(b['k'] == 'chamada' for b in p['blocos']): fim = s.chamada(None, p.get('wa'))
         blocos = [x for x in partes[1:] if x]
         if blocos and blocos[-1].lstrip().startswith('<section class="sec cham') : fim, blocos = blocos[-1] + fim, blocos[:-1]
+        if p['tipo'] == 'area':
+            sv = s.servicos_area(p, ' '.join(partes))
+            if sv: blocos.insert(min(1, len(blocos)), sv)
         if p['tipo'] == 'cidade':
             loc = s.locais_cidade(p)
             if loc: blocos.append(loc)
@@ -2121,6 +2158,7 @@ class Site:
                     "<script>try{if(sessionStorage.getItem('ab'))document.querySelector('.abre').remove();else sessionStorage.setItem('ab','1')}catch(e){}</script>")
         rgs = ''.join(f' rg-{k[3:]}-{s.E[k]}' for k in REGULAGENS if s.E.get(k)); s.css('regulagens')
         _tp = (f' tpl-{s.E["template"]} pk-{s.E["pacote"]}' if s.E.get('template') else '')
+        if _tp and s.X.get('home') and not ({'etapas', 'sit'} & set(s.X['home'])): _tp += ' home-curta'   # 31/dez: página inicial com poucas partes marcadas: a chamada final ganha profundidade para o pacote marcantes ter o segundo efeito forte
         corpo = (f'<body class="{("tx-" + tx) if tx else ""} dir-{s.E["direcao"]} ft-{ft}{extra}{rgs}{_tp}"><a class="pular" href="#conteudo">Pular para o conteúdo</a><div class="prog" aria-hidden="true"></div>{abre}{topo}'
                  f'<main id="conteudo">{corpo_home}{pags}</main>{rod}<a class="zap" href="{esc(s.wa())}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{ICO["wa"]}</a>'
                  + ('<div class="ck" role="region" aria-label="Aviso de cookies" hidden><p>Este site usa cookies para medir as visitas, só se você aceitar. <a href="#/politica-de-cookies">Saiba mais</a></p><div class="ck-bts"><button type="button" class="bt bt-l ck-nao">Recusar</button><button type="button" class="bt ck-ok">Aceitar</button></div></div>'
@@ -2133,11 +2171,19 @@ class Site:
                     "document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('[data-ck-muda]');if(m){e.preventDefault();k.hidden=false}});"
                     "if(v==='1'){document.addEventListener('DOMContentLoaded',liga)}else if(v===null&&!navigator.webdriver){setTimeout(function(){k.hidden=false},2500)}}catch(e){}})()</script>" if any(p['rota'] == 'politica-de-cookies' for p in M['paginas']) else '')
                  +
-                 f'<script id="dados" type="application/json">{json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")}</script><script>{js}</script></body>')
+                 '<i id="fim-doc" hidden></i>' + f'<script id="dados" type="application/json">{json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")}</script><script>{js}</script></body>')
         # chavões que vêm escritos nos modelos do kit (cara de IA): saem em todo site, também nos dados estruturados
         for de_, para_ in ((', orientado pela ética, transparência, responsabilidade e atendimento humanizado', ''), ('Isso contribui para uma orientação objetiva e transparente.', 'Com isso a orientação fica mais objetiva.')):
             corpo = corpo.replace(de_, para_); dados_txt_troca = (de_, para_)
             for k_ in list(s.M.get('ld', {})): s.M['ld'][k_] = json.loads(json.dumps(s.M['ld'][k_], ensure_ascii=False).replace(de_, para_))
+        def _tit(m):   # 31/dez: título de página com menos de 30 letras reprovava no SEO; completa com o escritório ou a cidade, sem passar de 60
+            import html as _h
+            t = _h.unescape(m.group(1))
+            if len(t) >= 30 or not t.strip(): return m.group(0)
+            for suf in (' | ' + (s.c.get('nome') or ''), ' | Advogado' + (f' em {s.cid}' if s.cid else ''), ' | Atendimento presencial e on-line', ' | Orientação jurídica'):
+                if 30 <= len(t + suf) <= 60 and suf.strip(' |') and suf.strip(' |').lower() not in t.lower(): return 'data-title="' + esc(t + suf) + '"'
+            return m.group(0)
+        corpo = re.sub(r'data-title="([^"]*)"', _tit, corpo)
         corpo = re.sub(r'<section class="sec(?![\w-])([^>]*)>', lambda m: m.group(0) if 'data-prog' in m.group(0) else f'<section class="sec{m.group(1)} data-prog>', corpo)
         _ns = [0]
         def _num(m): _ns[0] += 1; return f'<section data-s="{_ns[0]}" class="{m.group(1)}"'
@@ -2322,7 +2368,7 @@ def main():
         tid, tmot, tavi = TP.escolhe(X0, bool(fotos), bool(a.logo), len(M['areas']), usos, sem, a.template or None)
         pk = TP.pacote_de(X0) or ('marcantes' if 'marcantes' in TP.T[tid]['pacotes'] else TP.T[tid]['pacotes'][0])
         if pk not in TP.T[tid]['pacotes'] and not a.template: tavi = (tavi + ' · ' if tavi else '') + f'o template não tem o pacote {pk}'
-        TPL = TP.T[tid]; forcar = {**TP.pecas(tid, pk, bool(fotos), len(M['assuntos'])), **forcar}
+        TPL = TP.T[tid]; forcar = {**TP.pecas(tid, pk, bool(fotos), len(M['assuntos']), home=(M.get('estrutura') or {}).get('home')), **forcar}
         if X0.get('fundo') in (None, '', 'auto') and TPL['fundos'][0] == 'claro': M.setdefault('estrutura', {})['fundo'] = 'claro'   # template claro com fundo livre: o site sai claro
         tinfo = dict(template=tid, template_nome=TPL['nome'], pacote=pk, template_motivo=tmot, template_aviso=tavi, template_estilos=TPL['estilos'], ordem=TPL['ordem'])
     banco0 = list(dict.fromkeys(x for x in ([q.get('foto') for q in M['assuntos']] + [q.get('foto') for q in M['situacoes']] + [q.get('foto') for q in M['paginas']] + [q.get('foto') for q in M['artigos']]) if x))

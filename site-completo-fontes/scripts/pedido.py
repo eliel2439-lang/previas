@@ -24,7 +24,7 @@ def limpa(h): return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', re.s
 JS_SECOES = r"""()=>{const pg=[...document.querySelectorAll('section.pg')].find(e=>!e.hidden)||document.body;
 const vis=e=>{const r=e.getBoundingClientRect();const c=getComputedStyle(e);return r.width>2&&r.height>2&&c.display!=='none'&&c.visibility!=='hidden'};
 return [...pg.querySelectorAll('section,header.pcab')].filter(s=>s!==pg&&vis(s)&&!(s.parentElement.closest('section')&&s.parentElement.closest('section')!==pg)).map((s,i)=>{s.setAttribute('data-ped',i);const r=s.getBoundingClientRect();
- const presa=s.hasAttribute('data-presa')||!!s.querySelector('[data-presa],[data-hs]')||[...s.querySelectorAll('*')].slice(0,300).some(e=>{const c=getComputedStyle(e);return c.position==='sticky'&&e.getBoundingClientRect().height>innerHeight*.5})&&r.height>innerHeight*1.4;
+ const presa=s.hasAttribute('data-presa')||(s.hasAttribute('data-hs')&&s.classList.contains('hs-on'))||!!s.querySelector('[data-presa],[data-hs].hs-on')||[...s.querySelectorAll('*')].slice(0,300).some(e=>{const c=getComputedStyle(e);return c.position==='sticky'&&e.getBoundingClientRect().height>innerHeight*.5})&&r.height>innerHeight*1.4;
  return {i,c:s.className.toString().slice(0,60),top:r.top+scrollY,h:r.height,presa}})}"""
 JS_3D = r"""(i)=>{const s=document.querySelector('[data-ped="'+i+'"]');if(!s)return null;const VW=innerWidth,VH=innerHeight,A=VW*VH;
 const persp=e=>{let x=e;for(let k=0;k<7&&x;k++){const c=getComputedStyle(x);if(c.perspective&&c.perspective!=='none')return true;x=x.parentElement}return false};
@@ -86,7 +86,8 @@ async def mede(arq, saida, video=True):
                     else: await pg.mouse.wheel(0, passo)
                     await pg.wait_for_timeout(80)
                 await pg.wait_for_timeout(700)
-            R[nome] = dict(capa_mexe=capa_mexe, luz=round(body, 3), telas=round(alt / vh, 1), pecas=pecas, n3d=sum(x['tresd'] for x in pecas), presas=sum(x['presa'] for x in pecas), capa3d=bool(pecas and pecas[0]['tresd']))
+            R[nome] = dict(capa_mexe=capa_mexe, luz=round(body, 3), telas=round(alt / vh, 1), pecas=pecas, n3d=sum(x['tresd'] for x in pecas), presas=sum(x['presa'] for x in pecas), capa3d=bool(pecas and pecas[0]['tresd']),
+                           fortes=sum(1 for x in pecas[1:] if x['tresd'] or x['presa']))   # efeitos fortes ao rolar: cada parte conta uma vez (presa e 3D ao mesmo tempo é uma só) e a capa não entra
             vid = pg.video; await ctx.close()
             if video and vid:
                 try:
@@ -190,7 +191,7 @@ def confere(arq, E, M, esc, regras):
                 d = f"PC: {pc.get('n3d')} peças 3D, {pc.get('presas')} presas, capa mexe {pc.get('capa_mexe')}%, capa 3D {pc.get('capa3d')} · celular: {ce.get('n3d')} peças 3D, capa 3D {ce.get('capa3d')}"
                 if not pc: linha(r, ped, 'não medido', None, 'a medida no navegador não rodou')
                 elif pk == 'discretos': linha(r, ped, d, pc['n3d'] == 0 and pc['presas'] == 0 and ce.get('n3d', 0) == 0 and ce.get('presas', 0) == 0)
-                elif pk == 'marcantes': linha(r, ped, d, pc['capa_mexe'] >= .25 and (pc['n3d'] + pc['presas']) >= 2)
+                elif pk == 'marcantes': linha(r, ped, d + f" · {pc.get('fortes', 0)} efeito(s) forte(s) ao rolar", pc['capa_mexe'] >= .25 and pc.get('fortes', 0) >= 2)
                 else: linha(r, ped, d, pc['n3d'] >= 3 and pc['capa3d'] and ce.get('n3d', 0) >= 2 and ce.get('capa3d', False), '' if pc['n3d'] >= 3 and ce.get('n3d', 0) >= 2 else 'faltam peças 3D de verdade')
             elif t == 'nao_quer':
                 B = bloqueios.le(v); achou = [w for w in B['palavras'] if re.search(r'\b' + w[:6], ntudo)]
@@ -217,7 +218,9 @@ def confere(arq, E, M, esc, regras):
                 hs = [x for x in (S.get('abre'), S.get('fecha'), S.get('sexa') if norm(S.get('sexta')) == 'nao' else None, S.get('saba') if norm(S.get('sab')) == 'sim' else None, S.get('doma') if norm(S.get('dom7')) == 'sim' else None) if x]
                 def hh(x): m = re.match(r'(\d{1,2}):(\d{2})', str(x)); return (f'{int(m.group(1))}h' + (m.group(2) if m.group(2) != '00' else '')) if m else str(x)
                 falta = [hh(x) for x in hs if hh(x) not in tudo]
+                if norm(S.get('h24')).startswith('sim'): falta = [] if re.search(r'24\s*h', tudo) else ['24 horas']; hs = []   # marcou 24 horas todos os dias: o horário de abrir e fechar não vale
                 dias = [d for d, k in (('sábado', 'sab'), ('domingo', 'dom7')) if norm(S.get(k)) == 'sim' and d not in tudo.lower()] + (['sexta'] if norm(S.get('sexta')) == 'nao' and 'sexta' not in tudo.lower() else [])
+                if norm(S.get('h24')).startswith('sim'): dias = []
                 linha(r, 'horário: ' + (E.get('horario') or '')[:80], 'capa, mapa e contato', not falta and not dias, '; '.join(x for x in ((f'hora que não aparece: {", ".join(falta)}' if falta else ''), (f'dia que não aparece: {", ".join(dias)}' if dias else '')) if x))
             elif t == 'selo': linha(r, ped, 'site', bool(re.search(pv['rx'], tudo, re.I)))
             elif t == 'dado': linha(r, ped, 'selo de aberto/fechado', pv['chave'] in E and bool(E[pv['chave']]) or None)
