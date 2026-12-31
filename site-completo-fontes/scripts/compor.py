@@ -710,10 +710,11 @@ class Site:
     def menu_itens(s):
         it = [('', 'Início')]
         for a in s.M['areas'][:3]: it.append((a['rota'], a['nome']))
-        for r, n in (('o-escritorio', 'O escritório'), ('conteudos', 'Conteúdos'), ('perguntas-frequentes', 'Perguntas')):
-            if any(p['rota'] == r for p in s.M['paginas']): it.append((r, n))
+        nm = s.X.get('nomes_paginas') or {}   # 31/dez: o menu usa o nome que o cliente marcou no formulário (marcou "Blog", o menu diz "Blog")
+        for r, n, k in (('o-escritorio', 'O escritório', 'escritorio'), ('conteudos', 'Conteúdos', 'blog'), ('perguntas-frequentes', 'Perguntas', 'faq')):
+            if any(p['rota'] == r for p in s.M['paginas']): it.append((r, nm.get(k) or n))
         it += [(p['rota'], p['menu']) for p in s.M['paginas'] if p.get('menu')]   # página pedida no formulário (ex.: Localização)
-        if any(p['rota'] == 'contato' for p in s.M['paginas']): it.append(('contato', 'Contato'))
+        if any(p['rota'] == 'contato' for p in s.M['paginas']): it.append(('contato', nm.get('contato') or 'Contato'))
         return it
     def topo(s):
         k = s.E['topo']; s.css('topo', k)
@@ -1061,6 +1062,7 @@ class Site:
             it = ''.join(f'<a class="ag-it cartao" href="#/{esc(a["rota"] or "")}"><span class="foto">{img(a.get("foto") or s.foto_banco(i), "", "(max-width:860px) 80vw, 34vw")}</span><span class="sobre-foto"><span class="num">{i + 1:02d}</span><h3>{esc(a["t"])}</h3><span class="ag-d">{esc(a.get("d") or a.get("lead") or "")}</span><span class="ag-mais">Ver o assunto {ICO["seta"]}</span></span></a>' for i, a in enumerate(A))
             return f'<section class="sec a-galeria" data-hs><div class="ag-pres"><div class="wrap">{cab}</div><div class="ag-janela"><div class="hs-pista ag-pista" data-car>{it}</div></div><div class="car-pts"></div></div></section>'
         if k == 'a-mosaico':
+            A = A[:8]   # 31/dez: no máximo 8 quadros com foto de uma vez (regra de 28/dez); os outros assuntos estão na página da área
             it = ''.join(f'<a class="am-it am-{i % 5} cartao" href="#/{esc(a["rota"] or "")}"><span class="foto">{img(a.get("foto") or s.foto_banco(i), "", "(max-width:860px) 82vw, 40vw")}</span><span class="sobre-foto"><h3>{esc(a["t"])}</h3><span class="am-d">{esc(a.get("d") or a.get("lead") or "")}</span></span></a>' for i, a in enumerate(A))
             return f'<section class="sec a-mosaico"><div class="wrap">{cab}<div class="am-grade am-n{min(len(A), 5)}" data-car data-stg>{it}</div><div class="car-pts"></div></div></section>'
         it = ''.join(f'<li data-img="{esc(un(a.get("foto") or s.foto_banco(i), 700))}"><a href="#/{esc(a["rota"] or "")}"><span class="num">{i + 1:02d}</span><span class="ai-t">{esc(a["t"])}</span><span class="ai-d">{esc(a.get("d") or a.get("lead") or "")}</span>{ICO["seta"]}</a></li>' for i, a in enumerate(A))
@@ -1138,6 +1140,12 @@ class Site:
         h2 = q['h2'] if q else f"{s.c.get('pessoa') or s.c['nome']}"
         return h2, ps
     def prof(s):
+        """31/dez: a frase que o cliente escreveu no formulário aparece SEMPRE em Quem atende, seja qual for a peça (a conferência do pedido cobra)"""
+        h = s._prof(); fr = s.c.get('frase')
+        if fr and esc(fr) not in h and '</h2>' in h:
+            s.css('p-perfil'); h = h.replace('</h2>', f'</h2><blockquote class="pp-cit" data-rev><p>{esc(fr)}</p><cite>{esc(s.c.get("pessoa") or s.c["nome"])}</cite></blockquote>', 1)
+        return h
+    def _prof(s):
         k = s.E['prof']; c = s.c; h2, ps = s.quem_txt()
         if c.get('frase') and k not in ('p-perfil', 'p-frase', 'p-vira', 'p-cartao'): k = 'p-perfil' if s.retratos else 'p-frase'   # a peça 3D fica (a frase aparece na página do escritório)   # 31/dez: a frase que o cliente escreveu no formulário aparece sempre, na peça feita para ela
         s.css('prof', k, 'p-retrato-form')
@@ -1722,7 +1730,7 @@ class Site:
                     return f'<section class="sec bk{alt}"><div class="wrap bk-quem">{"<figure class=bk-quem-f data-rev data-dq>" + s.retrato(3 if len(s.retratos) > 3 else (1 if len(s.retratos) > 1 else 0)) + "</figure>"}<div>{cab}<div class="texto">{corpo}</div></div></div></section>'
                 if k == 'quem':
                     s.css('interna'); c_ = s.c
-                    txt = ''.join(f'<p>{esc(x)}</p>' for x in (b.get('ps') or []))
+                    txt = (f'<blockquote class="pp-cit"><p>{esc(c_["frase"])}</p><cite>{esc(c_.get("pessoa") or c_["nome"])}</cite></blockquote>' if c_.get('frase') else '') + ''.join(f'<p>{esc(x)}</p>' for x in (b.get('ps') or []))
                     try:
                         from banco import do_tema
                         cs_ = [y for t_ in ('reuniao', 'trabalho-escritorio', 'justica', 'assinatura') for y in do_tema(t_) if y != p.get('foto')]
@@ -2351,7 +2359,8 @@ def main():
         import menu_cel; html = menu_cel.aplica(html)
     except Exception as e: print('menu de celular:', e)
     open(a.saida, 'w', encoding='utf-8').write(html)
-    E['par'] = T['par']; E['cliente'] = M['cli']['nome']; E['cor'] = memoria.cor(T)
+    E['par'] = T['par']; E['cliente'] = M['cli']['nome']; E['cor'] = memoria.cor(T); E['memoria_n'] = len(outros); E['destaque_hex'] = T.get('destaque_hex', ''); E['fundo_hex'] = T.get('fundo_hex', '')
+    E['fotos'] = list(dict.fromkeys(re.findall(r'images\.unsplash\.com/(photo-[A-Za-z0-9_-]+)', html)))[:40]
     pp, pn, pig = memoria.mais_parecido(E, usos)
     E['parecido'] = dict(pct=round(pp * 100), com=pn, iguais=pig[:8], na_memoria=len(outros), nesta_conversa=len(usos) - len(outros), limite=round(memoria.LIMITE * 100), mantido=bool(meu and not a.novo_layout))
     usos = usos_local

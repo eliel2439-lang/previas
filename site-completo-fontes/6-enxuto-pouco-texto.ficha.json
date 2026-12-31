@@ -1,0 +1,77 @@
+{
+ "cliente": "Nogueira Fiscal Advocacia",
+ "servico": "site",
+ "logo": "/home/claude/site-completo/testes/arquivos/logo-escuro.png",
+ "logos": [],
+ "fotos": [],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Não",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Não",
+  "sexta": "Sim",
+  "sab": "Não",
+  "dom7": "Não",
+  "atend": [],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Não",
+  "tam": "Essencial",
+  "pags": [
+   "Contato"
+  ],
+  "gen": "Advogada",
+  "empresa": "Nogueira Fiscal Advocacia",
+  "resp": "Carla Nogueira",
+  "reg": "SP 000.106",
+  "zap": "(16) 90000-0006",
+  "email": "contato@nogueirafiscal.exemplo",
+  "cep": "14010-000",
+  "rua": "Rua Álvares Cabral",
+  "num": "600",
+  "bairro": "Centro",
+  "cidade": "Ribeirão Preto",
+  "uf": "SP",
+  "desde": "2017",
+  "form": "Direito\nEspecialização em Direito Tributário",
+  "hist": "Atendo empresas e pessoas físicas em Ribeirão Preto em questões de imposto.",
+  "areas": [
+   "Direito Tributário",
+   "Direito Empresarial"
+  ],
+  "servArea": {
+   "Direito Tributário": [
+    "Revisão de impostos",
+    "Defesa em autuação"
+   ],
+   "Direito Empresarial": [
+    "Contratos",
+    "Abertura de empresa"
+   ]
+  },
+  "dest": [
+   "Direito Tributário"
+  ],
+  "home": [
+   "Áreas de atuação",
+   "Sobre você",
+   "Mapa e onde atende"
+  ],
+  "capa": "A logo",
+  "efeitos": "Equilibrado",
+  "fundo": "Sem preferência",
+  "estilo": "Sem preferência",
+  "tipo": "site"
+ },
+ "_logo": "/home/claude/site-completo/testes/arquivos/logo-escuro.png",
+ "_foto": null
+}

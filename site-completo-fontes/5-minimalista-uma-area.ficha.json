@@ -1,0 +1,75 @@
+{
+ "cliente": "Otávio Brandão Advocacia Criminal",
+ "servico": "site",
+ "logo": "",
+ "logos": [],
+ "fotos": [],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Não",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Sim, todos os dias",
+  "sexta": "Sim",
+  "sab": "Não",
+  "dom7": "Não",
+  "atend": [],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Não",
+  "tam": "Completo",
+  "pags": [
+   "O escritório",
+   "Contato"
+  ],
+  "gen": "Advogado",
+  "empresa": "Otávio Brandão Advocacia Criminal",
+  "resp": "Otávio Brandão",
+  "reg": "SP 000.105",
+  "zap": "(15) 90000-0005",
+  "email": "contato@otaviobrandao.exemplo",
+  "cep": "18035-000",
+  "rua": "Rua da Penha",
+  "num": "320",
+  "bairro": "Centro",
+  "cidade": "Sorocaba",
+  "uf": "SP",
+  "desde": "2009",
+  "form": "Direito\nPós-graduação em Processo Penal",
+  "hist": "Advogo na área criminal em Sorocaba desde 2009.",
+  "areas": [
+   "Direito Criminal"
+  ],
+  "servArea": {
+   "Direito Criminal": [
+    "Audiência de custódia",
+    "Habeas corpus",
+    "Defesa em inquérito"
+   ]
+  },
+  "dest": [
+   "Direito Criminal"
+  ],
+  "home": [
+   "Qual é o seu caso?",
+   "Áreas de atuação",
+   "Sobre você",
+   "Como funciona"
+  ],
+  "capa": "Sem preferência",
+  "efeitos": "Discreto",
+  "fundo": "Sem preferência",
+  "estilo": "Minimalista",
+  "tipo": "site"
+ },
+ "_logo": null,
+ "_foto": null
+}

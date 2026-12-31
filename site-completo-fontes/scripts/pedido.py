@@ -105,7 +105,7 @@ async def mede(arq, saida, video=True):
         await b.close()
     return R
 
-HOME = {'Qual é o seu caso?': ('sit', r'(^| )(s-[a-z]+)'), 'Áreas de atuação': ('areas', r'(^| )(a-[a-z]+)'), 'Sobre você': ('prof', r'(^| )(p-[a-z]+|qm)( |$)'), 'Equipe': ('equipe', r'(^| )eq( |$)'), 'Números do escritório': ('numeros', r'dq-num'),
+HOME = {'Qual é o seu caso?': ('sit', r'(^| )(s-[a-z]+)'), 'Áreas de atuação': ('areas', r'(^| )(a-[a-z]+|tq-mosaico)'), 'Sobre você': ('prof', r'(^| )(p-[a-z]+|qm)( |$)'), 'Equipe': ('equipe', r'(^| )eq( |$)'), 'Números do escritório': ('numeros', r'dq-num'),
         'Como funciona': ('etapas', r'(^| )(e-[a-z]+)'), 'Perguntas frequentes': ('faq', r'(^| )(f-lado|f-centro)'), 'Mapa e onde atende': ('onde', r'(^| )(o-[a-z]+)'), 'Avaliações do Google': ('aval', r'av-g')}
 PAGS = {'O escritório': 'o-escritorio', 'Perguntas frequentes': 'perguntas-frequentes', 'Contato': 'contato', 'Blog': 'conteudos'}
 

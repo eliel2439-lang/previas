@@ -2054,6 +2054,10 @@ h1,h2,h3,h4,.bt{hyphens:manual;-webkit-hyphens:manual}
 .capa .cp-h1,.capa .cp-h1 *,.pcab h1,.pcab h1 *{hyphens:manual;overflow-wrap:normal;word-break:normal}
 /* 31/dez: no celular, página inicial com todas as partes marcadas no formulário e página de contato passavam do limite de telas: as partes novas ficam compactas na inicial (a versão inteira está na página do escritório) e o contato respira menos */
 @media (max-width:860px){section.pg[data-rota=""] .eq .eq-s,section.pg[data-rota=""] .eq .eq-f,section.pg[data-rota=""] .av-g .lead{display:none}section.pg[data-rota=""] :is(.eq,.av-g,.dq-num){padding-block:2rem}section.pg[data-rota=""] .eq-g{margin-top:1.2rem}section.pg[data-rota="contato"] .sec{padding-block:2.3rem}}
+/* 31/dez: site pesado alivia PRIMEIRO sombra, desfoque e fundo animado (classe alivia no corpo, posta pelo fazer.py); peça 3D só troca por outra peça 3D */
+.alivia *{box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:none!important}
+.alivia .cp-vida,.alivia .cp-malha{display:none!important}.alivia .sec,.alivia .sec-c{background-image:none!important}
+.alivia :is(.tq-lat,.tq-tela,.tq-tile .foto,.tq-revista .tq-foto,.cp-fundo) img{animation:none!important}
 /*@fim*/
 /*@celular-regras*/
 /* as mesmas regras da skill site-celular (regras/site-completo.css): o site já nasce com elas. Mudou lá, copiar para cá. */

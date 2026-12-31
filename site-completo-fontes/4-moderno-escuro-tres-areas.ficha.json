@@ -1,0 +1,99 @@
+{
+ "cliente": "Camargo & Reis Advogadas",
+ "servico": "site",
+ "logo": "/home/claude/site-completo/testes/arquivos/logo-azul.png",
+ "logos": [],
+ "fotos": [],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Sim",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Não",
+  "sexta": "Sim",
+  "sab": "Não",
+  "dom7": "Não",
+  "atend": [],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Sim",
+  "tam": "Completo",
+  "pags": [
+   "O escritório",
+   "Perguntas frequentes",
+   "Contato",
+   "Blog"
+  ],
+  "gen": "Advogada",
+  "empresa": "Camargo & Reis Advogadas",
+  "resp": "Lívia Camargo",
+  "reg": "MG 000.104",
+  "zap": "(31) 90000-0004",
+  "email": "contato@camargoreis.exemplo",
+  "cep": "30130-000",
+  "rua": "Avenida Afonso Pena",
+  "num": "1500",
+  "compl": "sala 704",
+  "bairro": "Centro",
+  "cidade": "Belo Horizonte",
+  "uf": "MG",
+  "desde": "2013",
+  "form": "Direito",
+  "hist": "O escritório nasceu em Belo Horizonte em 2013 e atende trabalhadores, consumidores e segurados do INSS.",
+  "areas": [
+   "Direito Trabalhista",
+   "Direito do Consumidor",
+   "Direito Previdenciário"
+  ],
+  "servArea": {
+   "Direito Trabalhista": [
+    "Rescisão",
+    "Assédio",
+    "Horas extras"
+   ],
+   "Direito do Consumidor": [
+    "Negativa de plano de saúde",
+    "Cobrança indevida"
+   ],
+   "Direito Previdenciário": [
+    "Aposentadoria",
+    "BPC/LOAS"
+   ]
+  },
+  "dest": [
+   "Direito Trabalhista",
+   "Direito do Consumidor"
+  ],
+  "home": [
+   "Qual é o seu caso?",
+   "Áreas de atuação",
+   "Sobre você",
+   "Equipe",
+   "Como funciona",
+   "Mapa e onde atende",
+   "Avaliações do Google"
+  ],
+  "capa": "Imagem ligada à área",
+  "efeitos": "Equilibrado",
+  "fundo": "Escuro",
+  "estilo": "Moderno",
+  "nsoc": "1",
+  "s1nome": "Paula Reis",
+  "s1oab": "MG 000.204",
+  "s1cargo": "Sócio(a)",
+  "s1desde": "2013",
+  "nao": "Não quero foto de martelo nem balança",
+  "glink": "https://share.google/exemploCamargoReis",
+  "tipo": "site"
+ },
+ "_logo": "/home/claude/site-completo/testes/arquivos/logo-azul.png",
+ "_foto": null
+}

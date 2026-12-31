@@ -1,0 +1,87 @@
+{
+ "cliente": "Helena Prado Advocacia Imobiliária",
+ "servico": "site",
+ "logo": "/home/claude/site-completo/testes/arquivos/logo-azul.png",
+ "logos": [],
+ "fotos": [],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Não",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Não",
+  "sexta": "Sim",
+  "sab": "Sim",
+  "dom7": "Não",
+  "atend": [
+   "Só com agendamento",
+   "Estacionamento"
+  ],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Não",
+  "tam": "Completo",
+  "pags": [
+   "O escritório",
+   "Perguntas frequentes",
+   "Contato",
+   "Blog"
+  ],
+  "gen": "Advogada",
+  "empresa": "Helena Prado Advocacia Imobiliária",
+  "resp": "Helena Prado",
+  "reg": "SP 000.102",
+  "zap": "(19) 90000-0002",
+  "email": "contato@helenaprado.exemplo",
+  "cep": "13010-000",
+  "rua": "Rua Barão de Jaguara",
+  "num": "900",
+  "compl": "sala 31",
+  "bairro": "Centro",
+  "cidade": "Campinas",
+  "uf": "SP",
+  "desde": "2015",
+  "form": "Direito\nEspecialização em Direito Imobiliário",
+  "hist": "Trabalho com imóveis em Campinas desde 2015: compra, venda, aluguel e regularização.",
+  "areas": [
+   "Direito Imobiliário"
+  ],
+  "servArea": {
+   "Direito Imobiliário": [
+    "Compra e venda",
+    "Usucapião",
+    "Despejo",
+    "Regularização de imóvel"
+   ]
+  },
+  "dest": [
+   "Direito Imobiliário"
+  ],
+  "home": [
+   "Qual é o seu caso?",
+   "Áreas de atuação",
+   "Sobre você",
+   "Como funciona",
+   "Perguntas frequentes",
+   "Mapa e onde atende"
+  ],
+  "capa": "Imagem ligada à área",
+  "efeitos": "Discreto",
+  "fundo": "Claro",
+  "estilo": "Sem preferência",
+  "saba": "09:00",
+  "sabf": "12:00",
+  "perg": "Preciso de advogado para comprar um imóvel?",
+  "tipo": "site"
+ },
+ "_logo": "/home/claude/site-completo/testes/arquivos/logo-azul.png",
+ "_foto": null
+}

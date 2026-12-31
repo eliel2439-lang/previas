@@ -1,0 +1,95 @@
+{
+ "cliente": "Moreira Lins Advocacia de Família",
+ "servico": "site",
+ "logo": "/home/claude/site-completo/testes/arquivos/logo-escuro.png",
+ "logos": [],
+ "fotos": [
+  "/home/claude/site-completo/testes/arquivos/retrato-escuro.jpg"
+ ],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Sim",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Não",
+  "sexta": "Não",
+  "sab": "Não",
+  "dom7": "Não",
+  "atend": [],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Não",
+  "tam": "Completo",
+  "pags": [
+   "O escritório",
+   "Perguntas frequentes",
+   "Contato",
+   "Blog"
+  ],
+  "gen": "Advogado",
+  "empresa": "Moreira Lins Advocacia de Família",
+  "resp": "Augusto Moreira Lins",
+  "reg": "PR 000.103",
+  "zap": "(41) 90000-0003",
+  "email": "contato@moreiralins.exemplo",
+  "cep": "80020-000",
+  "rua": "Rua XV de Novembro",
+  "num": "1200",
+  "compl": "conjunto 8",
+  "bairro": "Centro",
+  "cidade": "Curitiba",
+  "uf": "PR",
+  "desde": "2006",
+  "form": "Direito\nMestrado em Direito Civil",
+  "hist": "Atuo em Curitiba desde 2006 em divórcios, guarda e inventários.",
+  "frase": "Explico o caminho inteiro antes de dar o primeiro passo.",
+  "areas": [
+   "Direito de Família",
+   "Inventário e Sucessões"
+  ],
+  "servArea": {
+   "Direito de Família": [
+    "Divórcio",
+    "Guarda",
+    "Pensão alimentícia"
+   ],
+   "Inventário e Sucessões": [
+    "Inventário em cartório",
+    "Testamento"
+   ]
+  },
+  "dest": [
+   "Direito de Família"
+  ],
+  "home": [
+   "Qual é o seu caso?",
+   "Áreas de atuação",
+   "Sobre você",
+   "Números do escritório",
+   "Como funciona",
+   "Mapa e onde atende"
+  ],
+  "capa": "Minha foto",
+  "efeitos": "Equilibrado",
+  "fundo": "Escuro",
+  "estilo": "Clássico",
+  "nsoc": "1",
+  "s1nome": "Beatriz Lins",
+  "s1oab": "PR 000.203",
+  "s1cargo": "Associado(a)",
+  "s1form": "Direito",
+  "sexa": "09:00",
+  "sexf": "17:00",
+  "tipo": "site"
+ },
+ "_logo": "/home/claude/site-completo/testes/arquivos/logo-escuro.png",
+ "_foto": "/home/claude/site-completo/testes/arquivos/retrato-escuro.jpg"
+}

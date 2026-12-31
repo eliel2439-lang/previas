@@ -99,9 +99,9 @@ T['revista'] = dict(
  css='''
 .tpl-revista{--r:0px}.tpl-revista .bt{border-radius:0}.tpl-revista .cartao{border-radius:0}
 .tpl-revista h2{font-size:calc(var(--h2)*1.22);line-height:.98;letter-spacing:-.02em}.tpl-revista .sec .cab{border-top:1px solid var(--line);padding-top:1.4rem}
-.tpl-revista .olho{letter-spacing:.3em;font-size:.72rem}
+.tpl-revista .olho{letter-spacing:.26em;font-size:.8rem}
 .tq-revista{padding:clamp(120px,15vh,170px) 0 clamp(2.6rem,6vh,4.5rem)}
-.tq-cab{display:flex;justify-content:space-between;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--ink);font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-2)}
+.tq-cab{display:flex;justify-content:space-between;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--ink);font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-2)}
 .tq-revista .cp-h1{font-size:clamp(3rem,.6rem + 8.2vw,9.6rem);max-width:none;line-height:.9;letter-spacing:-.035em;margin:clamp(1.2rem,3.5vh,2.4rem) 0 clamp(1.6rem,4vh,3rem);text-wrap:balance}
 .tq-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);gap:clamp(1.4rem,3.4vw,3.4rem);align-items:start;border-top:1px solid var(--line);padding-top:1.6rem}
 .tq-c1 .cp-lead{margin:0;font-size:1.12rem;line-height:1.6}.tq-c1 .cp-lead::first-letter{font-family:var(--ft);font-size:3.6em;line-height:.8;float:left;padding:.08em .12em 0 0;color:var(--ac)}
@@ -151,11 +151,11 @@ T['luxo'] = dict(
 <div class="wrap tq-in"><div class="tq-selo" aria-hidden="true"><div class="tq-moeda"><span class="tq-anel a1"></span><span class="tq-anel a2"></span><span class="tq-face">{{marca}}</span></div></div>{{olho}}{{h1}}<span class="tq-fio" aria-hidden="true"></span>{{lead}}{{botoes}}</div></section>''',
  css='''
 .tpl-luxo{--r:0px}.tpl-luxo .bt{border-radius:0;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}.tpl-luxo .cartao{border-radius:0}
-.tpl-luxo h2{font-weight:400;letter-spacing:.01em}.tpl-luxo .olho{letter-spacing:.42em;font-size:.7rem}.tpl-luxo .olho::before{display:none}
+.tpl-luxo h2{font-weight:400;letter-spacing:.01em}.tpl-luxo .olho{letter-spacing:.36em;font-size:.8rem}.tpl-luxo .olho::before{display:none}
 .tpl-luxo .sec .cab h2::after{content:"";display:block;width:54px;height:1px;background:var(--ac);margin:1.2rem auto 0}
 .tq-luxo{position:relative;padding:clamp(104px,13.5vh,150px) 0 clamp(2.4rem,6vh,4.5rem);text-align:center;overflow:hidden;isolation:isolate}
 .tq-luxo .tq-in{display:flex;flex-direction:column;align-items:center}
-.tq-luxo .cp-h1{font-size:min(clamp(2.2rem,1rem + 3vw,4.4rem),7.2vh);margin-bottom:1rem;max-width:17ch;line-height:1.05;margin-inline:auto;font-weight:400}
+.tq-luxo .cp-h1{font-size:min(clamp(2.4rem,1rem + 3.2vw,4.6rem),8vh);margin-bottom:1rem;max-width:17ch;line-height:1.05;margin-inline:auto;font-weight:400}
 .tq-luxo .cp-lead{max-width:50ch;margin-inline:auto}.tq-luxo .cp-bts,.tq-luxo .cp-infos,.tq-luxo .cp-info{justify-content:center}.tq-luxo .cp-infos{display:flex;flex-direction:column;align-items:center}
 .tq-luxo .tq-fio{display:block;width:1px;height:clamp(22px,4vh,46px);background:linear-gradient(var(--ac),transparent);margin:0 auto 1.4rem;animation:tqFio 2.6s ease-in-out infinite alternate}
 @keyframes tqFio{from{transform:scaleY(.45);transform-origin:top}to{transform:scaleY(1);transform-origin:top}}
@@ -219,7 +219,7 @@ T['mosaico'] = dict(
 .tpl-mosaico{--r:16px}.tpl-mosaico .bt{border-radius:12px}
 .tpl-mosaico h1,.tpl-mosaico h2{font-family:var(--fx);font-weight:700;letter-spacing:-.035em;text-transform:none}.tpl-mosaico h1 em,.tpl-mosaico h2 em{font-family:var(--ft);font-weight:400;font-style:italic;letter-spacing:-.01em}
 .tq-mosaico{padding:clamp(112px,14vh,150px) 0 clamp(2.4rem,5vh,4rem)}.tq-tit .cp-lead{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tq-grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(150px,calc((100svh - 330px)/3));gap:14px}.tq-grade.n2,.tq-grade.n3{grid-auto-rows:minmax(200px,calc((100svh - 300px)/2))}.tq-grade .tq-acao{grid-row:auto;min-height:0;height:auto;align-self:start}
+.tq-grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(150px,calc((100svh - 330px)/3));gap:14px}.tq-grade.n2,.tq-grade.n3{grid-auto-rows:max(200px,calc((100svh - 300px)/2))}.tq-grade.n4,.tq-grade.n5{grid-auto-rows:max(150px,calc((100svh - 330px)/3))}.tq-tit{min-height:0;overflow:hidden}.tq-grade .tq-acao{grid-row:auto;min-height:0;height:auto;align-self:start}
 .tq-cel{position:relative;border-radius:20px;overflow:hidden}
 .tq-tit{grid-column:span 6;grid-row:span 2;display:flex;flex-direction:column;justify-content:center;padding:clamp(1.4rem,2.6vw,2.6rem);background:color-mix(in srgb,var(--ink) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--line)}
 .tq-mosaico .cp-h1{font-size:min(clamp(2rem,1rem + 2.3vw,3.3rem),6.6vh);max-width:13ch;line-height:1;margin-bottom:1rem}.tq-tit .cp-lead{margin:0;max-width:40ch}
@@ -256,6 +256,8 @@ T['historia'] = dict(
 .tpl-historia .capa .cp-h1{font-size:clamp(2.7rem,1rem + 5.4vw,6.4rem);line-height:.98;letter-spacing:-.025em}
 ''')
 
+COMUM = '''\n[class*="tpl-"] .pcab h1{text-wrap:balance}[class*="tpl-"] .olho{font-size:max(.8rem,12.8px)}@media (max-width:1100px) and (min-width:861px){[class*="tpl-"] .tp-nav li>a{min-height:44px;display:inline-flex;align-items:center}}@media (max-width:860px){section.pg[data-rota="contato"] .sec{padding-block:1.9rem}section.pg[data-rota="contato"] .fq-lista.fq-corta>.fq:nth-child(n+4){display:none}}[class*="tpl-"] .c-tpl .cp-h1{text-wrap:balance;hyphens:manual;overflow-wrap:normal}\n'''
+for _k in T: T[_k]['css'] = COMUM + T[_k]['css']
 ORDEM_IDS = ['camadas', 'cinema', 'revista', 'retrato', 'luxo', 'claro', 'mosaico', 'historia']
 ESTILO_DE = {k: v['estilos'] for k, v in T.items()}
 

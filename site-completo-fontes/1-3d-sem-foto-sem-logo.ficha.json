@@ -1,0 +1,84 @@
+{
+ "cliente": "Tavares Advocacia Trabalhista",
+ "servico": "site",
+ "logo": "",
+ "logos": [],
+ "fotos": [],
+ "formulario": "",
+ "respostas": {
+  "p": 13,
+  "max": 13,
+  "env": true,
+  "temsoc": "Não",
+  "temend": "Sim",
+  "onde": [
+   "Minha cidade e redondeza",
+   "Todo o Brasil, online"
+  ],
+  "abre": "09:00",
+  "fecha": "18:00",
+  "h24": "Só urgências, pelo WhatsApp",
+  "sexta": "Sim",
+  "sab": "Não",
+  "dom7": "Não",
+  "atend": [],
+  "temdom": "Não",
+  "cores": "Seguir as cores da logo",
+  "gtem": "Não",
+  "tam": "Completo",
+  "pags": [
+   "O escritório",
+   "Perguntas frequentes",
+   "Contato",
+   "Blog"
+  ],
+  "gen": "Advogado",
+  "empresa": "Tavares Advocacia Trabalhista",
+  "resp": "Rafael Tavares",
+  "reg": "SP 000.101",
+  "zap": "(13) 90000-0001",
+  "email": "contato@tavares.exemplo",
+  "cep": "11013-000",
+  "rua": "Rua do Comércio",
+  "num": "55",
+  "bairro": "Centro",
+  "cidade": "Santos",
+  "uf": "SP",
+  "desde": "2011",
+  "form": "Direito\nPós-graduação em Direito do Trabalho",
+  "hist": "Advogo em Santos desde 2011, sempre do lado do trabalhador.",
+  "frase": "Cada caso começa com uma conversa sem pressa.",
+  "areas": [
+   "Direito Trabalhista",
+   "Direito Previdenciário"
+  ],
+  "servArea": {
+   "Direito Trabalhista": [
+    "Rescisão",
+    "Horas extras",
+    "Reconhecimento de vínculo"
+   ],
+   "Direito Previdenciário": [
+    "Aposentadoria",
+    "Auxílio-doença"
+   ]
+  },
+  "dest": [
+   "Direito Trabalhista"
+  ],
+  "home": [
+   "Qual é o seu caso?",
+   "Áreas de atuação",
+   "Sobre você",
+   "Como funciona",
+   "Mapa e onde atende"
+  ],
+  "capa": "Sem preferência",
+  "efeitos": "Bastante 3D",
+  "fundo": "Sem preferência",
+  "estilo": "Sem preferência",
+  "tipo": "site"
+ },
+ "_logo": null,
+ "_foto": null
+}
