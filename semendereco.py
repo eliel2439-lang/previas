@@ -125,6 +125,7 @@ FR = [
     (r'(Advogad[oa][^<>"|.]{0,40}?) em %s ou on-line' % C_, r'\1: atendimento presencial ou on-line'),
     (r'(Advogad[oa][^<>"|.]{0,40}?) em %s e on-line' % C_, r'\1, presencial e on-line'),
 
+    (r'(?<=>)em %s e (?=<span class="nq">on-line)' % C_, 'presencial e '),
     (r'(?<=>)em %s e (?=on-line)' % C_, ''), (r'(?<=>)em %s ou (?=on-line)' % C_, ''),
     (r'(?<=>)Escritório em %s(?=<)' % C_, 'Escritório'),
     (r'(?<=>)Presencial em %s, (?=<em>on-line)' % C_, 'Presencial ou '),
@@ -152,7 +153,7 @@ def codigo(t):
         t = re.sub(r'(?<![%s])%s(?![%s])' % (L, E(c), L.lower()), 'cidade', t)
         t = re.sub(r'(?<![%s])%s(?![%s])' % (L, E(c.upper()), L), 'CIDADE', t)
     t = re.sub(r'(?<![a-z])%s(?![a-z])' % E(slug(CID)), 'cidade', t)
-    return frases(t)
+    return t if t.startswith('<style') else frases(t)  # CSS (com as fontes dentro) não tem frase: passar por aqui levava mais de 1 minuto
 # texto e atributos (fora de <style>, dos scripts de codigo e das imagens embutidas)
 partes = re.split(r'(<style[^>]*>.*?</style>|<script(?![^>]*(?:id="dados"|application/ld\+json))[^>]*>.*?</script>|data:[a-z/+;]+base64,[A-Za-z0-9+/=]+)', s, flags=re.S)
 s = ''.join((p if p.startswith('data:') else codigo(p)) if i % 2 else frases(p) for i, p in enumerate(partes))
@@ -170,7 +171,7 @@ def tit(m):
         return f'{m.group(1)}{m.group(2)},{m.group(3)}{m.group(4)}<span class="pw"><span class="pi" style="--i:{m.group(5)}">presencial </span></span>{m.group(6)}'
     return f'{m.group(1)}{m.group(2)}{m.group(8)}{m.group(3)}{m.group(4)}{m.group(6)}'
 s, log['titulos'] = TIT.subn(tit, s)
-s = re.sub(r'<span class="ln" style="--k:\d+"><span>em %s</span></span>' % C_, '', s)
+s = re.sub(r'<span class="ln" style="--k:\d+"><span>(?:em %s|\s*)</span></span>' % C_, '', s)
 open(ARQ, 'w', encoding='utf-8').write(s)
 print({k: v for k, v in log.items() if v})
 # ---------- 5. o que sobrou ----------

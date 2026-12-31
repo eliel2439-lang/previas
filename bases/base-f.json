@@ -1,37 +1,37 @@
 {
  "arquivo": "base-f.html",
- "marca": "Loreci Helena Bortolin Advocacia",
- "pessoa": "Loreci Helena Bortolin",
+ "marca": "Advocacia Gustavo Molonha",
+ "pessoa": "Gustavo Molonha",
  "titulo": "Dra.",
- "pessoa_curta": "Loreci Bortolin",
- "vcard_nome": "Bortolin%3BLoreci%20Helena",
- "vcf": "Loreci-Helena-Bortolin-Advocacia.vcf",
+ "pessoa_curta": "Gustavo Molonha",
+ "vcard_nome": "Molonha%3BGustavo",
+ "vcf": "Advocacia-Gustavo-Molonha.vcf",
  "arquivos": {
-  "og-loreci-helena-bortolin-advocacia.jpg": "og-{slug}.jpg"
+  "og-advocacia-gustavo-molonha.jpg": "og-{slug}.jpg"
  },
- "dominio": "lorecibortolin.adv.br",
- "iniciais": "LB",
+ "dominio": "gustavomolonha.adv.br",
+ "iniciais": "GM",
  "alt_marca": "Marca da advogada",
  "alt_foto": "Foto da advogada",
- "rua_longa": "Rua Marechal Deodoro",
- "rua_curta": "R. Mal. Deodoro",
- "numero": "[número]",
- "bairro": "Centro",
- "cep": "96400-400",
- "tel": "53999723029",
- "cidade": "Bagé",
- "uf": "RS",
- "estado": "Rio Grande do Sul",
- "regiao": null,
+ "rua_longa": "Avenida São Paulo",
+ "rua_curta": "Av. São Paulo",
+ "numero": "275",
+ "bairro": "[bairro]",
+ "cep": "86320-000",
+ "tel": "43998495705",
+ "cidade": "Congonhinhas",
+ "uf": "PR",
+ "estado": "Paraná",
+ "regiao": "Norte Pioneiro",
  "vizinhas": [
-  "Candiota",
-  "Dom Pedrito",
-  "Hulha Negra",
-  "Lavras do Sul"
+  "Santo Antônio do Paraíso",
+  "Cornélio Procópio",
+  "Nova Fátima",
+  "São Jerônimo da Serra"
  ],
  "extras": [
-  "Caçapava do Sul",
-  "Aceguá",
-  "Pinheiro Machado"
+  "Nova Santa Bárbara",
+  "Sapopema",
+  "Santa Cecília do Pavão"
  ]
 }

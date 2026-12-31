@@ -14,7 +14,9 @@ toks = [B['marca'], B['pessoa'], B['pessoa_curta'], B['cidade'], B['rua_longa'],
         tb[2:7] + '-' + tb[7:], tb, B['vcard_nome'].split('%3B')[0]] + B['vizinhas'] + B['extras'] + ([B['regiao']] if B.get('regiao') else [])
 toks += [w for w in B['pessoa'].split() if len(w) > 3]
 # rua e numero do modelo escritos de outro jeito (ex.: "rua clarisse de jesus ..." no texto de busca) e numero do endereco
-toks += [' '.join(norm(B['rua_longa']).split()[1:4])] + ([B['numero']] if '[' not in B['numero'] and len(B['numero']) > 4 else [])
+_rua = ' '.join(norm(B['rua_longa']).split()[1:4])  # rua com nome de estado ("Avenida São Paulo") não vale sozinha: o estado aparece em texto de lei
+import csv as _c0
+toks += ([] if _rua in {norm(r['nome']) for r in _c0.DictReader(open(f'{KIT}/dados/estados.csv', encoding='utf-8-sig'))} else [_rua]) + ([B['numero']] if '[' not in B['numero'] and len(B['numero']) > 4 else [])
 # o que tambem e dado do proprio cliente (mesmo estado, cidade vizinha em comum...) nao conta como sobra
 import os as _os
 _cj = sys.argv[2] + '.cidades.json'

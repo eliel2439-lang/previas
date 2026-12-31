@@ -143,6 +143,7 @@ if A:
     s = re.sub(r'<h1 class="cc-h1">.*?</h1>', '<h1 class="cc-h1">' + ''.join(f'<span class="ln" style="--k:{i}"><span>{l}</span></span>' for i, l in enumerate(A['h1'])) + '</h1>', s, count=1, flags=re.S)
     s = re.sub(r'(<p class="cc-sub">)[^<]*(</p>)', r'\g<1>%s\2' % A['sub'], s, count=1)
     s = re.sub(r'("@type": "LegalService", "name": "[^"]*", "description": ")[^"]*(")', r'\g<1>%s\2' % A['schema'], s, count=1)
+from perfil import perfil; s = perfil(s, C)  # pagina do advogado, so com formacao enviada pelo cliente
 open(OUT, 'w', encoding='utf-8').write(s)
 json.dump({'vizinhas': VIZ, 'extras': EXTRA}, open(OUT + '.cidades.json', 'w'), ensure_ascii=False)
 print('vizinhas', VIZ, 'extras', EXTRA)
