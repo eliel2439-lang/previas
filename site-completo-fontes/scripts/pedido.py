@@ -33,6 +33,7 @@ for(const e of [s,...s.querySelectorAll('*')].slice(0,900)){const c=getComputedS
  if(r.width<8||r.height<8||r.bottom<0||r.top>VH||c.visibility==='hidden'||+c.opacity<.05)continue;
  const m=t.slice(9,-1).split(',').map(Number);const proprio=Math.abs(m[11])>1e-6;if(!proprio&&!persp(e.parentElement||e))continue;
  const nz=Math.hypot(m[8],m[9],m[10])||1;const tilt=Math.acos(Math.max(-1,Math.min(1,Math.abs(m[10])/nz)))*180/Math.PI;const area=Math.min(r.width,VW)*Math.min(r.height,VH)/A;
+ if(tilt>75)continue;/* plano quase de perfil (porta aberta, cartão virado de lado) não é um plano inclinado à vista */
  if(area>=.06&&tilt>incl){incl=tilt;quem=(e.className||e.tagName).toString().slice(0,30)}
  if(area>=.03)zs.push(m[14])}
 const z=[...new Set(zs.map(v=>Math.round(v/8)*8))];const prof=z.length>=3?Math.max(...z)-Math.min(...z):0;
