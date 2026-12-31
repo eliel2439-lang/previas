@@ -22,7 +22,7 @@ if os.environ.get('FOTO_DUPLA'):  # foto de dupla/casal: centra entre os rostos 
         x1 = max(f[0] + f[2] for f in _fs); y1 = max(f[1] + f[3] for f in _fs)
         fx, fy, fw, fh = x0, y0, x1 - x0, y1 - y0
 gcx, gcy = fx + fw / 2, fy + fh / 2
-info = []
+info = []; ros = {}
 for i, r in enumerate(refs):
     W, H = r.size
     f = face(r)
@@ -69,5 +69,7 @@ for i, r in enumerate(refs):
         bg.alpha_composite(tmp)
     outp = bg if r.mode == 'RGBA' else bg.convert('RGB')
     outp.save(f'{out_dir}/{i:02d}.webp', 'WEBP', quality=82, method=6)
+    ros[i] = [round((ox + gcx * s_) / W, 4), round((oy + gcy * s_) / H, 4), round(fh * s_ / H, 4)]  # onde ficou o rosto: centro x, centro y e altura
     info.append((i, W, H, round(s_, 2)))
 print(info)
+json.dump(ros, open(f'{out_dir}/rostos.json', 'w'))

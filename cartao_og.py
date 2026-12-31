@@ -3,7 +3,7 @@ import re, sys, subprocess, json
 site, out, nome, sub = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 s = open(site, encoding='utf-8').read()
 ff = '\n'.join(re.findall(r'@font-face\{[^}]*\}', s))
-foto = re.search(r'<img alt="[^"]*" decoding="async" fetchpriority="high" height="1135" src="(data:image/[^"]+)"', s).group(1)
+foto = re.search(r'<img alt="[^"]*" decoding="async" fetchpriority="high" height="1135" (?:data-rosto="[^"]*" )?src="(data:image/[^"]+)"', s).group(1)
 h1 = re.search(r'<h1 class="cc-h1">(.*?)</h1>', s, re.S).group(1)
 h1 = re.sub(r'<(?!/?em)[^>]+>', ' ', h1); h1 = re.sub(r'\s+', ' ', h1).strip()
 html = f'''<!doctype html><html><head><meta charset="utf-8"><style>{ff}

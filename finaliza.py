@@ -11,7 +11,13 @@ else:  # sem foto: iniciais do cliente em todos os espacos de foto (nunca foto d
     subprocess.run(['python3', f'{KIT}/mono.py', SITE, C['iniciais'], C.get('nome_mono') or C['pessoa_curta'], f'{W}/fotos'], check=True)
 if True:
     it = iter(range(17))
-    s = re.sub(r'data:image/(?:webp|jpeg|png);base64,[A-Za-z0-9+/=]+', lambda m: 'data:image/webp;base64,' + base64.b64encode(open(f'{W}/fotos/{next(it):02d}.webp', 'rb').read()).decode(), s)
+    # com foto: cada imagem leva onde ficou o rosto (data-rosto), para o site enquadrar sem cortar nem cobrir o rosto no celular
+    ros = json.load(open(f'{W}/fotos/rostos.json')) if C.get('foto') and os.path.exists(f'{W}/fotos/rostos.json') else {}
+    s = re.sub(r' data-rosto="[^"]*"', '', s)
+    def troca(m):
+        k = next(it); r = ros.get(str(k)); u = 'data:image/webp;base64,' + base64.b64encode(open(f'{W}/fotos/{k:02d}.webp', 'rb').read()).decode()
+        return (f'data-rosto="{r[0]},{r[1]},{r[2]}" ' if r and m.group(1) else '') + (m.group(1) or '') + u
+    s = re.sub(r'(?<![\w-])(src=")?data:image/(?:webp|jpeg|png);base64,[A-Za-z0-9+/=]+', troca, s)
 open(SITE, 'w', encoding='utf-8').write(s)
 # zip do site (index.html na raiz)
 os.makedirs(f'{W}/zip', exist_ok=True); shutil.copy(SITE, f'{W}/zip/index.html')
