@@ -34,7 +34,7 @@ Modelo por área: no JSON do cliente, "modelo": "criminal" (etc.) ou "geral". Fe
 Sem foto: o finaliza.py põe as iniciais (mono.py) nos 17 espaços de foto.
 O passo a passo completo da rodada automática está em SKILL.md.
 
-Modelo geral (31/dez/2026): 58 páginas, preto e dourado com azul-noite e creme, páginas por problema, "Primeira consulta", "Para empresas" e
+Modelo geral (31/dez/2026): 57 páginas, preto e dourado com azul-noite e creme, páginas por problema, "Primeira consulta", "Para empresas" e
 "Documentos". Masculino e feminino saem do mesmo modelo. Página do advogado (rota o-advogado): só aparece se o JSON tiver
 "perfil": {"texto": [...], "formacao": [...], "atuacao": [...]}, com o que o cliente mandou; sem isso não entra.
 Conferir a cada mudança de lei: jornada (EC 141/2026: 42 h desde 16/12/2026 e 40 h em 16/12/2027) em "Horas extras" e "Para empresas".
