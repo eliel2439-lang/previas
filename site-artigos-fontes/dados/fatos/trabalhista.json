@@ -1,0 +1,1049 @@
+{
+ "area": "trabalhista",
+ "nome": "Direito Trabalhista",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na CLT compilada do Planalto. O texto é paráfrase fiel do resumo da página. Convenção coletiva da categoria pode dar mais do que a lei: o artigo sempre avisa.",
+ "fatos": [
+  {
+   "id": "jor-8h",
+   "t": "A jornada normal de trabalho é de até 8 horas por dia, salvo limite diferente fixado expressamente.",
+   "lei": "CLT, art. 58",
+   "arts": [
+    "58"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "8 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jor-minutos",
+   "t": "Variações de até 5 minutos na marcação do ponto não contam como hora extra, respeitado o limite de 10 minutos por dia.",
+   "lei": "CLT, art. 58, § 1º",
+   "arts": [
+    "58"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 minutos",
+    "10 minutos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jor-deslocamento",
+   "t": "O tempo de deslocamento entre a casa e o trabalho não entra na jornada.",
+   "lei": "CLT, art. 58, § 2º",
+   "arts": [
+    "58"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "he-limite",
+   "t": "A jornada pode ser acrescida de até 2 horas extras por dia, por acordo individual, convenção ou acordo coletivo.",
+   "lei": "CLT, art. 59",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "he-50",
+   "t": "A hora extra é paga com acréscimo de pelo menos 50% sobre a hora normal.",
+   "lei": "CLT, art. 59, § 1º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bh-coletivo",
+   "t": "O banco de horas previsto em acordo ou convenção coletiva permite compensar as horas em até 1 ano, sem passar de 10 horas de trabalho por dia.",
+   "lei": "CLT, art. 59, § 2º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano",
+    "10 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bh-rescisao",
+   "t": "Na rescisão, as horas do banco que não foram compensadas são pagas como horas extras.",
+   "lei": "CLT, art. 59, § 3º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bh-individual",
+   "t": "O banco de horas também pode ser combinado por acordo individual escrito, desde que a compensação aconteça em até 6 meses.",
+   "lei": "CLT, art. 59, § 5º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bh-mes",
+   "t": "A compensação de horas dentro do mesmo mês pode ser combinada por acordo individual, até sem documento escrito.",
+   "lei": "CLT, art. 59, § 6º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "j1236",
+   "t": "A jornada de 12 horas seguidas por 36 horas de descanso pode ser combinada por acordo individual escrito, convenção ou acordo coletivo.",
+   "lei": "CLT, art. 59-A",
+   "arts": [
+    "59-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 horas",
+    "36 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desc-11h",
+   "t": "Entre uma jornada e outra deve haver um intervalo mínimo de 11 horas seguidas.",
+   "lei": "CLT, art. 66",
+   "arts": [
+    "66"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "11 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desc-semanal",
+   "t": "O descanso semanal é de 24 horas seguidas e deve coincidir com o domingo, salvo exceções.",
+   "lei": "CLT, art. 67",
+   "arts": [
+    "67"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "24 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "int-1h",
+   "t": "Quem trabalha mais de 6 horas seguidas tem direito a um intervalo para descanso ou refeição de no mínimo 1 hora.",
+   "lei": "CLT, art. 71",
+   "arts": [
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 horas",
+    "1 hora",
+    "2 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "int-15",
+   "t": "Na jornada de mais de 4 e até 6 horas, o intervalo obrigatório é de 15 minutos.",
+   "lei": "CLT, art. 71, § 1º",
+   "arts": [
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "4 horas",
+    "15 minutos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "int-fora",
+   "t": "Os intervalos de descanso não entram na contagem da jornada.",
+   "lei": "CLT, art. 71, § 2º",
+   "arts": [
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "int-nao-dado",
+   "t": "Se o intervalo mínimo não for concedido, ou for concedido só em parte, o empregador paga o período suprimido com acréscimo de 50%, como indenização.",
+   "lei": "CLT, art. 71, § 4º",
+   "arts": [
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "not-20",
+   "t": "O trabalho noturno é pago com acréscimo de pelo menos 20% sobre a hora diurna.",
+   "lei": "CLT, art. 73",
+   "arts": [
+    "73"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "20%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "not-hora",
+   "t": "A hora noturna é contada como 52 minutos e 30 segundos.",
+   "lei": "CLT, art. 73, § 1º",
+   "arts": [
+    "73"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "52 minutos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "not-horario",
+   "t": "Para a CLT, é noturno o trabalho feito entre as 22 horas de um dia e as 5 horas do dia seguinte.",
+   "lei": "CLT, art. 73, § 2º",
+   "arts": [
+    "73"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "22 horas",
+    "5 horas"
+   ],
+   "obs": "Vale para o trabalho urbano; o rural tem regra própria, não lida.",
+   "status": "ok"
+  },
+  {
+   "id": "ins-graus",
+   "t": "O trabalho em condições insalubres acima dos limites de tolerância dá direito a adicional de 40%, 20% ou 10% do salário mínimo, conforme o grau máximo, médio ou mínimo.",
+   "lei": "CLT, art. 192",
+   "arts": [
+    "192"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "40%",
+    "20%",
+    "10%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "per-30",
+   "t": "O trabalho em condições perigosas dá direito a adicional de 30% sobre o salário, sem contar gratificações, prêmios e participação nos lucros.",
+   "lei": "CLT, art. 193, § 1º",
+   "arts": [
+    "193"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "per-quais",
+   "t": "A lei considera perigosas as atividades com exposição permanente a inflamáveis, explosivos ou energia elétrica, as de segurança pessoal ou patrimonial com risco de violência e as feitas em motocicleta.",
+   "lei": "CLT, art. 193, caput e § 4º",
+   "arts": [
+    "193"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "per-opcao",
+   "t": "Quem tem direito aos dois adicionais pode optar pelo de insalubridade, se for o caso.",
+   "lei": "CLT, art. 193, § 2º",
+   "arts": [
+    "193"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-direito",
+   "t": "Todo empregado tem direito a férias a cada ano, sem perder a remuneração.",
+   "lei": "CLT, art. 129",
+   "arts": [
+    "129"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-30",
+   "t": "Depois de cada 12 meses de contrato, as férias são de 30 dias corridos para quem teve até 5 faltas; com mais faltas, o período diminui.",
+   "lei": "CLT, art. 130",
+   "arts": [
+    "130"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses",
+    "30 dias",
+    "5 faltas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-quando",
+   "t": "As férias são concedidas pelo empregador nos 12 meses seguintes à data em que o direito foi adquirido.",
+   "lei": "CLT, art. 134",
+   "arts": [
+    "134"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-fracionar",
+   "t": "Com a concordância do empregado, as férias podem ser divididas em até três períodos: um de pelo menos 14 dias corridos e os demais de pelo menos 5 dias cada.",
+   "lei": "CLT, art. 134, § 1º",
+   "arts": [
+    "134"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "14 dias",
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-inicio",
+   "t": "As férias não podem começar nos dois dias que antecedem feriado ou dia de descanso semanal.",
+   "lei": "CLT, art. 134, § 3º",
+   "arts": [
+    "134"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-dobro",
+   "t": "Férias concedidas depois do prazo são pagas em dobro.",
+   "lei": "CLT, art. 137",
+   "arts": [
+    "137"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-abono",
+   "t": "O empregado pode converter um terço das férias em dinheiro.",
+   "lei": "CLT, art. 143",
+   "arts": [
+    "143"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fer-pagamento",
+   "t": "O pagamento das férias deve ser feito até 2 dias antes do início do período.",
+   "lei": "CLT, art. 145",
+   "arts": [
+    "145"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ctps-5dias",
+   "t": "O empregador tem 5 dias úteis para anotar na carteira de trabalho a admissão, a remuneração e as condições especiais.",
+   "lei": "CLT, art. 29",
+   "arts": [
+    "29"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ctps-acesso",
+   "t": "O trabalhador deve ter acesso às informações da sua carteira em até 48 horas depois da anotação.",
+   "lei": "CLT, art. 29",
+   "arts": [
+    "29"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "48 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ctps-desabono",
+   "t": "O empregador não pode fazer anotações desabonadoras na carteira de trabalho.",
+   "lei": "CLT, art. 29",
+   "arts": [
+    "29"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-obrigatorio",
+   "t": "O registro dos empregados é obrigatório para todos os trabalhadores.",
+   "lei": "CLT, art. 41",
+   "arts": [
+    "41"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "A lei prevê multa por empregado sem registro; não citar o valor.",
+   "status": "ok"
+  },
+  {
+   "id": "presc-5",
+   "t": "Os créditos trabalhistas prescrevem em 5 anos.",
+   "lei": "CLT, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-2",
+   "t": "Depois do fim do contrato, o prazo para entrar com a ação é de 2 anos.",
+   "lei": "CLT, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-anotacao",
+   "t": "A prescrição não se aplica às ações que pedem anotações para fins de prova na Previdência Social.",
+   "lei": "CLT, art. 11, § 1º",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-interrompe",
+   "t": "A prescrição só é interrompida pelo ajuizamento de reclamação trabalhista, e apenas para os pedidos idênticos.",
+   "lei": "CLT, art. 11, § 3º",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resc-10dias",
+   "t": "No fim do contrato, o empregador tem até 10 dias para entregar os documentos e pagar as verbas rescisórias.",
+   "lei": "CLT, art. 477, § 6º",
+   "arts": [
+    "477"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resc-multa",
+   "t": "O atraso no pagamento das verbas rescisórias gera multa em favor do empregado no valor de um salário, salvo se ele próprio causou o atraso.",
+   "lei": "CLT, art. 477, § 8º",
+   "arts": [
+    "477"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resc-anota",
+   "t": "Na extinção do contrato, o empregador anota a carteira e comunica a dispensa aos órgãos competentes.",
+   "lei": "CLT, art. 477",
+   "arts": [
+    "477"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jc-lista",
+   "t": "A justa causa só existe nas hipóteses listadas na lei, como improbidade, mau procedimento, desídia, embriaguez habitual ou em serviço, indisciplina, insubordinação e abandono de emprego.",
+   "lei": "CLT, art. 482",
+   "arts": [
+    "482"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jc-outras",
+   "t": "Também estão na lista da justa causa a violação de segredo da empresa, a ofensa à honra ou agressão no serviço, a condenação criminal definitiva e a perda da habilitação exigida para a profissão por conduta dolosa.",
+   "lei": "CLT, art. 482",
+   "arts": [
+    "482"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ri-hipoteses",
+   "t": "O empregado pode considerar o contrato rescindido e pedir indenização quando o empregador exige serviço excessivo ou proibido, trata com rigor excessivo, expõe a perigo manifesto, descumpre as obrigações do contrato, ofende a honra ou agride.",
+   "lei": "CLT, art. 483",
+   "arts": [
+    "483"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ri-permanece",
+   "t": "Em algumas hipóteses de rescisão indireta, como o descumprimento das obrigações do contrato, o empregado pode pedir a rescisão continuando ou não no serviço.",
+   "lei": "CLT, art. 483, § 3º",
+   "arts": [
+    "483"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ac-metade",
+   "t": "Na rescisão por acordo entre empregado e empregador, o aviso prévio indenizado e a indenização sobre o FGTS são pagos pela metade, e as demais verbas, por inteiro.",
+   "lei": "CLT, art. 484-A",
+   "arts": [
+    "484-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ac-fgts",
+   "t": "Na rescisão por acordo, o empregado pode sacar até 80% do FGTS.",
+   "lei": "CLT, art. 484-A, § 1º",
+   "arts": [
+    "484-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "80%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ac-seguro",
+   "t": "A rescisão por acordo não dá direito ao seguro-desemprego.",
+   "lei": "CLT, art. 484-A, § 2º",
+   "arts": [
+    "484-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "av-30",
+   "t": "O aviso prévio é de 30 dias para quem recebe por quinzena ou por mês.",
+   "lei": "CLT, art. 487",
+   "arts": [
+    "487"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "O texto da CLT ainda traz 8 dias para pagamento semanal e não traz o aviso proporcional ao tempo de serviço (lei própria, não lida): não citar 8 dias nem o proporcional.",
+   "status": "ok"
+  },
+  {
+   "id": "av-indireta",
+   "t": "O aviso prévio também é devido na rescisão indireta.",
+   "lei": "CLT, art. 487, § 4º",
+   "arts": [
+    "487"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "av-reducao",
+   "t": "Quando a dispensa parte do empregador, a jornada durante o aviso é reduzida em 2 horas por dia sem perda de salário, ou o empregado pode faltar 7 dias corridos.",
+   "lei": "CLT, art. 488",
+   "arts": [
+    "488"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 horas",
+    "7 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ex-90",
+   "t": "O contrato de experiência não pode passar de 90 dias.",
+   "lei": "CLT, art. 445, parágrafo único",
+   "arts": [
+    "445"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inter-o-que",
+   "t": "O contrato intermitente é a prestação de serviços com subordinação, mas não contínua, em que se alternam períodos de trabalho e de inatividade.",
+   "lei": "CLT, art. 443, § 3º",
+   "arts": [
+    "443"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inter-escrito",
+   "t": "O contrato intermitente deve ser feito por escrito e informar o valor da hora, que não pode ser menor que o mínimo por hora nem que o pago a quem faz a mesma função.",
+   "lei": "CLT, art. 452-A",
+   "arts": [
+    "452-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inter-convocacao",
+   "t": "No contrato intermitente, a convocação é feita com pelo menos 3 dias corridos de antecedência, e o empregado tem 1 dia útil para responder; o silêncio vale como recusa.",
+   "lei": "CLT, art. 452-A, §§ 1º e 2º",
+   "arts": [
+    "452-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 dias",
+    "1 dia"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inter-pagamento",
+   "t": "Ao fim de cada período de trabalho intermitente, o empregado recebe a remuneração, as férias proporcionais com um terço, o décimo terceiro proporcional, o repouso semanal e os adicionais.",
+   "lei": "CLT, art. 452-A, § 6º",
+   "arts": [
+    "452-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inter-inatividade",
+   "t": "O período de inatividade do contrato intermitente não é tempo à disposição do empregador.",
+   "lei": "CLT, art. 452-A, § 5º",
+   "arts": [
+    "452-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "eq-igual",
+   "t": "Para função idêntica, no mesmo empregador e no mesmo estabelecimento, o salário deve ser igual, sem distinção de sexo, etnia, nacionalidade ou idade.",
+   "lei": "CLT, art. 461",
+   "arts": [
+    "461"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "eq-tempo",
+   "t": "A igualdade salarial vale entre pessoas com diferença de até 4 anos de serviço para o mesmo empregador e de até 2 anos na função.",
+   "lei": "CLT, art. 461, § 1º",
+   "arts": [
+    "461"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "4 anos",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "eq-carreira",
+   "t": "A regra da igualdade salarial não se aplica quando a empresa tem quadro de carreira ou plano de cargos e salários.",
+   "lei": "CLT, art. 461, § 2º",
+   "arts": [
+    "461"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "eq-discriminacao",
+   "t": "A discriminação salarial por sexo ou etnia gera direito a indenização por dano moral.",
+   "lei": "CLT, art. 461, § 6º",
+   "arts": [
+    "461"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "A lei prevê multa; não citar o valor.",
+   "status": "ok"
+  },
+  {
+   "id": "fal-luto",
+   "t": "O empregado pode faltar sem perder o salário por até 2 dias seguidos em caso de falecimento de cônjuge, ascendente, descendente ou irmão.",
+   "lei": "CLT, art. 473",
+   "arts": [
+    "473"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-casamento",
+   "t": "O casamento dá direito a 3 dias seguidos de falta sem desconto.",
+   "lei": "CLT, art. 473",
+   "arts": [
+    "473"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-nascimento",
+   "t": "O nascimento de filho, a adoção ou a guarda compartilhada dão direito a 5 dias seguidos de falta sem desconto.",
+   "lei": "CLT, art. 473",
+   "arts": [
+    "473"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-outras",
+   "t": "A lei também abona a falta de 1 dia a cada 12 meses para doação de sangue e de até 3 dias por ano para exames preventivos de câncer.",
+   "lei": "CLT, art. 473",
+   "arts": [
+    "473"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 dia",
+    "12 meses",
+    "3 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "tele-o-que",
+   "t": "Teletrabalho é a prestação de serviços fora das dependências do empregador, com uso de tecnologia, e o comparecimento à empresa para atividades específicas não muda o regime.",
+   "lei": "CLT, art. 75-B",
+   "arts": [
+    "75-B"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "tele-custos",
+   "t": "A responsabilidade pelos equipamentos, pela estrutura e pelo reembolso das despesas do teletrabalho deve estar prevista em contrato escrito.",
+   "lei": "CLT, art. 75-D",
+   "arts": [
+    "75-D"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alt-contrato",
+   "t": "A alteração do contrato de trabalho só é válida com o consentimento dos dois e se não causar prejuízo ao empregado.",
+   "lei": "CLT, art. 468",
+   "arts": [
+    "468"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desc-salario",
+   "t": "Descontos no salário são proibidos, salvo adiantamentos, previsão em lei ou em contrato coletivo; em caso de dano, o desconto só vale se combinado ou se houve dolo.",
+   "lei": "CLT, art. 462",
+   "arts": [
+    "462"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-fgts-40",
+   "assunto": "Multa de 40% do FGTS na dispensa sem justa causa e regras de saque",
+   "porque": "Lei 8.036/1990 não foi lida na fonte."
+  },
+  {
+   "id": "p-aviso-proporcional",
+   "assunto": "Aviso prévio proporcional ao tempo de serviço (3 dias por ano)",
+   "porque": "Lei 12.506/2011 não foi lida na fonte."
+  },
+  {
+   "id": "p-13",
+   "assunto": "Décimo terceiro salário: prazos das parcelas",
+   "porque": "Leis 4.090/1962 e 4.749/1965 não foram lidas."
+  },
+  {
+   "id": "p-gestante",
+   "assunto": "Estabilidade da gestante e licença-maternidade",
+   "porque": "ADCT art. 10 e CLT arts. 391-A e 392 não apareceram nos trechos lidos."
+  },
+  {
+   "id": "p-acidente",
+   "assunto": "Estabilidade depois de acidente de trabalho e auxílio do INSS",
+   "porque": "Lei 8.213/1991 não foi lida."
+  },
+  {
+   "id": "p-seguro",
+   "assunto": "Seguro-desemprego: quem tem direito e quantas parcelas",
+   "porque": "Lei 7.998/1990 não foi lida."
+  },
+  {
+   "id": "p-vinculo",
+   "assunto": "Requisitos do vínculo de emprego (arts. 2º e 3º da CLT) e pejotização",
+   "porque": "Os artigos não foram pedidos na leitura; há decisões do STF sobre o tema."
+  },
+  {
+   "id": "p-gratuidade",
+   "assunto": "Justiça gratuita e honorários no processo trabalhista (arts. 790 e 791-A)",
+   "porque": "Não lidos; há decisão do STF que mexeu nessas regras."
+  }
+ ]
+}

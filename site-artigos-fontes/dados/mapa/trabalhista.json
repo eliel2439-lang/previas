@@ -1,0 +1,650 @@
+{
+ "area": "trabalhista",
+ "nome": "Direito Trabalhista",
+ "casa": [
+  "trabalh",
+  "emprego",
+  "clt"
+ ],
+ "artigos": [
+  {
+   "id": "guia-trabalhista",
+   "papel": "principal",
+   "busca": "direitos trabalhistas",
+   "titulo": "Direitos trabalhistas: o que a CLT garante do primeiro dia à rescisão",
+   "perguntas": [
+    "Quais são os direitos básicos de quem tem carteira assinada?",
+    "Como funcionam jornada e horas extras?",
+    "Como ficam as férias?",
+    "O que o empregador paga na rescisão?",
+    "Qual é o prazo para cobrar na Justiça?"
+   ],
+   "fatos": [
+    "ctps-5dias",
+    "jor-8h",
+    "he-50",
+    "int-1h",
+    "fer-30",
+    "fer-dobro",
+    "not-20",
+    "resc-10dias",
+    "resc-multa",
+    "jc-lista",
+    "ac-metade",
+    "av-30",
+    "presc-5",
+    "presc-2",
+    "ex-90"
+   ],
+   "liga": [
+    "horas-extras",
+    "ferias",
+    "verbas-rescisorias",
+    "prazo-acao-trabalhista",
+    "justa-causa",
+    "trabalho-sem-registro"
+   ],
+   "angulos": [
+    "quem acabou de ser demitido e quer conferir o que recebeu",
+    "quem está empregado e desconfia que algo não é pago certo",
+    "quem vai começar num emprego e quer saber o que a lei garante"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "horas-extras",
+   "papel": "apoio",
+   "busca": "horas extras como funciona",
+   "titulo": "Horas extras: quanto a lei manda pagar e qual é o limite",
+   "perguntas": [
+    "O que conta como hora extra?",
+    "Quanto vale a hora extra?",
+    "Existe limite por dia?",
+    "Minutos a mais no ponto contam?",
+    "O tempo de deslocamento entra?"
+   ],
+   "fatos": [
+    "jor-8h",
+    "he-limite",
+    "he-50",
+    "jor-minutos",
+    "jor-deslocamento",
+    "bh-rescisao",
+    "int-nao-dado"
+   ],
+   "liga": [
+    "banco-de-horas",
+    "intervalo-descanso",
+    "adicional-noturno",
+    "prazo-acao-trabalhista"
+   ],
+   "angulos": [
+    "quem faz hora extra toda semana e não vê no holerite",
+    "quem bate ponto e trabalha depois de registrar a saída",
+    "quem foi demitido e quer cobrar as horas extras"
+   ],
+   "chaves": [
+    "hora extra",
+    "horas extras",
+    "jornada"
+   ]
+  },
+  {
+   "id": "banco-de-horas",
+   "papel": "apoio",
+   "busca": "banco de horas como funciona",
+   "titulo": "Banco de horas: como funciona e quando as horas têm de ser pagas",
+   "perguntas": [
+    "O que é banco de horas?",
+    "Precisa de acordo escrito?",
+    "Em quanto tempo as horas têm de ser compensadas?",
+    "O que acontece com o saldo na rescisão?",
+    "Existe limite de horas por dia?"
+   ],
+   "fatos": [
+    "bh-coletivo",
+    "bh-individual",
+    "bh-mes",
+    "bh-rescisao",
+    "he-limite",
+    "he-50"
+   ],
+   "liga": [
+    "horas-extras",
+    "intervalo-descanso",
+    "verbas-rescisorias"
+   ],
+   "angulos": [
+    "quem tem saldo de horas e nunca consegue folgar",
+    "quem saiu da empresa com horas no banco",
+    "quem assinou um acordo de banco de horas sem entender"
+   ],
+   "chaves": [
+    "banco de horas",
+    "compensa"
+   ]
+  },
+  {
+   "id": "intervalo-descanso",
+   "papel": "apoio",
+   "busca": "intervalo de almoço e descanso entre jornadas",
+   "titulo": "Intervalo de almoço e descanso: o que a CLT garante",
+   "perguntas": [
+    "Quanto tempo de almoço a lei garante?",
+    "E quem trabalha até 6 horas?",
+    "O que acontece se a empresa não dá o intervalo?",
+    "Qual é o descanso entre um dia e outro?",
+    "E o descanso semanal?"
+   ],
+   "fatos": [
+    "int-1h",
+    "int-15",
+    "int-fora",
+    "int-nao-dado",
+    "desc-11h",
+    "desc-semanal"
+   ],
+   "liga": [
+    "horas-extras",
+    "jornada-12x36",
+    "adicional-noturno"
+   ],
+   "angulos": [
+    "quem almoça em 20 minutos na bancada",
+    "quem sai tarde e entra cedo no dia seguinte",
+    "quem trabalha aos domingos"
+   ],
+   "chaves": [
+    "intervalo",
+    "almoco",
+    "intrajornada",
+    "descanso"
+   ]
+  },
+  {
+   "id": "jornada-12x36",
+   "papel": "apoio",
+   "busca": "jornada 12x36",
+   "titulo": "Jornada 12x36: quando é válida e o que muda no descanso",
+   "perguntas": [
+    "O que é a jornada 12x36?",
+    "Precisa de acordo?",
+    "Como ficam os intervalos?",
+    "E o descanso semanal?"
+   ],
+   "fatos": [
+    "j1236",
+    "desc-11h",
+    "desc-semanal",
+    "int-1h",
+    "int-nao-dado",
+    "not-20"
+   ],
+   "liga": [
+    "intervalo-descanso",
+    "adicional-noturno",
+    "horas-extras"
+   ],
+   "angulos": [
+    "quem trabalha em portaria, hospital ou vigilância",
+    "quem foi colocado em 12x36 sem assinar nada",
+    "quem faz 12x36 à noite"
+   ],
+   "chaves": [
+    "12x36",
+    "escala",
+    "plantao"
+   ]
+  },
+  {
+   "id": "adicional-noturno",
+   "papel": "apoio",
+   "busca": "adicional noturno",
+   "titulo": "Adicional noturno: quem tem direito e como a hora é contada",
+   "perguntas": [
+    "Qual é o horário noturno?",
+    "De quanto é o adicional?",
+    "A hora noturna é menor?",
+    "Quem faz 12x36 à noite recebe?"
+   ],
+   "fatos": [
+    "not-20",
+    "not-hora",
+    "not-horario",
+    "j1236",
+    "he-50"
+   ],
+   "liga": [
+    "horas-extras",
+    "jornada-12x36",
+    "intervalo-descanso"
+   ],
+   "angulos": [
+    "quem trabalha de madrugada e recebe igual ao turno do dia",
+    "quem entra à tarde e sai depois das 22 horas",
+    "quem mudou do turno da noite para o dia"
+   ],
+   "chaves": [
+    "noturno",
+    "madrugada"
+   ]
+  },
+  {
+   "id": "insalubridade-periculosidade",
+   "papel": "apoio",
+   "busca": "insalubridade e periculosidade",
+   "titulo": "Insalubridade e periculosidade: a diferença e os percentuais",
+   "perguntas": [
+    "O que é insalubridade?",
+    "O que é periculosidade?",
+    "Quais são os percentuais?",
+    "Dá para receber os dois?",
+    "Quem trabalha de moto tem direito?"
+   ],
+   "fatos": [
+    "ins-graus",
+    "per-30",
+    "per-quais",
+    "per-opcao"
+   ],
+   "liga": [
+    "horas-extras",
+    "adicional-noturno",
+    "prazo-acao-trabalhista"
+   ],
+   "angulos": [
+    "quem trabalha com produtos químicos, ruído ou calor",
+    "quem trabalha de moto, com eletricidade ou em vigilância",
+    "quem recebe um adicional e acha que devia receber o outro"
+   ],
+   "chaves": [
+    "insalubr",
+    "periculos",
+    "motoboy",
+    "adicional"
+   ]
+  },
+  {
+   "id": "ferias",
+   "papel": "apoio",
+   "busca": "férias CLT como funciona",
+   "titulo": "Férias: quantos dias, quando tirar e quando são pagas em dobro",
+   "perguntas": [
+    "Quantos dias de férias a lei garante?",
+    "Quem escolhe a data?",
+    "Dá para dividir as férias?",
+    "Quando o pagamento tem de ser feito?",
+    "O que acontece se a empresa atrasa as férias?",
+    "Posso vender parte das férias?"
+   ],
+   "fatos": [
+    "fer-direito",
+    "fer-30",
+    "fer-quando",
+    "fer-fracionar",
+    "fer-inicio",
+    "fer-dobro",
+    "fer-abono",
+    "fer-pagamento"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "faltas-justificadas",
+    "prazo-acao-trabalhista"
+   ],
+   "angulos": [
+    "quem está há mais de um ano sem férias",
+    "quem quer dividir as férias em partes",
+    "quem saiu da empresa com férias vencidas"
+   ],
+   "chaves": [
+    "ferias"
+   ]
+  },
+  {
+   "id": "trabalho-sem-registro",
+   "papel": "apoio",
+   "busca": "trabalhar sem carteira assinada",
+   "titulo": "Trabalho sem carteira assinada: o que a lei exige do empregador",
+   "perguntas": [
+    "Em quanto tempo a carteira tem de ser anotada?",
+    "O registro é obrigatório?",
+    "Existe prazo para cobrar o registro?",
+    "O que o empregador não pode escrever na carteira?"
+   ],
+   "fatos": [
+    "ctps-5dias",
+    "ctps-acesso",
+    "ctps-desabono",
+    "reg-obrigatorio",
+    "presc-anotacao",
+    "presc-2",
+    "presc-5"
+   ],
+   "liga": [
+    "prazo-acao-trabalhista",
+    "verbas-rescisorias",
+    "horas-extras"
+   ],
+   "angulos": [
+    "quem trabalhou meses sem registro",
+    "quem teve a carteira assinada com data ou salário errado",
+    "quem precisa do tempo de trabalho para a aposentadoria"
+   ],
+   "chaves": [
+    "sem registro",
+    "carteira",
+    "vinculo",
+    "ctps"
+   ]
+  },
+  {
+   "id": "prazo-acao-trabalhista",
+   "papel": "apoio",
+   "busca": "prazo para entrar com ação trabalhista",
+   "titulo": "Prazo para ação trabalhista: os 2 anos e os 5 anos da lei",
+   "perguntas": [
+    "Qual é o prazo depois de sair da empresa?",
+    "Até onde dá para cobrar para trás?",
+    "O prazo para pedir a anotação da carteira é o mesmo?",
+    "O que interrompe o prazo?"
+   ],
+   "fatos": [
+    "presc-2",
+    "presc-5",
+    "presc-anotacao",
+    "presc-interrompe",
+    "resc-10dias"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "trabalho-sem-registro",
+    "horas-extras"
+   ],
+   "angulos": [
+    "quem saiu da empresa há mais de um ano",
+    "quem ainda está empregado e quer saber o que já perdeu",
+    "quem já entrou com uma ação e pensa em outra"
+   ],
+   "chaves": [
+    "prazo",
+    "prescri"
+   ]
+  },
+  {
+   "id": "verbas-rescisorias",
+   "papel": "apoio",
+   "busca": "prazo para pagar a rescisão",
+   "titulo": "Rescisão: o prazo de pagamento e a multa por atraso",
+   "perguntas": [
+    "Em quantos dias a rescisão tem de ser paga?",
+    "O que acontece se a empresa atrasa?",
+    "Quais documentos o empregador entrega?",
+    "E o aviso prévio?"
+   ],
+   "fatos": [
+    "resc-10dias",
+    "resc-multa",
+    "resc-anota",
+    "av-30",
+    "av-reducao",
+    "bh-rescisao",
+    "fer-dobro"
+   ],
+   "liga": [
+    "justa-causa",
+    "demissao-por-acordo",
+    "prazo-acao-trabalhista",
+    "aviso-previo"
+   ],
+   "angulos": [
+    "quem foi demitido e ainda não recebeu",
+    "quem recebeu menos do que esperava",
+    "quem pediu demissão e quer saber o que tem a receber"
+   ],
+   "chaves": [
+    "rescis",
+    "verbas",
+    "demiss",
+    "demitid"
+   ]
+  },
+  {
+   "id": "justa-causa",
+   "papel": "apoio",
+   "busca": "demissão por justa causa",
+   "titulo": "Justa causa: os motivos que a lei aceita",
+   "perguntas": [
+    "O que é justa causa?",
+    "Quais são os motivos previstos na lei?",
+    "Qualquer falta vira justa causa?",
+    "E quando a falta é da empresa?"
+   ],
+   "fatos": [
+    "jc-lista",
+    "jc-outras",
+    "ri-hipoteses",
+    "resc-10dias",
+    "resc-anota"
+   ],
+   "liga": [
+    "rescisao-indireta",
+    "verbas-rescisorias",
+    "prazo-acao-trabalhista"
+   ],
+   "angulos": [
+    "quem foi demitido por justa causa e discorda",
+    "quem recebeu advertências e teme a justa causa",
+    "quem foi acusado de abandono de emprego"
+   ],
+   "chaves": [
+    "justa causa",
+    "abandono"
+   ]
+  },
+  {
+   "id": "rescisao-indireta",
+   "papel": "apoio",
+   "busca": "rescisão indireta",
+   "titulo": "Rescisão indireta: quando a falta grave é do empregador",
+   "perguntas": [
+    "O que é rescisão indireta?",
+    "Quais situações a lei prevê?",
+    "Preciso parar de trabalhar para pedir?",
+    "O aviso prévio é devido?"
+   ],
+   "fatos": [
+    "ri-hipoteses",
+    "ri-permanece",
+    "av-indireta",
+    "resc-10dias",
+    "presc-2"
+   ],
+   "liga": [
+    "justa-causa",
+    "verbas-rescisorias",
+    "prazo-acao-trabalhista"
+   ],
+   "angulos": [
+    "quem está com salário atrasado",
+    "quem sofre humilhação ou rigor excessivo no trabalho",
+    "quem foi colocado em serviço perigoso ou fora do contrato"
+   ],
+   "chaves": [
+    "indireta",
+    "assedio",
+    "salario atrasado"
+   ]
+  },
+  {
+   "id": "demissao-por-acordo",
+   "papel": "apoio",
+   "busca": "demissão por acordo",
+   "titulo": "Demissão por acordo: o que se recebe e o que se perde",
+   "perguntas": [
+    "O que é a rescisão por acordo?",
+    "O que é pago pela metade?",
+    "Quanto do FGTS dá para sacar?",
+    "Tem seguro-desemprego?"
+   ],
+   "fatos": [
+    "ac-metade",
+    "ac-fgts",
+    "ac-seguro",
+    "resc-10dias",
+    "av-30"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "aviso-previo",
+    "justa-causa"
+   ],
+   "angulos": [
+    "quem quer sair e a empresa propôs um acordo",
+    "quem pensa em pedir demissão e quer comparar",
+    "quem já assinou o acordo e quer conferir os valores"
+   ],
+   "chaves": [
+    "acordo",
+    "comum acordo"
+   ]
+  },
+  {
+   "id": "aviso-previo",
+   "papel": "apoio",
+   "busca": "aviso prévio como funciona",
+   "titulo": "Aviso prévio: prazo, redução da jornada e quando é devido",
+   "perguntas": [
+    "De quanto tempo é o aviso prévio?",
+    "A jornada diminui durante o aviso?",
+    "Na rescisão indireta tem aviso?",
+    "E na demissão por acordo?"
+   ],
+   "fatos": [
+    "av-30",
+    "av-reducao",
+    "av-indireta",
+    "ac-metade",
+    "resc-10dias"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "demissao-por-acordo",
+    "rescisao-indireta"
+   ],
+   "angulos": [
+    "quem recebeu o aviso e vai cumprir trabalhando",
+    "quem pediu demissão e não sabe se precisa cumprir",
+    "quem foi dispensado do aviso pela empresa"
+   ],
+   "chaves": [
+    "aviso previo"
+   ]
+  },
+  {
+   "id": "contrato-intermitente",
+   "papel": "apoio",
+   "busca": "contrato de trabalho intermitente",
+   "titulo": "Contrato intermitente: como funciona a convocação e o pagamento",
+   "perguntas": [
+    "O que é o trabalho intermitente?",
+    "Precisa de contrato escrito?",
+    "Como é a convocação?",
+    "O que é pago ao fim de cada período?",
+    "O tempo parado conta?"
+   ],
+   "fatos": [
+    "inter-o-que",
+    "inter-escrito",
+    "inter-convocacao",
+    "inter-pagamento",
+    "inter-inatividade",
+    "ex-90"
+   ],
+   "liga": [
+    "trabalho-sem-registro",
+    "ferias",
+    "verbas-rescisorias"
+   ],
+   "angulos": [
+    "quem trabalha por chamada em eventos, bares ou comércio",
+    "quem fica semanas sem ser convocado",
+    "quem recebeu proposta de contrato intermitente"
+   ],
+   "chaves": [
+    "intermitente",
+    "freelancer",
+    "bico"
+   ]
+  },
+  {
+   "id": "equiparacao-salarial",
+   "papel": "apoio",
+   "busca": "equiparação salarial",
+   "titulo": "Equiparação salarial: mesma função, mesmo salário",
+   "perguntas": [
+    "Quando o salário tem de ser igual?",
+    "O tempo de casa faz diferença?",
+    "E se a empresa tem plano de cargos?",
+    "O que acontece quando há discriminação?"
+   ],
+   "fatos": [
+    "eq-igual",
+    "eq-tempo",
+    "eq-carreira",
+    "eq-discriminacao",
+    "presc-5"
+   ],
+   "liga": [
+    "prazo-acao-trabalhista",
+    "horas-extras",
+    "verbas-rescisorias"
+   ],
+   "angulos": [
+    "quem faz o mesmo trabalho do colega e ganha menos",
+    "a mulher que recebe menos que um homem na mesma função",
+    "quem treinou o novato que já ganha mais"
+   ],
+   "chaves": [
+    "equipara",
+    "salario igual",
+    "desvio de funcao"
+   ]
+  },
+  {
+   "id": "faltas-justificadas",
+   "papel": "apoio",
+   "busca": "faltas justificadas CLT",
+   "titulo": "Faltas justificadas: quando a lei proíbe o desconto",
+   "perguntas": [
+    "Quais faltas a lei abona?",
+    "Quantos dias no caso de falecimento?",
+    "E no casamento e no nascimento de filho?",
+    "Falta tira dias das férias?"
+   ],
+   "fatos": [
+    "fal-luto",
+    "fal-casamento",
+    "fal-nascimento",
+    "fal-outras",
+    "fer-30",
+    "desc-salario"
+   ],
+   "liga": [
+    "ferias",
+    "justa-causa",
+    "verbas-rescisorias"
+   ],
+   "angulos": [
+    "quem perdeu um familiar e precisa se ausentar",
+    "quem vai ser pai ou vai casar",
+    "quem teve dias descontados e acha que não devia"
+   ],
+   "chaves": [
+    "falta",
+    "atestado",
+    "licenca"
+   ]
+  }
+ ]
+}

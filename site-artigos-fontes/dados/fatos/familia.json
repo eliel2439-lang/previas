@@ -549,7 +549,7 @@
    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15479.htm",
    "conferido": "2027-01-01",
    "nums": [],
-   "obs": "Ainda NÃO está em vigor em jan/2027: o artigo só pode falar dela como lei futura, com a data conferida no Diário Oficial.",
+   "obs": "A página do Planalto indica publicação em 30/07/2026 e vigência um ano depois: dizer \"a partir do segundo semestre de 2027\", sem cravar o dia, e tratar como lei que ainda vai valer enquanto a data não chegar.",
    "status": "ok"
   },
   {
@@ -645,15 +645,15 @@
   },
   {
    "id": "ap-medidas",
-   "t": "Caracterizada a alienação parental, o juiz pode aplicar medidas conforme a gravidade do caso.",
-   "lei": "Lei 12.318/2010, art. 6º",
+   "t": "Caracterizada a alienação parental, o juiz pode advertir, ampliar a convivência com o genitor afastado, aplicar multa, determinar acompanhamento psicológico, alterar ou inverter a guarda e fixar provisoriamente o domicílio da criança.",
+   "lei": "Lei 12.318/2010, art. 6º, I a VI",
    "arts": [
     "6º"
    ],
    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
    "conferido": "2027-01-01",
    "nums": [],
-   "obs": "A lista de medidas foi alterada pela Lei 14.340/2022 (um inciso revogado): não enumerar as medidas sem reler o art. 6º na fonte.",
+   "obs": "O inciso VII (suspensão da autoridade parental) foi revogado pela Lei 14.340/2022: não citar.",
    "status": "ok"
   },
   {
@@ -973,6 +973,19 @@
    "nums": [],
    "obs": "",
    "status": "ok"
+  },
+  {
+   "id": "ap-visita-assistida",
+   "t": "Havendo indício de alienação parental, a lei garante à criança e ao genitor uma visitação assistida mínima, no fórum ou em entidade conveniada, salvo risco à integridade da criança atestado por profissional designado pelo juiz.",
+   "lei": "Lei 12.318/2010, art. 4º, parágrafo único, com a redação da Lei 14.340/2022",
+   "arts": [
+    "4º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14340.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
   }
  ],
  "pendencias": [
@@ -980,16 +993,6 @@
    "id": "p-cnj-cartorio",
    "assunto": "Divórcio em cartório com filhos menores (regra atual do CNJ)",
    "porque": "Inventário com menor já foi conferido (Res. 571/2024). Para o divórcio só há a notícia do CNJ; falta ler o artigo da resolução. Em 01/01/2027 o site de atos do CNJ não abriu pela leitura de página (duas tentativas)."
-  },
-  {
-   "id": "p-l15479-data",
-   "assunto": "Data exata em que a Lei 15.479/2026 (transferência automática da pensão) entra em vigor",
-   "porque": "A página indica publicação em 30/07/2026 e vigência um ano depois; conferir no Diário Oficial."
-  },
-  {
-   "id": "p-ap-medidas",
-   "assunto": "Lista atual das medidas do art. 6º da Lei 12.318/2010 depois da Lei 14.340/2022",
-   "porque": "A leitura automática da página ficou ambígua sobre qual inciso foi revogado. Relido em 01/01/2027: a página do Planalto mostra dois incisos VII e não deixa claro qual foi revogado."
   }
  ]
 }

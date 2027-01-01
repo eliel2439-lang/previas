@@ -22,7 +22,7 @@ Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-f
 - `referencias/pesquisa.md`: o que foi estudado (skills, Google, estudos) e o que virou regra.
 - `dados/escrita-ia.json`: os vícios de escrita de IA em português, por categoria.
 - `scripts/pauta.py`, `scripts/conferir.py`, `scripts/duvidas.py`, `scripts/escrita_ia.py`, `scripts/comum.py`.
-Áreas prontas: **familia** (21 artigos, 73 fatos).
+Áreas prontas: **familia** (21 artigos, 74 fatos, 1 pendência) e **trabalhista** (18 artigos, 70 fatos da CLT, 8 pendências). Cliente com duas áreas prontas divide os 12 artigos entre elas; área sem mapa fica de fora e o resumo avisa.
 
 ## Passo a passo (a pasta da skill na conta é só leitura: copiar antes)
 ```
@@ -95,8 +95,14 @@ Regras de conteúdo:
 - Repetição: as TRAVAS da regra fixa.
 Limites honestos: a conferência vê SE o artigo de lei citado está na ficha e se os números batem, não o sentido da frase; e confere que o ângulo e o formato estão declarados, não se o texto os seguiu. As duas leituras são de quem escreve.
 
-## Validade das fichas
-Ficha lida há mais de 180 dias não entra na pauta: o `pauta.py` avisa. Abrir o link da fonte, reler, corrigir se mudou e atualizar `conferido`. Lei nova que mexe na área: reler as fichas daquela lei antes do próximo site.
+## Validade das fichas e revisão
+Ficha lida há mais de 180 dias não entra na pauta. Para revisar sem esquecer:
+```
+python3 scripts/revisar.py --aviso 30          # o que venceu ou vence em 30 dias, agrupado por página oficial, e as pendências
+#   reler cada página oficial uma vez (busca e leitura de página), conferir cada fato dela, corrigir o que mudou
+python3 scripts/revisar.py --relido familia l10406compilada     # marca a data de hoje nos fatos daquela página
+```
+Rodar no começo de todo site e sempre que sair lei nova na área. Reler é leitura minha na fonte: o comando só organiza o que reler. Depois de revisar: commit e push do kit e avisar o Eliel de que a skill mudou.
 
 ## Criar uma área nova
 1. Listar 12 a 15 buscas reais da área, uma por artigo, sem duas buscas para o mesmo assunto. Um artigo principal que liga para todos.
@@ -112,9 +118,10 @@ Gravar a saída em `<pasta do site>/artigos-do-blog/` (ou apontar `artigos_propr
 Ordem num site novo: `pauta.py` → escrever → `conferir.py` → `fazer.py` da site-completo → site fechado → `conferir.py --fechar` e push do kit.
 
 ## O que ainda falta (01/jan/2027)
-- Mapas e fichas das outras 11 áreas (uma área por vez, com leitura na fonte).
-- Família: 3 pendências abertas (divórcio em cartório com filhos menores, medidas da alienação parental, data de vigência da Lei 15.479/2026).
-- Um site inteiro com os 12 artigos ainda não foi escrito: o teste completo levou 1 artigo.
-- A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade (só o casamento com o mapa foi testado, com dúvidas de exemplo).
-- O diagnóstico de cara de IA foi calibrado em 2 artigos bons e 1 texto ruim de propósito; pode deixar passar vício que não está na lista.
+- Mapas e fichas de 10 áreas (previdenciário, consumidor, tributário, criminal, trânsito, imobiliário, empresarial, bancário, saúde, civil).
+- Trabalhista: nenhum artigo foi escrito ainda com essas fichas; 8 assuntos importantes estão em pendência (FGTS e multa de 40%, aviso proporcional, 13º, gestante, acidente, seguro-desemprego, vínculo e pejotização, justiça gratuita) e por isso não têm artigo.
+- Família: 1 pendência (divórcio em cartório com filhos menores: o site de atos do CNJ não abriu em três tentativas).
+- Um site inteiro com os 12 artigos ainda não foi escrito.
+- A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade.
+- O diagnóstico de cara de IA pode deixar passar vício que não está na lista.
 - Imagens dentro do artigo não existem aqui.

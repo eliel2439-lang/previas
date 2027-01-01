@@ -9,6 +9,7 @@ mp, ap = sys.argv[1], sys.argv[2]; sem = int(sys.argv[sys.argv.index('--semente'
 M = json.load(open(mp, encoding='utf-8')); A = json.load(open(ap, encoding='utf-8'))
 if not A: print('artigos próprios: nenhum aprovado, ficam os do modelo'); sys.exit(0)
 velhos = [p for p in M['paginas'] if p['tipo'] == 'artigo']; base = velhos[0] if velhos else {}
+if not velhos: print('artigos próprios: a estrutura deste site ficou sem artigos (cliente sem blog, site enxuto ou pouco texto): nada entra'); sys.exit(0)
 cli = M.get('cliente') or {}; ids = {a['rota'] for a in A}; B = banco.carrega(); usadas = []
 def links(h):
     def tr(m):

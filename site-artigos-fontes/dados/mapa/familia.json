@@ -434,7 +434,8 @@
     "ap-prioridade",
     "ap-medidas",
     "visitas",
-    "guarda-descumprir"
+    "guarda-descumprir",
+    "ap-visita-assistida"
    ],
    "liga": [
     "guarda-compartilhada",
