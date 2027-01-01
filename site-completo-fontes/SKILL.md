@@ -108,6 +108,10 @@ Erros que a primeira rodada das quatro skills em sequência achou (01/jan/2027, 
 - Link para artigo do modelo dentro de pergunta, resposta ou texto de OUTRA página continuava apontando para o artigo que saiu (página inexistente). O `artigos_proprios.py` agora percorre o conteúdo inteiro e manda esses links para a página de conteúdos.
 - No modelo de Consumidor, páginas de apoio listadas como "áreas" (primeira orientação, áreas, documentos) saíam e o nome delas virava filtro de texto: 257 menções falsas de "área que o cliente não atende". Nome que é palavra comum não vira filtro (`estrutura.py`).
 - Título de artigo com mais de 60 letras reprovava a conferência de títulos: a site-artigos passou a aceitar de 30 a 60.
+- Quadro de assunto chamado "Ver o assunto" (o link do modelo só tinha esse rótulo): o título passa a ser o nome da página de destino (`compor.py`).
+- Blocos do modelo de Consumidor que a leitura não reconhece chegavam como texto cru: título vazio, "5dias úteis" colado e sobreposto no celular, trilha "1Entenda o problemaVocê está aqui", lista "Direto ao problema" repetindo os quadros. O bloco de texto agora é limpo e os dois últimos saem.
+- Página interna aberta direto (`#/rota`) levava 6,3 s para aparecer no 4G lento, porque o arquivo único só trocava de página depois de baixar inteiro. Um script curto no `<head>` (`ROTA_CEDO`) mostra a seção da rota enquanto o arquivo chega: 1,6 s. O `motor.js` tira essa folha quando assume. Na versão no ar (uma página por arquivo) isso ainda não foi testado.
+- Página de área no celular: os fatos da lei mostram três (o quarto some no celular), para a página não passar de 10 telas.
 
 ## 3. Como o site deixa de ser igual aos outros
 Quatro camadas, da mais barata para a mais forte. O padrão da seção 1 não muda em nenhuma.

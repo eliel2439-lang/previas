@@ -1639,6 +1639,14 @@ class Site:
                 if t and d.lower().startswith(t.lower()): d = d[len(t):].strip(' .:-')
                 ar_ = next((a for a in s.M['areas'] if a['rota'] == r), None)
                 if ar_: t, d = ar_['nome'], ar_.get('lead') or d   # cartão de área: nome e resumo atuais da área (já reescritos)
+                elif re.match(r'(ver|saiba|conhe[çc]a|ler|abrir|acessar|entender)\b', t, re.I) and len(t) < 26:
+                    # o link do modelo só diz "Ver o assunto": o título do quadro é o nome da página de destino e o texto é o parágrafo que vem antes do link (01/jan/2027: saía um quadro chamado "Ver o assunto")
+                    nm_ = next((x.get('t') for a in s.M['areas'] for x in (a.get('assuntos') or []) if x.get('rota') == r), None)
+                    pg_ = next((q for q in s.M['paginas'] if q['rota'] == r), None)
+                    nm_ = nm_ or ((pg_.get('h1') or '').split(':')[0].strip() if pg_ else '')
+                    ant_ = re.search(r'<p>((?:(?!</p>).)*)</p>\s*<a href="#/' + re.escape(r) + '"', b.get('html') or '', re.S)
+                    if not nm_: continue
+                    t = nm_; d = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', ant_.group(1))).strip() if ant_ else (pg_.get('lead') or '' if pg_ else '')
                 its.append((r, t, corta_frase(d, 175)))
             if not its: return ''
             rotas_area = {a['rota'] for a in s.M['areas']}
@@ -1800,6 +1808,13 @@ class Site:
             corpo = re.sub(r'(</(?:p|ul|ol|h[2-4]|div)>)[^<]{0,40}(?:<a\b[^>]*>(?:(?!</a>).)*</a>\s*)+', r'\1', corpo, flags=re.S)   # "Faça a conta" + links para ferramentas (calculadora não entra)
             corpo = re.sub(r'(?:\s*<a\b[^>]*>(?:(?!</a>).)*</a>)+\s*$', '', corpo, flags=re.S)
             corpo = re.sub(r'(</(?:div|section|blockquote|table|figure)>)\s*(?:<a\b[^>]*>(?:(?!</a>).)*</a>\s*){2,}', r'\1', corpo, flags=re.S)
+            if k == 'texto':   # blocos do modelo que a leitura não reconhece (fatos com número grande, seletor de situação) chegam como texto cru: arrumar para não sair título vazio nem número colado e sobreposto no celular (01/jan/2027)
+                if re.fullmatch(r'\s*(?:<h2>(?:(?!</h2>).)*</h2>)?\s*<ul>(?:\s*<li>\s*<a href="#/[^"]*"[^>]*>(?:(?!</a>).)*</a>\s*</li>)+\s*</ul>\s*', corpo, re.S): return ''   # "Direto ao problema": lista só de links para assuntos que já estão nos quadros da página (no celular era um bloco a mais numa página de 10 telas)
+                if re.search(r'<li>\s*\d+\s*<b>', corpo): return ''   # trilha "Próximo passo" do modelo (1Entenda o problemaVocê está aqui...): os passos já estão no funil e na chamada
+                corpo = re.sub(r'<h[3-4]>\s*</h[3-4]>', '', corpo)
+                corpo = re.sub(r'</b>(?=[A-Za-zÀ-ÿ])', '</b>: ', corpo)   # "Nome negativadoquando o registro está errado"
+                corpo = re.sub(r'<b>(\d[\d.,]*)(?=[A-Za-zÀ-ÿ])', r'<b>\1 ', corpo)
+                corpo = re.sub(r'<b>([^<]{1,28})</b>\s*<p>((?:(?!</p>).)*)</p>\s*<em>((?:(?!</em>).)*)</em>', lambda m: f'<p><strong>{m.group(1).strip()}.</strong> {m.group(2).strip()} ({m.group(3).strip()})</p>', corpo, flags=re.S)
             if k == 'texto' and h2 and not corpo.lstrip().startswith('<h2'): corpo = f'<h2>{esc(h2)}</h2>' + corpo
             if k == 'fim':
                 ps = ''.join(f'<p>{esc(x)}</p>' for x in (b.get('ps') or []))
@@ -2238,7 +2253,7 @@ class Site:
         _ns = [0]
         def _num(m): _ns[0] += 1; return f'<section data-s="{_ns[0]}" class="{m.group(1)}"'
         corpo = re.sub(r'<section class="((?:sec|capa)(?![\w-])[^"]*)"', _num, corpo)   # cada seção com o seu número: o analista de efeitos (scripts/analista.py) receita por seção
-        return olhos_sem_eco(f'<!doctype html><html lang="pt-BR"><head>{"".join(head)}<style>{css}</style>{ESPERA_FONTE}{lds}</head>{corpo}</html>')
+        return olhos_sem_eco(f'<!doctype html><html lang="pt-BR"><head>{"".join(head)}<style>{css}</style>{ROTA_CEDO}{ESPERA_FONTE}{lds}</head>{corpo}</html>')
 
 def mapa_svg(semente):
     """desenho de mapa (ruas, quadras, praça e rio) só para ilustrar, até a pessoa tocar em "Ver o mapa aqui"; muda com o CEP"""
@@ -2330,6 +2345,11 @@ def horario_dados(h, almoco=None):
 # um instante depois de desenhar a página com a letra reserva; o título mudava de linha e a capa inteira pulava (0,17 na medida do Google).
 # A página espera a fonte decodificar (dezenas de milissegundos, no máximo 450) antes de aparecer. Sem script, aparece na hora. Na versão no ar
 # a fonte é arquivo pré-carregado e este trecho é retirado (no_ar.py).
+# 01/jan/2027: no arquivo único, quem abre direto uma página interna (#/rota) só via a página depois de baixar o arquivo INTEIRO (o script que troca de página fica no fim): 6,3 s no 4G lento.
+# Este script curto, no <head>, já mostra a seção da rota enquanto o arquivo chega (1,6 s). O motor.js tira esta folha quando assume.
+ROTA_CEDO = ("<script>/*rota-cedo*/(function(){var h=decodeURIComponent(location.hash).split('?')[0].replace(/\\/$/,'');if(h.indexOf('#/')!==0||h.length<3)return;"
+             "var s=document.createElement('style');s.id='rota-cedo';s.textContent='section.pg{display:none!important}section.pg[data-rota=\"'+h.slice(2).replace(/[^a-zA-Z0-9\\/_-]/g,'')+'\"]{display:block!important}';"
+             "document.head.appendChild(s)})()</script>")
 ESPERA_FONTE = ("<style>.sf body{visibility:hidden}</style><script>/*espera-fonte*/(function(d){var h=d.documentElement,f=function(){h.classList.remove('sf')};h.classList.add('sf');"
                 "try{Promise.all([d.fonts.load('1em T'),d.fonts.load('italic 1em T'),d.fonts.load('1em X')]).then(f,f)}catch(e){f()}setTimeout(f,450)})(document)</script>")
 def corta_frase(t, n=125):

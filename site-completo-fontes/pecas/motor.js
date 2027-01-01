@@ -21,7 +21,8 @@ function rotaDe(){let h=decodeURIComponent(location.hash.replace(/^#\/?/,'')).sp
   if(h&&!porRota[h]){const a=document.getElementById(h);if(a&&a.closest('section.pg'))return{r:a.closest('section.pg').dataset.rota,ancora:a}}
   if(h&&porRota[h]===undefined&&D.redir&&D.redir[h]!==undefined){const d=D.redir[h],t=Array.isArray(d)?d[0]:d;return{r:porRota[t]!==undefined?t:''}}   /* página que saiu: leva à página certa */
   return{r:porRota[h]!==undefined?h:(h?'404':'')}}
-function mostra(){const q=rotaDe();if(!q)return;const {r,ancora}=q;const p=porRota[r]||porRota['404'];if(!p)return;
+function mostra(){const rc_=document.getElementById('rota-cedo');if(rc_)rc_.remove();   /* a folha de estilo que mostrou a página da rota antes deste script chegar (ver ROTA_CEDO no compor.py) */
+  const q=rotaDe();if(!q)return;const {r,ancora}=q;const p=porRota[r]||porRota['404'];if(!p)return;
   if(atual!==p){if(atual&&!R&&!DISC){cort.classList.remove('vai');void cort.offsetWidth;cort.classList.add('vai')}pgs.forEach(x=>{const on=x===p;x.hidden=!on;x.classList.toggle('atual',on)});atual=p;
     const t=p.dataset.title||document.title;document.title=t;if(mOgT)mOgT.content=t;
     if(p.dataset.desc){if(mDesc)mDesc.content=p.dataset.desc;if(mOgD)mOgD.content=p.dataset.desc}
