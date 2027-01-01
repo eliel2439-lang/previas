@@ -37,7 +37,10 @@
     "pdf_nome": "Proposta Comercial.pdf"
   },
   "site": {
-    "ativo": true, "copia": { "grupo": "Rafisa" }
+    "ativo": true,
+    "copia": {
+      "grupo": "Rafisa"
+    }
   },
   "palavras": {
     "site": [
@@ -145,6 +148,25 @@
       "email",
       "e-mail",
       "golpe"
+    ],
+    "preco": [
+      "quanto",
+      "valor",
+      "valores",
+      "preco",
+      "precos",
+      "custa",
+      "custo",
+      "custaria",
+      "orcamento",
+      "investimento",
+      "parcela",
+      "parcelas",
+      "parcelado",
+      "r$",
+      "cobra",
+      "cobram",
+      "pagamento"
     ]
   },
   "envio": {
@@ -152,7 +174,7 @@
     "enviar": true,
     "espera_plano": 240,
     "uf": "RJ",
-    "limite": 37
+    "limite": 35
   },
   "resposta": {
     "ativo": true,
@@ -221,5 +243,6 @@
       "VÍDEO",
       "DOCUMENTO"
     ]
-  }
+  },
+  "conserto": false
 }
