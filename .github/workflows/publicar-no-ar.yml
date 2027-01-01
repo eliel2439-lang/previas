@@ -1,0 +1,74 @@
+# Coloca no ar o site de um cliente: quando chega uma pasta em no-ar/<repositorio>/, cria o repositorio do cliente
+# (se nao existir), guarda o site antigo num ramo "antes-...", envia o site novo e liga o GitHub Pages com o dominio.
+# Precisa do segredo PUBLICAR_TOKEN (chave do GitHub que pode criar repositorios), posto uma vez em Settings > Secrets > Actions.
+name: publicar-no-ar
+on:
+  push:
+    branches: [main]
+    paths: ['no-ar/**']
+concurrency:
+  group: publicar-no-ar
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Publicar cada pasta que chegou
+        env:
+          GH_TOKEN: ${{ secrets.PUBLICAR_TOKEN }}
+          DONO: ${{ github.repository_owner }}
+        run: |
+          set -u
+          git config --global user.name "ES Soluções Digitais"
+          git config --global user.email "publicar@essolucoesdigitais.com.br"
+          mkdir -p no-ar/_feito
+          PASTAS=$(git diff --name-only HEAD~1 HEAD -- no-ar | cut -d/ -f2 | grep -v '^_' | sort -u || true)
+          [ -z "$PASTAS" ] && { echo "Nada novo em no-ar/."; exit 0; }
+          FALHOU=0
+          for R in $PASTAS; do
+            [ -f "no-ar/$R/publicar.json" ] || continue
+            AGORA=$(TZ=America/Sao_Paulo date +%Y-%m-%dT%H:%M)
+            grava() { printf '{"ok": %s, "em": "%s", "repositorio": "%s/%s", "dominio": "%s", "motivo": "%s"}\n' "$1" "$AGORA" "$DONO" "$R" "${DOM:-}" "$2" > "no-ar/_feito/$R.json"; }
+            DOM=$(python3 -c "import json,sys;print(json.load(open('no-ar/$R/publicar.json')).get('dominio',''))")
+            if ! echo "$R" | grep -Eq '^[a-z0-9][a-z0-9-]{2,70}$' || ! echo "$DOM" | grep -Eq '^[a-z0-9][a-z0-9.-]+\.[a-z]{2,}$'; then grava false "nome do repositorio ou dominio invalido"; FALHOU=1; continue; fi
+            if [ "$R" = "previas" ] || [ "$R" = "Gest-o-360" ] || [ "$R" = "painel-de-contabilidade-" ]; then grava false "repositorio reservado"; FALHOU=1; continue; fi
+            if [ ! -f "no-ar/$R/index.html" ]; then grava false "a pasta nao tem index.html"; FALHOU=1; continue; fi
+            if [ -z "${GH_TOKEN:-}" ]; then grava false "falta o segredo PUBLICAR_TOKEN no repositorio previas"; FALHOU=1; continue; fi
+            # 1. repositorio do cliente (publico: o GitHub Pages gratuito so funciona em repositorio publico)
+            if ! gh api "repos/$DONO/$R" >/dev/null 2>&1; then
+              gh api user/repos -f name="$R" -F private=false -f description="Site $DOM" >/dev/null 2>/tmp/erro || { grava false "nao consegui criar o repositorio: $(tr -d '"\n' </tmp/erro | cut -c1-160)"; FALHOU=1; continue; }
+              sleep 3
+            fi
+            # 2. site antigo guardado e site novo enviado
+            T=$(mktemp -d); URL="https://x-access-token:${GH_TOKEN}@github.com/$DONO/$R.git"
+            if git clone -q "$URL" "$T/r" 2>/dev/null && [ -n "$(git -C "$T/r" rev-parse --verify -q HEAD || true)" ]; then
+              ANT="antes-$(TZ=America/Sao_Paulo date +%Y%m%d-%H%M)"
+              git -C "$T/r" branch "$ANT" && git -C "$T/r" push -q origin "$ANT" || true
+              mkdir -p "$T/guarda"; cp "$T/r"/google*.html "$T/guarda/" 2>/dev/null || true
+              git -C "$T/r" checkout -q -B main; git -C "$T/r" rm -rq . >/dev/null 2>&1 || true
+            else
+              rm -rf "$T/r"; mkdir -p "$T/r"; git -C "$T/r" init -q -b main; git -C "$T/r" remote add origin "$URL"
+            fi
+            cp -r "no-ar/$R/." "$T/r/"; rm -f "$T/r/publicar.json"; cp "$T/guarda"/google*.html "$T/r/" 2>/dev/null || true
+            printf '%s\n' "$DOM" > "$T/r/CNAME"; touch "$T/r/.nojekyll"
+            git -C "$T/r" add -A; git -C "$T/r" commit -qm "Site $DOM" || true
+            git -C "$T/r" push -q -u origin main 2>/tmp/erro || { grava false "nao consegui enviar o site: $(sed 's/x-access-token:[^@]*@//g' /tmp/erro | tr -d '"\n' | cut -c1-160)"; FALHOU=1; continue; }
+            # 3. GitHub Pages no ramo main com o dominio do cliente
+            gh api "repos/$DONO/$R/pages" -X POST -f 'source[branch]=main' -f 'source[path]=/' >/dev/null 2>&1 || true
+            gh api "repos/$DONO/$R/pages" -X PUT -f cname="$DOM" >/dev/null 2>/tmp/erro || { grava false "site enviado, mas o dominio nao entrou no GitHub Pages: $(tr -d '"\n' </tmp/erro | cut -c1-160)"; FALHOU=1; continue; }
+            N=$(find "no-ar/$R" -name '*.html' | wc -l)
+            grava true "$N paginas enviadas"
+            git rm -rq "no-ar/$R"
+          done
+          git add -A no-ar
+          git commit -qm "Publicacao: resultado" || true
+          git pull -q --rebase origin main || true
+          git push -q origin main || true
+          cat no-ar/_feito/*.json 2>/dev/null >> "$GITHUB_STEP_SUMMARY" || true
+          exit $FALHOU
