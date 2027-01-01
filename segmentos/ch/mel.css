@@ -1,0 +1,110 @@
+/* ===== couro no lugar do creme + celular, 31/dez/2026 (noite) ===== */
+.tom-creme,.cr-prazos.nv-claro,.cr-artigos,[data-rota="direito-trabalhista"] .cr-pza{background-image:radial-gradient(90% 70% at 82% 0,rgba(214,165,88,.17),transparent 70%),linear-gradient(180deg,rgba(12,10,7,.14),transparent 30%,transparent 70%,rgba(12,10,7,.2))!important}
+.mel-esp .rodape{visibility:hidden}
+@media (max-width:760px){
+/* quem atende: a marca não toma a tela inteira */
+:root:has(.cr-capa .cc-ret img[alt^="Marca"]) .nv-qf{height:200px;margin-bottom:22px}
+:root:has(.cr-capa .cc-ret img[alt^="Marca"]) .nv-qf .lx-selo .logo{width:150px!important}
+:root:has(.cr-capa .cc-ret img[alt^="Marca"]) .nv-cena .lx-selo .logo{width:150px!important}
+/* a marca acompanha a moldura enquanto a capa fecha */
+.nv-cena .lx-selo{top:var(--it,0px)!important;bottom:var(--ib,0px)!important}
+/* áreas, frase e mapa mais baixos */
+.nv-frase{min-height:46svh}
+.lx-p.on .lx-abre{min-height:130px}
+/* números da lei: desliza para o lado */
+.cx-fs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;border-top:0;margin:22px calc(var(--gut)*-1) 0;padding:0 var(--gut) 6px;scroll-padding-left:var(--gut);scrollbar-width:none;contain:inline-size}
+.cx-fs::-webkit-scrollbar{display:none}
+.cx-fa,.cx-fa:first-child{flex:0 0 78%;scroll-snap-align:start;border:1px solid var(--linha-2);border-radius:22px;padding:22px 20px;background:rgba(216,179,108,.05)}
+.cx-fa b{font-size:3.6rem}.cx-fa.txt b{font-size:2.7rem;line-height:1.3}.cx-fa p{margin:12px 0 10px}
+/* passos juntos, com fio */
+.cx-passos .wrap{gap:18px}
+.cx-passos li,.cx-passos li:last-child{border:0;padding:0 0 18px;position:relative;grid-template-columns:38px minmax(0,1fr);gap:14px}
+.cx-passos li:last-child{padding-bottom:0}
+.cx-passos li i{width:38px;height:38px;border-radius:50%;border:1px solid var(--linha-3);display:grid;place-items:center;font-size:1.25rem;background:var(--creme);z-index:1}
+.cx-passos li:not(:last-child)::before{content:"";position:absolute;left:19px;top:38px;bottom:0;width:1px;background:var(--linha-3)}
+.cx-passos li b{font-size:1.28rem}.cx-passos li p{margin-top:3px}
+.cx-docs figure{display:none}
+/* primeira consulta: os quatro passos deslizam */
+.cx-et{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px var(--gut) 40px;scroll-padding-left:var(--gut);scrollbar-width:none;background:var(--nv-p)}
+.cx-et::-webkit-scrollbar{display:none}
+.cx-et article{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--linha-2);border-radius:24px;overflow:hidden;padding:0;background:#16120C}
+.cx-et article.tom-azul{background:var(--azul-2)}.cx-et article::before{display:none}
+.cx-et .wrap{padding:0;width:auto;max-width:none;margin:0;display:block}
+.cx-et figure{border-radius:0;aspect-ratio:16/9}
+.cx-et .wrap>div{padding:16px 20px 20px}
+.cx-et i{font-size:2.6rem}.cx-et h2{font-size:1.75rem;margin:4px 0 14px}.cx-et dl>div{padding:12px 0}
+/* áreas de atuação: título sobre a foto */
+.cx-ar article{position:relative}
+.cx-ar figure{aspect-ratio:auto;height:170px}
+.cx-ar figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(12,10,7,.88))}
+.cx-ar .cx-at{padding-top:0!important;padding-bottom:26px!important}
+.cx-ar .cx-at h2{position:relative;margin:-58px 0 30px;font-size:2rem;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.cx-ar .cx-at .btn{display:none}
+/* documentos: um assunto por vez */
+.cx-df button[data-f=""]{display:none}
+/* contato: a etiqueta do escritório ficava fora do mapa */
+.ch-mapa .chm-pino{left:50%!important;top:62%!important}
+/* mapa: nomes no tamanho de ler, contorno fino */
+.cr-mapa.toque .mp-svg .cap-t{stroke-width:2px}
+.cr-mapa.toque .mp-leg{font-size:.72rem!important;letter-spacing:0!important;white-space:nowrap!important;left:0;right:0;bottom:12px}
+.mp-svg .congonhinhas-t{stroke-width:2px!important}
+.cr-mapa.toque .mp-3d{transform:none!important;inset:6px 0 34px!important}
+/* respiro */
+.pg .secao:not(.chamada):not(.compacta){padding-block:54px}
+/* topo das páginas: texto do alto, foto atrás do bloco todo, sem vazio embaixo */
+.cx-topo{padding-top:calc(var(--topo) + 18px)!important;padding-bottom:30px!important}
+.cx-topo::before{display:block;inset:0;height:auto;z-index:-1;background:linear-gradient(180deg,rgba(12,10,7,.9) 0%,rgba(12,10,7,.66) 45%,rgba(12,10,7,.7) 75%,rgba(12,10,7,.95) 100%)}
+.cx-topo .cx-f{inset:0;height:100%;z-index:-2;-webkit-mask-image:none;mask-image:none}
+.cx-topo .lead{color:#F1EADC}
+/* capa: texto do alto até a barra, sem buraco; a foto fica atrás da tela toda */
+.nv-ato .cr-capa .cc-txt{top:calc(var(--topo) + 14px);bottom:calc(104px + env(safe-area-inset-bottom));padding-bottom:0!important;display:flex;flex-direction:column;justify-content:space-between;gap:12px;align-items:stretch}
+.nv-ato .cr-capa .cc-txt>*{margin:0!important;max-width:none!important}
+.nv-ato .cr-capa .cc-h1{font-size:var(--fh,2.6rem)!important;line-height:.98}
+.nv-ato .cr-capa .cc-sub{font-size:1.12rem;line-height:1.5}
+.nv-ato .cc-olho{font-size:.8rem!important;letter-spacing:.01em!important}
+.nv-ato .nv-cena::after{background:linear-gradient(180deg,rgba(12,9,5,.9) 0%,rgba(12,9,5,.7) 45%,rgba(12,9,5,.74) 70%,rgba(12,9,5,.94) 100%)}
+.cc-ar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cc-ar a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:54px;padding:8px 14px;border-radius:16px;border:1px solid rgba(240,212,155,.26);background:rgba(12,10,7,.62);color:#F7F1E4;font-family:var(--serif);font-size:1.12rem;line-height:1.15}
+.cc-ar a svg{width:15px;height:15px;flex:none;color:var(--ouro)}
+.cc-ar a:only-child,.cc-ar a:last-child:nth-child(odd){grid-column:1/-1}
+/* com foto, a barra de baixo já tem os dois botões: a tela fica para a pessoa */
+:root:has(.cc-ret.enq) .nv-ato .cc-txt .acoes{display:none!important}
+/* cliente com foto: a pessoa ocupa a parte de baixo */
+:root:not(:has(.cr-capa .cc-ret img[alt^="Marca"])) .nv-ato .cr-capa .cc-txt{justify-content:flex-start;z-index:4}
+:root:not(:has(.cr-capa .cc-ret img[alt^="Marca"])) .nv-ato .cc-txt .btn-linha{background:rgba(12,10,7,.82)}
+:root:not(:has(.cr-capa .cc-ret img[alt^="Marca"])) .nv-ato .cr-capa .cc-sub{font-size:1rem;line-height:1.45}
+.cc-h1.uma .ln{white-space:nowrap}
+.cc-txt.aperta .cc-sub{font-size:1rem!important;line-height:1.4!important}.cc-txt.aperta .cc-ar a{min-height:44px;font-size:1rem;padding:6px 12px}
+.cc-ar a{min-width:0}
+:root:not(:has(.cr-capa .cc-ret img[alt^="Marca"])) .cc-ar{display:none}
+:root:not(:has(.cr-capa .cc-ret img[alt^="Marca"])) .nv-ato .nv-cena::after{background:linear-gradient(180deg,rgba(12,9,5,.94) 0%,rgba(12,9,5,.84) 42%,rgba(12,9,5,.3) 66%,rgba(12,9,5,.5) 100%)}
+.nv-ato .cr-capa .cc-ret{top:var(--rt,50svh)}
+.nv-ato .cc-ret.enq{top:0!important}
+.nv-ato .cc-ret.enq img{transform-origin:0 0;transform:translate3d(calc(var(--xs) + (var(--xe) - var(--xs))*var(--q,0)),calc(var(--ys) + (var(--ye) - var(--ys))*var(--q,0)),0) scale(calc(var(--ss) + (var(--se) - var(--ss))*var(--q,0)));-webkit-mask-image:linear-gradient(#000 82%,transparent 99%),linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%)!important;mask-image:linear-gradient(#000 82%,transparent 99%),linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%)!important;-webkit-mask-composite:source-in;mask-composite:intersect}
+.nv-ato .cc-ret.enq .cc-lit{display:none}
+.nv-qf:has(.enq)::after{z-index:4;background:linear-gradient(180deg,transparent 52%,rgba(8,8,10,.9))}.nv-qf:has(.enq)>div:not(.lx-selo){z-index:5!important}
+.nv-qf:has(.enq){height:46svh}
+.nv-qf .cr-ret.enq{transform-origin:0 0;transform:translate3d(var(--xe),var(--ye),0) scale(var(--se));left:0;top:10px}
+.cr-es-topo .es-ret.es-foto,.cr-quem .qm-foto{aspect-ratio:1/1!important}
+@media (min-height:740px){.nv-ato .cr-capa .cc-txt .cc-sub{font-size:1.25rem}.cc-ar a{min-height:62px;font-size:1.22rem}}
+.cx-topo .acoes .btn:only-child{grid-column:1/-1}
+/* próximo passo em linha compacta */
+.px{padding:22px 0}.px .wrap{gap:10px}.px li{padding-block:8px}
+/* rodapé curto */
+.rodape .rd-grade{padding-top:26px!important}
+.rodape .rd-gr li a{min-height:44px}
+.rodape .rd-ct ul{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+.rodape .rd-ct li:nth-child(-n+2){grid-column:1/-1}
+.rodape .rd-ct li a{width:100%;justify-content:center;text-align:center}
+.rd-base{margin-top:0;padding-bottom:0}
+.rodape{padding-bottom:calc(84px + env(safe-area-inset-bottom))!important}
+.rodape::after{display:none}
+}
+
+@media (min-width:761px){.cc-ar{display:none}}
+
+/* contato no computador: o cartão ficava em cima do rosto */
+@media (min-width:761px){.p-topo.ct-topo .ct-ret{display:none}}
+/* retrato recortado: ombro que a foto cortou some em degradê, sem linha reta */
+.nv-qf .cr-ret,.nv-final .nv-ret{-webkit-mask-image:linear-gradient(#000 82%,transparent 99%),linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%);mask-image:linear-gradient(#000 82%,transparent 99%),linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+@media (max-width:760px){.cr-autor .af-av.af-foto{aspect-ratio:1/1!important}}

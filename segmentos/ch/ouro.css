@@ -1,0 +1,6 @@
+
+/* quadros de assunto: texto legivel */
+.cr-ga .ga-c::before{opacity:1!important;inset:0!important;z-index:-1!important;padding:0!important;-webkit-mask:none!important;mask:none!important;animation:none!important;background:linear-gradient(180deg,rgba(10,10,11,.08) 20%,rgba(10,10,11,.8) 60%,rgba(10,10,11,.96) 100%)!important}
+.cr-ga .ga-p{color:#DEDAD1!important}
+.cr-ga .ga-cards.crs>.ga-c .ph-img,.ga-cards.crs.cr-ga>.ga-c .ph-img,.cr-ga .ga-cards>.ga-c.ga-c .ph-img{height:100%!important;aspect-ratio:auto!important}
+.cr-ga .ga-c .ph-img img{height:100%!important;object-fit:cover}

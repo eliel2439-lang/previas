@@ -29,7 +29,9 @@ Fluxo por cliente (alvo: ~2 min):
 
 Arquivos: bases/ (modelo padrão M e F + perfis .json), ref/ (fotos de referência, haar.xml, fundos em cache), dados/ (municípios IBGE com coordenadas e DDD).
 modelos/: os 11 modelos por área (família e sucessões, trabalhista, tributário, consumidor, criminal, previdenciário, bancário,
-imobiliário, trânsito, empresarial, saúde), com os dados de exemplo do Claudson (Mauá - SP).
+imobiliário, trânsito, empresarial, saúde). Desde 01/jan/2027 estão no MESMO padrão do modelo geral (mesmo layout, cores e código; só o
+conteúdo é da área) e com os dados de exemplo do Gustavo Molonha (Congonhinhas - PR), perfil bases/base-area.json.
+Como foram gerados e como gerar um segmento novo: pasta segmentos/ (NOTAS.md).
 Modelo por área: no JSON do cliente, "modelo": "criminal" (etc.) ou "geral". Feminino e escritório saem sozinhos.
 Sem foto: o finaliza.py põe as iniciais (mono.py) nos 17 espaços de foto.
 O passo a passo completo da rodada automática está em SKILL.md.
