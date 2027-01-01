@@ -1,0 +1,511 @@
+{
+ "area": "administrativo",
+ "nome": "Direito Administrativo",
+ "casa": [
+  "administrativ",
+  "servidor",
+  "concurs"
+ ],
+ "artigos": [
+  {
+   "id": "guia-servidor-publico",
+   "papel": "principal",
+   "busca": "direitos do servidor público",
+   "titulo": "Servidor público e cidadão diante da Administração: prazos, defesas e caminhos",
+   "perguntas": [
+    "Como funciona um processo disciplinar?",
+    "Quais são os prazos de defesa?",
+    "Em quanto tempo a Administração tem de decidir?",
+    "Quando cabe mandado de segurança?",
+    "O que muda para servidor estadual ou municipal?"
+   ],
+   "fatos": [
+    "apura",
+    "sind",
+    "pad-prazo",
+    "pad-def",
+    "pad-10",
+    "presc",
+    "estavel",
+    "pa-30",
+    "pa-rec",
+    "pa-motiv",
+    "ms",
+    "ms-120",
+    "pa-anula",
+    "pen"
+   ],
+   "liga": [
+    "processo-administrativo-disciplinar",
+    "defesa-no-pad",
+    "prescricao-disciplinar",
+    "mandado-de-seguranca",
+    "recurso-administrativo",
+    "demora-da-administracao"
+   ],
+   "angulos": [
+    "servidor que recebeu notificação de sindicância",
+    "cidadão com pedido parado em órgão público",
+    "aprovado em concurso aguardando nomeação"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "processo-administrativo-disciplinar",
+   "papel": "apoio",
+   "busca": "PAD processo administrativo disciplinar fases e prazos",
+   "titulo": "Processo disciplinar: as fases, os prazos e as penalidades possíveis",
+   "perguntas": [
+    "Como o processo começa?",
+    "Quanto tempo dura?",
+    "Quais são as penalidades?",
+    "Em quanto tempo sai o julgamento?"
+   ],
+   "fatos": [
+    "apura",
+    "pad-prazo",
+    "pad-10",
+    "pad-julg",
+    "pen",
+    "sind"
+   ],
+   "liga": [
+    "defesa-no-pad",
+    "sindicancia",
+    "afastamento-do-servidor",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor citado pela comissão",
+    "chefia que precisa abrir apuração",
+    "servidor que responde ao primeiro processo"
+   ],
+   "chaves": [
+    "pad",
+    "processo disciplinar"
+   ]
+  },
+  {
+   "id": "defesa-no-pad",
+   "papel": "apoio",
+   "busca": "defesa no PAD prazo 10 dias",
+   "titulo": "Defesa no processo disciplinar: os 10 dias e o que o servidor pode fazer",
+   "perguntas": [
+    "Que direitos tenho na instrução?",
+    "Qual é o prazo da defesa escrita?",
+    "Posso indicar testemunhas?",
+    "Preciso de advogado?"
+   ],
+   "fatos": [
+    "pad-def",
+    "pad-10",
+    "pa-dir",
+    "pa-motiv",
+    "pad-julg"
+   ],
+   "liga": [
+    "processo-administrativo-disciplinar",
+    "revisao-do-pad",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor indiciado com prazo correndo",
+    "comissão que negou a oitiva de uma testemunha",
+    "servidor que não teve acesso aos autos"
+   ],
+   "chaves": [
+    "defesa",
+    "indiciado"
+   ],
+   "grupo": "pad"
+  },
+  {
+   "id": "sindicancia",
+   "papel": "apoio",
+   "busca": "sindicância contra servidor o que é",
+   "titulo": "Sindicância: para que serve, quanto dura e como pode terminar",
+   "perguntas": [
+    "O que é sindicância?",
+    "Qual é o prazo?",
+    "Ela pode punir?",
+    "Quando vira processo disciplinar?"
+   ],
+   "fatos": [
+    "sind",
+    "apura",
+    "pen",
+    "susp",
+    "pad-def"
+   ],
+   "liga": [
+    "processo-administrativo-disciplinar",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor chamado para prestar esclarecimentos",
+    "denúncia anônima contra servidor",
+    "apuração de falta leve"
+   ],
+   "chaves": [
+    "sindicancia"
+   ]
+  },
+  {
+   "id": "afastamento-do-servidor",
+   "papel": "apoio",
+   "busca": "afastamento preventivo de servidor prazo",
+   "titulo": "Afastamento preventivo: o prazo de 60 dias e a remuneração",
+   "perguntas": [
+    "Quando o servidor pode ser afastado?",
+    "Por quanto tempo?",
+    "Perde o salário?",
+    "O afastamento é punição?"
+   ],
+   "fatos": [
+    "afast",
+    "pad-prazo",
+    "pad-def",
+    "apura"
+   ],
+   "liga": [
+    "processo-administrativo-disciplinar",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor afastado no início da apuração",
+    "afastamento que já passou do prazo",
+    "servidor que quer voltar ao trabalho"
+   ],
+   "chaves": [
+    "afastamento preventivo",
+    "afastado"
+   ]
+  },
+  {
+   "id": "prescricao-disciplinar",
+   "papel": "apoio",
+   "busca": "prescrição de processo disciplinar servidor",
+   "titulo": "Prescrição disciplinar: 180 dias, 2 anos e 5 anos",
+   "perguntas": [
+    "Em quanto tempo a falta prescreve?",
+    "O prazo muda conforme a pena?",
+    "A administração pode punir depois?",
+    "Como alegar a prescrição?"
+   ],
+   "fatos": [
+    "presc",
+    "pen",
+    "apura",
+    "pad-prazo"
+   ],
+   "liga": [
+    "processo-administrativo-disciplinar",
+    "revisao-do-pad",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "fato antigo que só agora virou processo",
+    "processo parado há anos",
+    "servidor punido muito tempo depois"
+   ],
+   "chaves": [
+    "prescricao",
+    "fato antigo"
+   ]
+  },
+  {
+   "id": "demissao-de-servidor",
+   "papel": "apoio",
+   "busca": "servidor público pode ser demitido",
+   "titulo": "Demissão de servidor: em que casos a lei permite e o que protege o estável",
+   "perguntas": [
+    "Servidor estável pode ser demitido?",
+    "Quais são os casos de demissão?",
+    "O que é inassiduidade habitual?",
+    "Improbidade exige dolo?"
+   ],
+   "fatos": [
+    "dem",
+    "estavel",
+    "pen",
+    "improb",
+    "pad-def"
+   ],
+   "liga": [
+    "revisao-do-pad",
+    "acumulacao-de-cargos",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor acusado de abandono de cargo",
+    "servidor acusado de improbidade",
+    "servidor que teme perder o cargo"
+   ],
+   "chaves": [
+    "demissao",
+    "exonera"
+   ]
+  },
+  {
+   "id": "acumulacao-de-cargos",
+   "papel": "apoio",
+   "busca": "acumulação ilegal de cargos públicos prazo para optar",
+   "titulo": "Acumulação de cargos: a notificação e os 10 dias para escolher",
+   "perguntas": [
+    "O que acontece quando a acumulação é descoberta?",
+    "Qual é o prazo para optar?",
+    "Quanto dura o procedimento?",
+    "Pode levar à demissão?"
+   ],
+   "fatos": [
+    "acum",
+    "dem",
+    "pad-def",
+    "pen"
+   ],
+   "liga": [
+    "demissao-de-servidor",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "professor ou profissional de saúde com dois vínculos",
+    "servidor notificado para optar",
+    "quem vai assumir um segundo cargo"
+   ],
+   "chaves": [
+    "acumul",
+    "dois cargos"
+   ]
+  },
+  {
+   "id": "revisao-do-pad",
+   "papel": "apoio",
+   "busca": "revisão de processo administrativo disciplinar",
+   "titulo": "Fui punido num processo disciplinar: a revisão a qualquer tempo",
+   "perguntas": [
+    "Dá para rever a punição?",
+    "Existe prazo?",
+    "O que é fato novo?",
+    "Quando é melhor ir à Justiça?"
+   ],
+   "fatos": [
+    "pad-rev",
+    "estavel",
+    "presc",
+    "ms-120",
+    "pa-motiv"
+   ],
+   "liga": [
+    "defesa-no-pad",
+    "mandado-de-seguranca",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor demitido que achou prova nova",
+    "punição com decisão sem fundamentação",
+    "familiares de servidor falecido que foi punido"
+   ],
+   "chaves": [
+    "revisao",
+    "anular punicao"
+   ]
+  },
+  {
+   "id": "estagio-probatorio",
+   "papel": "apoio",
+   "busca": "estágio probatório servidor avaliação",
+   "titulo": "Estágio probatório: o que é avaliado e a proteção do servidor estável",
+   "perguntas": [
+    "O que é avaliado?",
+    "Quanto tempo dura?",
+    "O que muda com a estabilidade?",
+    "O servidor em estágio pode ser punido?"
+   ],
+   "fatos": [
+    "estagio",
+    "estavel",
+    "deveres",
+    "pad-def"
+   ],
+   "liga": [
+    "posse-em-concurso",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor novo com avaliação ruim",
+    "servidor reprovado no estágio",
+    "quem acabou de tomar posse"
+   ],
+   "chaves": [
+    "estagio probatorio",
+    "estabilidade"
+   ]
+  },
+  {
+   "id": "posse-em-concurso",
+   "papel": "apoio",
+   "busca": "prazo para tomar posse em concurso público",
+   "titulo": "Passei no concurso: validade, os 30 dias da posse e os 15 do exercício",
+   "perguntas": [
+    "Por quanto tempo o concurso vale?",
+    "Qual é o prazo para a posse?",
+    "E para entrar em exercício?",
+    "Que requisitos são exigidos?"
+   ],
+   "fatos": [
+    "conc-val",
+    "posse",
+    "req",
+    "ms-120",
+    "ms"
+   ],
+   "liga": [
+    "estagio-probatorio",
+    "mandado-de-seguranca",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "aprovado que foi nomeado e mora longe",
+    "aprovado dentro das vagas com o prazo acabando",
+    "candidato eliminado em exame ou documentação"
+   ],
+   "chaves": [
+    "concurso",
+    "posse",
+    "nomeacao"
+   ]
+  },
+  {
+   "id": "mandado-de-seguranca",
+   "papel": "apoio",
+   "busca": "mandado de segurança prazo 120 dias",
+   "titulo": "Mandado de segurança: quando cabe e o prazo de 120 dias",
+   "perguntas": [
+    "Para que serve?",
+    "Qual é o prazo?",
+    "Quando não cabe?",
+    "O juiz pode dar liminar?",
+    "Quem perde paga honorários?"
+   ],
+   "fatos": [
+    "ms",
+    "ms-120",
+    "ms-nao",
+    "ms-lim",
+    "ms-hon"
+   ],
+   "liga": [
+    "recurso-administrativo",
+    "posse-em-concurso",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "candidato eliminado de concurso",
+    "servidor com direito negado por ato ilegal",
+    "empresa prejudicada por ato de autoridade"
+   ],
+   "chaves": [
+    "mandado de seguranca"
+   ]
+  },
+  {
+   "id": "recurso-administrativo",
+   "papel": "apoio",
+   "busca": "recurso administrativo prazo 10 dias",
+   "titulo": "Recurso administrativo: os 10 dias para recorrer e os 30 para a resposta",
+   "perguntas": [
+    "Posso recorrer de uma decisão do órgão?",
+    "Qual é o prazo?",
+    "O recurso suspende a decisão?",
+    "A decisão precisa ser fundamentada?"
+   ],
+   "fatos": [
+    "pa-rec",
+    "pa-susp",
+    "pa-motiv",
+    "pa-dir",
+    "pa-10"
+   ],
+   "liga": [
+    "demora-da-administracao",
+    "mandado-de-seguranca",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "pedido negado sem explicação",
+    "multa ou sanção aplicada por órgão federal",
+    "servidor com requerimento indeferido"
+   ],
+   "chaves": [
+    "recurso administrativo",
+    "indeferi"
+   ]
+  },
+  {
+   "id": "demora-da-administracao",
+   "papel": "apoio",
+   "busca": "órgão público não responde meu pedido prazo",
+   "titulo": "Pedido parado no órgão público: o dever de decidir e o prazo de 30 dias",
+   "perguntas": [
+    "A Administração é obrigada a responder?",
+    "Em quanto tempo?",
+    "Quem tem prioridade?",
+    "O que fazer quando o prazo passa?"
+   ],
+   "fatos": [
+    "pa-dever",
+    "pa-30",
+    "pa-5",
+    "pa-prior",
+    "ms"
+   ],
+   "liga": [
+    "recurso-administrativo",
+    "mandado-de-seguranca",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "pedido de aposentadoria ou licença sem resposta",
+    "idoso com processo parado",
+    "empresa aguardando decisão de órgão federal"
+   ],
+   "chaves": [
+    "demora",
+    "silencio",
+    "sem resposta"
+   ]
+  },
+  {
+   "id": "anulacao-de-ato-depois-de-5-anos",
+   "papel": "apoio",
+   "busca": "administração pode anular ato depois de 5 anos",
+   "titulo": "A Administração quer anular um ato que me beneficiou: o limite de 5 anos",
+   "perguntas": [
+    "A Administração pode rever os próprios atos?",
+    "Existe prazo?",
+    "O que muda se houve má-fé?",
+    "Tenho direito de defesa antes?"
+   ],
+   "fatos": [
+    "pa-anula",
+    "pa-dir",
+    "pa-motiv",
+    "pa-princ"
+   ],
+   "liga": [
+    "recurso-administrativo",
+    "guia-servidor-publico"
+   ],
+   "angulos": [
+    "servidor com vantagem recebida há muitos anos",
+    "aposentado chamado a devolver valores",
+    "pensionista com benefício revisto"
+   ],
+   "chaves": [
+    "anulacao",
+    "revisao de ato",
+    "devolver valores"
+   ]
+  }
+ ]
+}

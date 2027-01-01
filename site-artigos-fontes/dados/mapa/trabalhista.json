@@ -389,7 +389,9 @@
     "av-30",
     "av-reducao",
     "bh-rescisao",
-    "fer-dobro"
+    "fer-dobro",
+    "fgts-40",
+    "dt-resc"
    ],
    "liga": [
     "justa-causa",
@@ -525,7 +527,8 @@
     "av-reducao",
     "av-indireta",
     "ac-metade",
-    "resc-10dias"
+    "resc-10dias",
+    "av-prop"
    ],
    "liga": [
     "verbas-rescisorias",
@@ -644,6 +647,138 @@
     "falta",
     "atestado",
     "licenca"
+   ]
+  },
+  {
+   "id": "fgts-multa-de-40",
+   "papel": "apoio",
+   "busca": "multa de 40% do FGTS",
+   "titulo": "FGTS na demissão: o depósito mensal, a multa de 40% e quando dá para sacar",
+   "perguntas": [
+    "Quanto o empregador deposita por mês?",
+    "Quando a multa é de 40% e quando é de 20%?",
+    "Em que casos posso sacar?",
+    "O que muda para quem optou pelo saque-aniversário?"
+   ],
+   "fatos": [
+    "fgts-8",
+    "fgts-40",
+    "fgts-20",
+    "fgts-saque",
+    "fgts-aniv"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "demissao-por-acordo",
+    "guia-trabalhista"
+   ],
+   "angulos": [
+    "quem foi demitido e quer conferir o extrato",
+    "quem descobriu meses sem depósito",
+    "quem aderiu ao saque-aniversário e foi dispensado"
+   ],
+   "chaves": [
+    "fgts",
+    "multa de 40"
+   ]
+  },
+  {
+   "id": "seguro-desemprego",
+   "papel": "apoio",
+   "busca": "seguro-desemprego quem tem direito",
+   "titulo": "Seguro-desemprego: quem tem direito e quantas parcelas recebe",
+   "perguntas": [
+    "Quanto tempo preciso ter trabalhado?",
+    "Quantas parcelas vou receber?",
+    "O que muda no segundo pedido?",
+    "O que faz o benefício ser cortado?"
+   ],
+   "fatos": [
+    "sd-req",
+    "sd-parc",
+    "sd-canc",
+    "fgts-40"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "fgts-multa-de-40",
+    "guia-trabalhista"
+   ],
+   "angulos": [
+    "quem foi demitido pela primeira vez",
+    "quem já recebeu o seguro antes",
+    "quem arrumou um bico enquanto recebe"
+   ],
+   "chaves": [
+    "seguro-desemprego",
+    "seguro desemprego"
+   ]
+  },
+  {
+   "id": "decimo-terceiro",
+   "papel": "apoio",
+   "busca": "décimo terceiro salário como calcular",
+   "titulo": "Décimo terceiro: como é calculado, as datas e o proporcional na rescisão",
+   "perguntas": [
+    "Como o valor é calculado?",
+    "Até quando tem de ser pago?",
+    "Quando sai a primeira parcela?",
+    "Quem sai da empresa recebe?"
+   ],
+   "fatos": [
+    "dt-valor",
+    "dt-data",
+    "dt-resc",
+    "fgts-8"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "ferias",
+    "guia-trabalhista"
+   ],
+   "angulos": [
+    "quem começou no emprego no meio do ano",
+    "empresa que atrasou o pagamento",
+    "quem foi dispensado antes de dezembro"
+   ],
+   "chaves": [
+    "decimo terceiro",
+    "13",
+    "gratificacao natalina"
+   ]
+  },
+  {
+   "id": "acidente-de-trabalho-estabilidade",
+   "papel": "apoio",
+   "busca": "estabilidade depois de acidente de trabalho",
+   "titulo": "Acidente de trabalho: a CAT e os 12 meses de estabilidade na volta",
+   "perguntas": [
+    "O que conta como acidente do trabalho?",
+    "Qual é o prazo da CAT?",
+    "Quanto dura a estabilidade?",
+    "De quando ela começa a contar?"
+   ],
+   "fatos": [
+    "acid-def",
+    "cat",
+    "estab-acid",
+    "fgts-40"
+   ],
+   "liga": [
+    "verbas-rescisorias",
+    "rescisao-indireta",
+    "guia-trabalhista"
+   ],
+   "angulos": [
+    "empregado demitido logo depois de voltar do afastamento",
+    "empresa que não emitiu a CAT",
+    "doença causada pela função"
+   ],
+   "chaves": [
+    "acidente",
+    "estabilidade",
+    "cat",
+    "doenca ocupacional"
    ]
   }
  ]

@@ -1,0 +1,348 @@
+{
+ "area": "condominial",
+ "nome": "Direito Condominial",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 no Código Civil compilado (arts. 1.277 e 1.331 a 1.356) e na Lei do Inquilinato (8.245/1991), no site do Planalto. O texto é paráfrase fiel do resumo da página. A convenção de cada condomínio pode fixar regras próprias dentro desses limites: o artigo sempre avisa.",
+ "fatos": [
+  {
+   "id": "partes",
+   "t": "No condomínio em edifício há partes de propriedade exclusiva e partes comuns; a unidade pode ser vendida livremente, mas a vaga de garagem só pode ser vendida ou alugada a quem não é condômino se a convenção autorizar.",
+   "lei": "CC, art. 1.331",
+   "arts": [
+    "1.331"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "conv",
+   "t": "A convenção do condomínio precisa ser assinada por titulares de pelo menos 2/3 das frações ideais e obriga todos; para valer contra terceiros, tem de ser registrada no Cartório de Registro de Imóveis.",
+   "lei": "CC, art. 1.333",
+   "arts": [
+    "1.333"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "conv-cont",
+   "t": "A convenção deve prever a cota de cada condômino nas despesas, a forma de administração, as regras e os quóruns das assembleias, as sanções e o regimento interno.",
+   "lei": "CC, art. 1.334",
+   "arts": [
+    "1.334"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "voto",
+   "t": "O condômino tem direito de votar nas deliberações da assembleia e delas participar, desde que esteja quite.",
+   "lei": "CC, art. 1.335",
+   "arts": [
+    "1.335"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "deveres",
+   "t": "São deveres do condômino pagar as despesas na proporção da sua fração ideal, salvo regra diferente na convenção, não fazer obra que comprometa a segurança, não alterar a fachada e usar a unidade conforme a destinação do prédio, sem prejudicar o sossego, a saúde e a segurança dos demais.",
+   "lei": "CC, art. 1.336",
+   "arts": [
+    "1.336"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "multa2",
+   "t": "O condômino que atrasa a cota paga correção, juros e multa de até 2% sobre o débito.",
+   "lei": "CC, art. 1.336, § 1º",
+   "arts": [
+    "1.336"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reit",
+   "t": "O condômino que descumpre os seus deveres de forma reiterada pode ser multado em até 5 vezes o valor da cota, por decisão de 3/4 dos demais condôminos.",
+   "lei": "CC, art. 1.337",
+   "arts": [
+    "1.337"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "antissocial",
+   "t": "O condômino de comportamento antissocial reiterado, que torna a convivência incompatível, pode ser multado em até 10 vezes o valor da cota, até nova deliberação da assembleia.",
+   "lei": "CC, art. 1.337, parágrafo único",
+   "arts": [
+    "1.337"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "garagem",
+   "t": "No aluguel de vaga de garagem, o condômino tem preferência sobre estranhos, em condições iguais.",
+   "lei": "CC, art. 1.338",
+   "arts": [
+    "1.338"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "obras",
+   "t": "Obras voluptuárias dependem do voto de 2/3 dos condôminos e obras úteis, da maioria; as necessárias podem ser feitas pelo síndico sem autorização e, se urgentes e caras, a assembleia tem de ser avisada de imediato.",
+   "lei": "CC, art. 1.341",
+   "arts": [
+    "1.341"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "adq",
+   "t": "Quem compra a unidade responde pelos débitos que o vendedor deixou com o condomínio, inclusive multas e juros.",
+   "lei": "CC, art. 1.345",
+   "arts": [
+    "1.345"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sindico",
+   "t": "A assembleia escolhe o síndico, que pode não ser condômino, para mandato de até 2 anos, com possibilidade de renovação.",
+   "lei": "CC, art. 1.347",
+   "arts": [
+    "1.347"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sind-dev",
+   "t": "Cabe ao síndico convocar a assembleia, representar o condomínio, cumprir e fazer cumprir a convenção, cobrar as cotas e as multas, prestar contas todo ano e fazer o seguro do prédio.",
+   "lei": "CC, art. 1.348",
+   "arts": [
+    "1.348"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "destit",
+   "t": "O síndico que pratica irregularidades, não presta contas ou administra mal pode ser destituído em assembleia convocada para isso, pelo voto da maioria absoluta dos seus membros.",
+   "lei": "CC, art. 1.349",
+   "arts": [
+    "1.349"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ago",
+   "t": "O síndico convoca todo ano a assembleia para aprovar o orçamento, as cotas e as contas; se não convocar, 1/4 dos condôminos pode fazê-lo e, se a assembleia não se reunir, o juiz decide.",
+   "lei": "CC, art. 1.350",
+   "arts": [
+    "1.350"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alt",
+   "t": "Mudar a convenção ou a destinação do prédio ou da unidade depende do voto de 2/3 dos condôminos.",
+   "lei": "CC, art. 1.351",
+   "arts": [
+    "1.351"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "conv1",
+   "t": "Em primeira convocação, a assembleia decide pela maioria dos presentes que representem ao menos metade das frações ideais; os votos são proporcionais às frações, salvo regra diferente na convenção.",
+   "lei": "CC, art. 1.352",
+   "arts": [
+    "1.352"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "conv2",
+   "t": "Em segunda convocação, a assembleia decide pela maioria dos presentes, salvo quando a lei exige quórum especial; nesse caso a reunião pode virar sessão permanente, retomada em até 60 dias e concluída em até 90 dias.",
+   "lei": "CC, art. 1.353",
+   "arts": [
+    "1.353"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias",
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "convoc",
+   "t": "A assembleia não pode deliberar se todos os condôminos não tiverem sido convocados.",
+   "lei": "CC, art. 1.354",
+   "arts": [
+    "1.354"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "eletr",
+   "t": "A assembleia pode ser eletrônica ou híbrida, desde que a convenção não proíba e fiquem garantidos a voz, o debate e o voto.",
+   "lei": "CC, art. 1.354-A",
+   "arts": [
+    "1.354-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "extra",
+   "t": "A assembleia extraordinária pode ser convocada pelo síndico ou por 1/4 dos condôminos.",
+   "lei": "CC, art. 1.355",
+   "arts": [
+    "1.355"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fiscal",
+   "t": "O condomínio pode ter conselho fiscal, com 3 membros eleitos por até 2 anos, para dar parecer sobre as contas do síndico.",
+   "lei": "CC, art. 1.356",
+   "arts": [
+    "1.356"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 membros",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "viz",
+   "t": "O dono ou possuidor de um imóvel pode fazer cessar as interferências prejudiciais à segurança, ao sossego e à saúde causadas pelo uso do imóvel vizinho, considerados o tipo de uso, a localização e o limite normal de tolerância.",
+   "lei": "CC, art. 1.277",
+   "arts": [
+    "1.277"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "loc-extra",
+   "t": "Na locação, as despesas extraordinárias de condomínio são do locador.",
+   "lei": "Lei 8.245/1991, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "loc-ord",
+   "t": "Na locação, o locatário paga as despesas ordinárias de condomínio e as contas de consumo.",
+   "lei": "Lei 8.245/1991, art. 23",
+   "arts": [
+    "23"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": []
+}

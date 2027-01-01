@@ -1,0 +1,463 @@
+{
+ "area": "digital",
+ "nome": "Direito Digital",
+ "casa": [
+  "digital",
+  "lgpd",
+  "internet",
+  "dados",
+  "tecnolog"
+ ],
+ "artigos": [
+  {
+   "id": "guia-direito-digital",
+   "papel": "principal",
+   "busca": "direitos na internet",
+   "titulo": "Dados, golpes e ofensas na internet: o que a lei garante e como agir",
+   "perguntas": [
+    "Que direitos tenho sobre os meus dados?",
+    "O que fazer quando meus dados vazam?",
+    "Como identificar quem me ofendeu ou aplicou um golpe?",
+    "Por quanto tempo as provas ficam guardadas?",
+    "O que a empresa tem de cumprir?"
+   ],
+   "fatos": [
+    "direitos",
+    "prazo15",
+    "repar",
+    "incid",
+    "mci-reg",
+    "mci-1ano",
+    "mci-6m",
+    "fraude",
+    "invasao",
+    "honra",
+    "redes",
+    "multa",
+    "bases",
+    "seg"
+   ],
+   "liga": [
+    "direitos-do-titular-de-dados",
+    "vazamento-de-dados",
+    "identificar-autor-na-internet",
+    "golpe-pela-internet",
+    "ofensa-nas-redes-sociais",
+    "lgpd-na-empresa"
+   ],
+   "angulos": [
+    "vítima de golpe ou de exposição na internet",
+    "dono de pequeno negócio que coleta dados de clientes",
+    "quem quer tirar os seus dados de um cadastro"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "direitos-do-titular-de-dados",
+   "papel": "apoio",
+   "busca": "LGPD direitos do titular",
+   "titulo": "LGPD: o que você pode exigir de quem guarda os seus dados",
+   "perguntas": [
+    "Que pedidos posso fazer?",
+    "Em quanto tempo a empresa responde?",
+    "Posso retirar o consentimento?",
+    "O que a empresa tem de me informar?"
+   ],
+   "fatos": [
+    "direitos",
+    "prazo15",
+    "consent",
+    "transp",
+    "encarregado"
+   ],
+   "liga": [
+    "excluir-dados-pessoais",
+    "vazamento-de-dados",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "cliente que recebe ligações de empresas desconhecidas",
+    "quem quer saber o que uma loja guarda sobre ele",
+    "ex-cliente que quer sair do cadastro"
+   ],
+   "chaves": [
+    "lgpd",
+    "dados pessoais",
+    "titular"
+   ]
+  },
+  {
+   "id": "excluir-dados-pessoais",
+   "papel": "apoio",
+   "busca": "como pedir exclusão de dados pessoais",
+   "titulo": "Pedir a exclusão dos seus dados: quando a empresa tem de apagar",
+   "perguntas": [
+    "Quando o tratamento termina?",
+    "A empresa pode guardar mesmo assim?",
+    "Como fazer o pedido?",
+    "O que fazer se não responderem?"
+   ],
+   "fatos": [
+    "fim",
+    "direitos",
+    "prazo15",
+    "encarregado",
+    "repar"
+   ],
+   "liga": [
+    "direitos-do-titular-de-dados",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "cadastro antigo em loja ou aplicativo",
+    "currículo enviado a empresa",
+    "conta encerrada que continua recebendo contato"
+   ],
+   "chaves": [
+    "exclusao",
+    "apagar dados",
+    "eliminacao"
+   ],
+   "grupo": "titular"
+  },
+  {
+   "id": "vazamento-de-dados",
+   "papel": "apoio",
+   "busca": "vazamento de dados o que fazer",
+   "titulo": "Vazamento de dados: o dever de avisar, de reparar e a multa",
+   "perguntas": [
+    "A empresa tem de me avisar?",
+    "Tenho direito a indenização?",
+    "Quando a empresa não responde?",
+    "Que sanções a ANPD aplica?"
+   ],
+   "fatos": [
+    "incid",
+    "repar",
+    "exime",
+    "seg",
+    "multa"
+   ],
+   "liga": [
+    "direitos-do-titular-de-dados",
+    "lgpd-na-empresa",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "cliente avisado de que seus dados vazaram",
+    "golpe aplicado com dados que só a empresa tinha",
+    "empresa que sofreu ataque e não sabe o que fazer"
+   ],
+   "chaves": [
+    "vazamento",
+    "incidente"
+   ]
+  },
+  {
+   "id": "lgpd-na-empresa",
+   "papel": "apoio",
+   "busca": "adequação à LGPD pequena empresa",
+   "titulo": "LGPD na pequena empresa: base legal, encarregado e segurança",
+   "perguntas": [
+    "Em que hipóteses posso tratar dados?",
+    "Preciso de encarregado?",
+    "Que segurança a lei exige?",
+    "Qual é o risco de multa?"
+   ],
+   "fatos": [
+    "bases",
+    "princ",
+    "encarregado",
+    "seg",
+    "multa",
+    "transp"
+   ],
+   "liga": [
+    "consentimento-e-dados-sensiveis",
+    "vazamento-de-dados",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "clínica, escritório ou loja com cadastro de clientes",
+    "empresa que recebeu pedido de um titular",
+    "negócio que usa lista de contatos para divulgar"
+   ],
+   "chaves": [
+    "adequacao",
+    "empresa",
+    "politica de privacidade"
+   ]
+  },
+  {
+   "id": "consentimento-e-dados-sensiveis",
+   "papel": "apoio",
+   "busca": "dados sensíveis LGPD consentimento",
+   "titulo": "Consentimento, dados sensíveis e dados de crianças na LGPD",
+   "perguntas": [
+    "Como o consentimento tem de ser?",
+    "O que é dado sensível?",
+    "Quando dá para tratar sem consentimento?",
+    "O que muda com dados de crianças?"
+   ],
+   "fatos": [
+    "consent",
+    "sens",
+    "crianca",
+    "dado",
+    "bases"
+   ],
+   "liga": [
+    "lgpd-na-empresa",
+    "direitos-do-titular-de-dados",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "escola ou clínica que lida com dados de menores",
+    "aplicativo que pede acesso a dados de saúde",
+    "formulário com autorização genérica"
+   ],
+   "chaves": [
+    "consentimento",
+    "sensivel",
+    "crianca"
+   ]
+  },
+  {
+   "id": "identificar-autor-na-internet",
+   "papel": "apoio",
+   "busca": "como descobrir quem está por trás de perfil falso",
+   "titulo": "Perfil falso ou anônimo: como a Justiça identifica o autor",
+   "perguntas": [
+    "Dá para descobrir quem é?",
+    "O que pedir ao juiz?",
+    "Por quanto tempo os registros ficam guardados?",
+    "A plataforma entrega os dados sem ordem judicial?"
+   ],
+   "fatos": [
+    "mci-reg",
+    "mci-1ano",
+    "mci-6m",
+    "mci-sigilo",
+    "mci-dir"
+   ],
+   "liga": [
+    "ofensa-nas-redes-sociais",
+    "golpe-pela-internet",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "perfil falso usando as fotos de alguém",
+    "ataques vindos de conta anônima",
+    "quem demorou para agir e teme perder as provas"
+   ],
+   "chaves": [
+    "perfil falso",
+    "anonimo",
+    "identificar"
+   ]
+  },
+  {
+   "id": "ofensa-nas-redes-sociais",
+   "papel": "apoio",
+   "busca": "fui ofendido nas redes sociais o que fazer",
+   "titulo": "Ofensa nas redes sociais: o crime, a pena triplicada e o prazo de 6 meses",
+   "perguntas": [
+    "Ofender na internet é crime?",
+    "A pena é maior?",
+    "Qual é o prazo para agir?",
+    "Como guardar a prova e identificar o autor?"
+   ],
+   "fatos": [
+    "honra",
+    "redes",
+    "decad",
+    "mci-reg",
+    "mci-6m"
+   ],
+   "liga": [
+    "identificar-autor-na-internet",
+    "perseguicao-online",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "comentário ofensivo em postagem pública",
+    "acusação falsa em grupo de mensagens",
+    "empresa atacada por avaliação mentirosa"
+   ],
+   "chaves": [
+    "ofensa",
+    "calunia",
+    "difama",
+    "redes sociais"
+   ]
+  },
+  {
+   "id": "perseguicao-online",
+   "papel": "apoio",
+   "busca": "perseguição na internet stalking crime",
+   "titulo": "Perseguição pela internet: quando vira crime e como reunir as provas",
+   "perguntas": [
+    "O que é o crime de perseguição?",
+    "Vale para mensagens e redes?",
+    "Qual é a pena?",
+    "Como identificar quem persegue?"
+   ],
+   "fatos": [
+    "stalking",
+    "mci-reg",
+    "mci-6m",
+    "decad",
+    "redes"
+   ],
+   "liga": [
+    "ofensa-nas-redes-sociais",
+    "identificar-autor-na-internet",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "ex que cria contas para continuar mandando mensagens",
+    "desconhecido que monitora e comenta tudo",
+    "perseguição a profissional com perfil público"
+   ],
+   "chaves": [
+    "persegui",
+    "stalking",
+    "assedio"
+   ]
+  },
+  {
+   "id": "golpe-pela-internet",
+   "papel": "apoio",
+   "busca": "caí em golpe pela internet o que fazer",
+   "titulo": "Golpe pela internet: o crime de fraude eletrônica e os prazos das provas",
+   "perguntas": [
+    "Que crime é?",
+    "Qual é a pena?",
+    "Como chegar ao autor?",
+    "Por quanto tempo os registros existem?"
+   ],
+   "fatos": [
+    "fraude",
+    "invasao",
+    "mci-reg",
+    "mci-1ano",
+    "mci-6m"
+   ],
+   "liga": [
+    "conta-invadida",
+    "identificar-autor-na-internet",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "falso boleto ou falsa central de atendimento",
+    "clonagem de aplicativo de mensagens",
+    "anúncio falso de venda"
+   ],
+   "chaves": [
+    "golpe",
+    "fraude",
+    "pix",
+    "estelionato"
+   ]
+  },
+  {
+   "id": "conta-invadida",
+   "papel": "apoio",
+   "busca": "invadiram minha conta o que fazer",
+   "titulo": "Conta ou celular invadido: o crime e a responsabilidade de quem guardava os dados",
+   "perguntas": [
+    "Invadir dispositivo é crime?",
+    "A empresa que guardava meus dados responde?",
+    "O que ela tinha de fazer para proteger?",
+    "Como pedir os registros de acesso?"
+   ],
+   "fatos": [
+    "invasao",
+    "seg",
+    "repar",
+    "exime",
+    "mci-reg"
+   ],
+   "liga": [
+    "golpe-pela-internet",
+    "vazamento-de-dados",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "rede social tomada por golpista",
+    "e-mail invadido e usado para pedir dinheiro",
+    "acesso indevido a conta de loja ou banco"
+   ],
+   "chaves": [
+    "invasao",
+    "hacke",
+    "conta invadida"
+   ]
+  },
+  {
+   "id": "imagens-intimas-divulgadas",
+   "papel": "apoio",
+   "busca": "divulgação de imagens íntimas sem consentimento",
+   "titulo": "Imagens íntimas divulgadas sem consentimento: a retirada e o crime",
+   "perguntas": [
+    "Como pedir a retirada?",
+    "A plataforma responde se não remover?",
+    "Divulgar é crime?",
+    "Como identificar quem divulgou?"
+   ],
+   "fatos": [
+    "mci-intima",
+    "intima-crime",
+    "mci-reg",
+    "stalking"
+   ],
+   "liga": [
+    "identificar-autor-na-internet",
+    "perseguicao-online",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "vítima de exposição por ex-parceiro",
+    "ameaça de divulgação",
+    "pais de adolescente exposta"
+   ],
+   "chaves": [
+    "intima",
+    "nudes",
+    "exposicao"
+   ]
+  },
+  {
+   "id": "compra-pela-internet",
+   "papel": "apoio",
+   "busca": "direitos na compra pela internet",
+   "titulo": "Compra pela internet: o que o site tem de informar, o atendimento e o arrependimento",
+   "perguntas": [
+    "O que o site é obrigado a mostrar?",
+    "Em quanto tempo têm de me responder?",
+    "Posso desistir da compra?",
+    "Como fica o estorno no cartão?"
+   ],
+   "fatos": [
+    "ecom-info",
+    "ecom-atend",
+    "ecom-arrep",
+    "arrep"
+   ],
+   "liga": [
+    "golpe-pela-internet",
+    "guia-direito-digital"
+   ],
+   "angulos": [
+    "loja virtual que não informa endereço nem CNPJ",
+    "produto que não agradou ao chegar",
+    "atendimento que não responde"
+   ],
+   "chaves": [
+    "compra online",
+    "loja virtual",
+    "e-commerce"
+   ]
+  }
+ ]
+}

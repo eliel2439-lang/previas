@@ -1,0 +1,491 @@
+{
+ "area": "bancario",
+ "nome": "Direito Bancário",
+ "casa": [
+  "banc",
+  "financ",
+  "consignad",
+  "divida"
+ ],
+ "artigos": [
+  {
+   "id": "guia-bancario",
+   "papel": "principal",
+   "busca": "dívida com banco o que fazer",
+   "titulo": "Dívida com banco: limites de juros, de descontos e de cobrança que a lei impõe",
+   "perguntas": [
+    "O que o banco é obrigado a informar antes do crédito?",
+    "Quanto pode ser descontado do salário ou do benefício?",
+    "Os juros do cartão têm teto?",
+    "O que acontece quando atraso o financiamento?",
+    "Existe saída para quem não consegue pagar tudo?"
+   ],
+   "fatos": [
+    "super-info",
+    "multa-2",
+    "quit",
+    "consig-clt",
+    "consig-inss",
+    "rotativo",
+    "ba-5",
+    "af-mora",
+    "super-plano",
+    "cobr-vex",
+    "cobr-dobro",
+    "cad-5",
+    "onus"
+   ],
+   "liga": [
+    "juros-do-cartao-de-credito",
+    "limite-do-consignado",
+    "busca-e-apreensao-de-veiculo",
+    "atraso-no-financiamento-do-imovel",
+    "superendividamento",
+    "cobranca-indevida-de-banco"
+   ],
+   "angulos": [
+    "quem está com várias parcelas atrasadas",
+    "aposentado com muitos descontos no benefício",
+    "quem recebeu notificação de cartório ou oficial de justiça"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "juros-do-cartao-de-credito",
+   "papel": "apoio",
+   "busca": "juros do rotativo do cartão limite",
+   "titulo": "Juros do cartão de crédito: o teto que não deixa a dívida passar do dobro",
+   "perguntas": [
+    "Existe limite para os juros do rotativo?",
+    "Vale para o parcelamento da fatura?",
+    "Posso levar a dívida para outro banco?",
+    "O que o banco tem de informar?"
+   ],
+   "fatos": [
+    "rotativo",
+    "portab",
+    "super-info",
+    "multa-2",
+    "quit"
+   ],
+   "liga": [
+    "superendividamento",
+    "cobranca-indevida-de-banco",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "fatura que virou bola de neve",
+    "quem paga só o mínimo há meses",
+    "quem recebeu oferta de parcelamento da fatura"
+   ],
+   "chaves": [
+    "cartao",
+    "rotativo",
+    "fatura"
+   ]
+  },
+  {
+   "id": "limite-do-consignado",
+   "papel": "apoio",
+   "busca": "margem consignável limite",
+   "titulo": "Consignado: quanto pode ser descontado do salário e do benefício do INSS",
+   "perguntas": [
+    "Qual é o limite para quem tem carteira assinada?",
+    "Qual é o limite para aposentados e pensionistas?",
+    "Como a margem se divide?",
+    "O INSS responde pela dívida?"
+   ],
+   "fatos": [
+    "consig-clt",
+    "consig-inss",
+    "consig-resp",
+    "super-info",
+    "super-assedio"
+   ],
+   "liga": [
+    "desconto-indevido-no-beneficio",
+    "emprestimo-nao-contratado",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "aposentado com a margem toda tomada",
+    "empregado que vai contratar o primeiro consignado",
+    "quem recebeu proposta de cartão consignado"
+   ],
+   "chaves": [
+    "consignado",
+    "margem"
+   ]
+  },
+  {
+   "id": "desconto-indevido-no-beneficio",
+   "papel": "apoio",
+   "busca": "desconto indevido no benefício do INSS",
+   "titulo": "Desconto que você não autorizou no benefício do INSS: o que a lei permite descontar",
+   "perguntas": [
+    "O que pode ser descontado do benefício?",
+    "Associação pode descontar mensalidade?",
+    "Tenho direito à devolução em dobro?",
+    "Quem tem de provar a autorização?"
+   ],
+   "fatos": [
+    "assoc",
+    "cobr-dobro",
+    "onus",
+    "serv",
+    "consig-inss"
+   ],
+   "liga": [
+    "emprestimo-nao-contratado",
+    "limite-do-consignado",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "aposentado que achou desconto de associação no extrato",
+    "filho que confere o extrato dos pais",
+    "pensionista com desconto de cartão que nunca usou"
+   ],
+   "chaves": [
+    "desconto",
+    "beneficio",
+    "associacao"
+   ]
+  },
+  {
+   "id": "emprestimo-nao-contratado",
+   "papel": "apoio",
+   "busca": "empréstimo que não fiz apareceu no meu nome",
+   "titulo": "Empréstimo que você não contratou: a responsabilidade do banco",
+   "perguntas": [
+    "O banco responde por fraude de terceiro?",
+    "Quem tem de provar que eu contratei?",
+    "O que posso pedir de volta?",
+    "Pressão para contratar crédito é permitida?"
+   ],
+   "fatos": [
+    "serv",
+    "onus",
+    "cobr-dobro",
+    "super-assedio",
+    "cad-corr"
+   ],
+   "liga": [
+    "desconto-indevido-no-beneficio",
+    "nome-negativado-pelo-banco",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "dinheiro que caiu na conta sem pedido",
+    "contrato feito por telefone com idoso",
+    "golpe com uso dos dados da vítima"
+   ],
+   "chaves": [
+    "emprestimo",
+    "fraude",
+    "nao contratei"
+   ],
+   "grupo": "indevido"
+  },
+  {
+   "id": "busca-e-apreensao-de-veiculo",
+   "papel": "apoio",
+   "busca": "busca e apreensão de veículo prazo para pagar",
+   "titulo": "Busca e apreensão do carro financiado: os 5 dias para pagar e os 15 para responder",
+   "perguntas": [
+    "Quando o banco pode pedir a busca e apreensão?",
+    "Como a mora é comprovada?",
+    "O que preciso pagar para reaver o carro?",
+    "Qual é o prazo da defesa?",
+    "E se o banco estiver errado?"
+   ],
+   "fatos": [
+    "ba-mora",
+    "ba-liminar",
+    "ba-5",
+    "ba-resp",
+    "ba-multa",
+    "ba-saldo"
+   ],
+   "liga": [
+    "retomada-de-veiculo-em-cartorio",
+    "guia-bancario",
+    "superendividamento"
+   ],
+   "angulos": [
+    "carro apreendido ontem",
+    "quem recebeu a carta de notificação",
+    "quem quer devolver o carro e saber do saldo"
+   ],
+   "chaves": [
+    "busca e apreensao",
+    "veiculo",
+    "carro financiado"
+   ]
+  },
+  {
+   "id": "retomada-de-veiculo-em-cartorio",
+   "papel": "apoio",
+   "busca": "busca e apreensão extrajudicial de veículo",
+   "titulo": "Retomada do veículo em cartório: quando o contrato permite e o prazo de 20 dias",
+   "perguntas": [
+    "O banco pode retomar o carro sem processo?",
+    "O que o contrato precisa ter?",
+    "Qual é o prazo para pagar?",
+    "O que acontece se a cobrança for indevida?"
+   ],
+   "fatos": [
+    "ba-cart",
+    "ba-mora",
+    "ba-multa",
+    "ba-saldo"
+   ],
+   "liga": [
+    "busca-e-apreensao-de-veiculo",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "quem recebeu notificação do cartório",
+    "quem vai assinar um financiamento novo",
+    "quem discorda do valor cobrado"
+   ],
+   "chaves": [
+    "extrajudicial",
+    "cartorio",
+    "veiculo"
+   ],
+   "grupo": "busca"
+  },
+  {
+   "id": "atraso-no-financiamento-do-imovel",
+   "papel": "apoio",
+   "busca": "atrasei o financiamento da casa o que acontece",
+   "titulo": "Parcela do imóvel atrasada: os 15 dias da intimação e a consolidação da propriedade",
+   "perguntas": [
+    "O que acontece quando atraso?",
+    "Qual é o prazo para pagar depois da intimação?",
+    "Ainda dá para pagar depois desse prazo?",
+    "Perco tudo o que paguei?"
+   ],
+   "fatos": [
+    "af-mora",
+    "af-resid",
+    "af-leilao",
+    "perda-parc",
+    "multa-2"
+   ],
+   "liga": [
+    "leilao-do-imovel-financiado",
+    "guia-bancario",
+    "superendividamento"
+   ],
+   "angulos": [
+    "família com três parcelas em atraso",
+    "quem recebeu a intimação do cartório de imóveis",
+    "quem perdeu renda e quer renegociar"
+   ],
+   "chaves": [
+    "financiamento de imovel",
+    "casa",
+    "atraso"
+   ]
+  },
+  {
+   "id": "leilao-do-imovel-financiado",
+   "papel": "apoio",
+   "busca": "leilão de imóvel financiado direito de preferência",
+   "titulo": "Imóvel financiado indo a leilão: prazos, preferência do devedor e desocupação",
+   "perguntas": [
+    "Em quanto tempo o imóvel vai a leilão?",
+    "O devedor pode comprar de volta?",
+    "Quando tem de desocupar?",
+    "O que é a taxa de ocupação?"
+   ],
+   "fatos": [
+    "af-leilao",
+    "af-posse",
+    "af-taxa",
+    "af-resid",
+    "af-mora"
+   ],
+   "liga": [
+    "atraso-no-financiamento-do-imovel",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "quem viu o edital do leilão da própria casa",
+    "arrematante que quer a posse",
+    "quem continua morando depois da consolidação"
+   ],
+   "chaves": [
+    "leilao",
+    "arremat"
+   ]
+  },
+  {
+   "id": "quitacao-antecipada",
+   "papel": "apoio",
+   "busca": "quitação antecipada desconto dos juros",
+   "titulo": "Quitar antes do prazo: o desconto proporcional dos juros",
+   "perguntas": [
+    "Tenho direito a desconto?",
+    "Vale para quitação parcial?",
+    "O banco tem de informar isso?",
+    "Em quanto tempo recebo o termo de quitação do imóvel?"
+   ],
+   "fatos": [
+    "quit",
+    "super-info",
+    "af-quit",
+    "portab"
+   ],
+   "liga": [
+    "guia-bancario",
+    "juros-do-cartao-de-credito"
+   ],
+   "angulos": [
+    "quem recebeu um dinheiro extra e quer quitar",
+    "quem vai usar o FGTS para amortizar",
+    "quem quitou e não recebeu o documento"
+   ],
+   "chaves": [
+    "quitar",
+    "antecipa",
+    "amortiza"
+   ]
+  },
+  {
+   "id": "superendividamento",
+   "papel": "apoio",
+   "busca": "lei do superendividamento renegociar dívidas",
+   "titulo": "Superendividamento: o plano para pagar todas as dívidas em até 5 anos",
+   "perguntas": [
+    "Quem é superendividado?",
+    "Como funciona a audiência com os credores?",
+    "E se o banco não aceitar?",
+    "O que o banco devia ter feito antes de emprestar?"
+   ],
+   "fatos": [
+    "super-def",
+    "super-plano",
+    "super-comp",
+    "super-dever",
+    "super-assedio"
+   ],
+   "liga": [
+    "limite-do-consignado",
+    "juros-do-cartao-de-credito",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "quem compromete quase toda a renda com parcelas",
+    "idoso que contratou vários empréstimos por insistência",
+    "quem quer juntar cartão, cheque especial e empréstimos"
+   ],
+   "chaves": [
+    "superendivid",
+    "renegocia"
+   ]
+  },
+  {
+   "id": "cobranca-indevida-de-banco",
+   "papel": "apoio",
+   "busca": "cobrança indevida de tarifa bancária",
+   "titulo": "Cobrança indevida de banco: devolução em dobro e limites da cobrança",
+   "perguntas": [
+    "Quando cabe devolução em dobro?",
+    "O banco pode ligar para o meu trabalho?",
+    "Quem prova que a cobrança é devida?",
+    "Qual é o limite da multa por atraso?"
+   ],
+   "fatos": [
+    "cobr-dobro",
+    "cobr-vex",
+    "onus",
+    "multa-2",
+    "clausulas"
+   ],
+   "liga": [
+    "nome-negativado-pelo-banco",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "tarifa de pacote que nunca foi contratado",
+    "seguro embutido no empréstimo",
+    "ligações diárias de cobrança"
+   ],
+   "chaves": [
+    "tarifa",
+    "cobranca",
+    "seguro"
+   ]
+  },
+  {
+   "id": "nome-negativado-pelo-banco",
+   "papel": "apoio",
+   "busca": "banco negativou meu nome indevidamente",
+   "titulo": "Nome negativado pelo banco: o aviso, a correção e o prazo de 5 anos",
+   "perguntas": [
+    "O banco tem de avisar antes?",
+    "Por quanto tempo o registro pode ficar?",
+    "Como corrigir um erro?",
+    "O banco responde por negativação de dívida que não é minha?"
+   ],
+   "fatos": [
+    "cad-aviso",
+    "cad-5",
+    "cad-corr",
+    "serv",
+    "onus"
+   ],
+   "liga": [
+    "cobranca-indevida-de-banco",
+    "emprestimo-nao-contratado",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "dívida paga e nome ainda sujo",
+    "negativação por contrato desconhecido",
+    "registro antigo que não saiu"
+   ],
+   "chaves": [
+    "negativ",
+    "serasa",
+    "spc"
+   ]
+  },
+  {
+   "id": "contrato-de-emprestimo",
+   "papel": "apoio",
+   "busca": "o que o banco deve informar no empréstimo",
+   "titulo": "Contrato de empréstimo: o que o banco tem de informar e o que o juiz pode rever",
+   "perguntas": [
+    "O que tem de ser informado antes?",
+    "Tenho direito à cópia do contrato?",
+    "O que o juiz pode reduzir?",
+    "Que cláusulas são nulas?"
+   ],
+   "fatos": [
+    "super-info",
+    "super-dever",
+    "clausulas",
+    "multa-2",
+    "quit"
+   ],
+   "liga": [
+    "superendividamento",
+    "quitacao-antecipada",
+    "guia-bancario"
+   ],
+   "angulos": [
+    "quem assinou sem receber cópia",
+    "quem descobriu encargos que não foram explicados",
+    "quem vai contratar e quer comparar propostas"
+   ],
+   "chaves": [
+    "contrato",
+    "juros",
+    "revis"
+   ]
+  }
+ ]
+}

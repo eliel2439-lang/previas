@@ -1,0 +1,368 @@
+{
+ "area": "saude",
+ "nome": "Direito da Saúde",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na Lei dos Planos de Saúde (9.656/1998), no Código de Defesa do Consumidor, no Código Civil e na Lei 7.713/1988, no site do Planalto. O texto é paráfrase fiel do resumo da página. Resoluções da ANS e decisões de tribunais sobre casos específicos não entram.",
+ "fatos": [
+  {
+   "id": "ref",
+   "t": "O plano-referência cobre atendimento ambulatorial e hospitalar, partos e tratamentos, no Brasil, com as exceções que a própria lei lista.",
+   "lei": "Lei 9.656/1998, art. 10",
+   "arts": [
+    "10"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rol",
+   "t": "A amplitude da cobertura dos planos é definida pela ANS, que publica o rol de procedimentos.",
+   "lei": "Lei 9.656/1998, art. 10, § 4º",
+   "arts": [
+    "10"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cancer-oral",
+   "t": "Os medicamentos orais contra o câncer são de cobertura obrigatória quando prescritos pelo médico e registrados na Anvisa.",
+   "lei": "Lei 9.656/1998, art. 10, § 6º",
+   "arts": [
+    "10"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Inferência do resumo: a lei trata de antineoplásicos orais e itens relacionados.",
+   "status": "ok"
+  },
+  {
+   "id": "fora-rol",
+   "t": "O tratamento que não está no rol da ANS deve ser autorizado quando tem eficácia comprovada ou recomendação da Conitec ou de órgão internacional de avaliação de tecnologias em saúde.",
+   "lei": "Lei 9.656/1998, art. 10, § 13",
+   "arts": [
+    "10"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "preex",
+   "t": "Depois de 24 meses de contrato, o plano não pode excluir cobertura de doença ou lesão preexistente; cabe à operadora provar que o consumidor já sabia da doença, e ela não pode suspender o atendimento até essa prova.",
+   "lei": "Lei 9.656/1998, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "24 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "car",
+   "t": "As carências máximas são de 300 dias para parto a termo, 180 dias para os demais casos e 24 horas para urgência e emergência.",
+   "lei": "Lei 9.656/1998, art. 12, V",
+   "arts": [
+    "12"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "300 dias",
+    "180 dias",
+    "24 horas"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "recont",
+   "t": "No plano individual, é proibida a recontagem de carências.",
+   "lei": "Lei 9.656/1998, art. 13, parágrafo único, I",
+   "arts": [
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resc",
+   "t": "O plano individual só pode ser suspenso ou cancelado pela operadora por fraude ou por falta de pagamento por mais de 60 dias, e desde que o consumidor seja notificado até o 50º dia de atraso.",
+   "lei": "Lei 9.656/1998, art. 13, parágrafo único, II",
+   "arts": [
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "A lei conta os 60 dias, consecutivos ou não, dentro de 12 meses; esse detalhe não apareceu no resumo lido.",
+   "status": "ok"
+  },
+  {
+   "id": "intern",
+   "t": "É proibido suspender ou cancelar o plano individual durante a internação do titular.",
+   "lei": "Lei 9.656/1998, art. 13, parágrafo único, III",
+   "arts": [
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "idade",
+   "t": "Ninguém pode ser impedido de entrar num plano de saúde por causa da idade ou de deficiência.",
+   "lei": "Lei 9.656/1998, art. 14",
+   "arts": [
+    "14"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reaj",
+   "t": "O reajuste por faixa etária só vale se as faixas e os percentuais estiverem no contrato, e é proibido para quem tem mais de 60 anos e está no plano há mais de 10 anos.",
+   "lei": "Lei 9.656/1998, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 anos",
+    "10 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "contr",
+   "t": "O contrato do plano deve informar, entre outros pontos, as carências, as faixas etárias, os eventos excluídos, o tipo de contratação, a área de abrangência e o número de registro na ANS.",
+   "lei": "Lei 9.656/1998, art. 16",
+   "arts": [
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rede",
+   "t": "O profissional ou hospital credenciado não pode discriminar o consumidor do plano, e a marcação deve dar prioridade às emergências, aos maiores de 65 anos, às gestantes, às lactantes e às crianças de até 5 anos.",
+   "lei": "Lei 9.656/1998, art. 18",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "65 anos",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dem",
+   "t": "O empregado demitido sem justa causa que contribuía para o plano da empresa pode continuar nele, com a mesma cobertura, pagando o valor integral, por um terço do tempo em que ficou no plano, com mínimo de 6 meses e máximo de 24 meses.",
+   "lei": "Lei 9.656/1998, art. 30",
+   "arts": [
+    "30"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses",
+    "24 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "apos",
+   "t": "O aposentado que contribuiu por pelo menos 10 anos para o plano da empresa pode continuar nele, com a mesma cobertura, pagando o valor integral; quem contribuiu por menos tempo fica 1 ano para cada ano de contribuição.",
+   "lei": "Lei 9.656/1998, art. 31",
+   "arts": [
+    "31"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 anos",
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "urg",
+   "t": "A cobertura é obrigatória nos casos de emergência, declarada pelo médico, e de urgência, que inclui acidentes pessoais e complicações da gravidez.",
+   "lei": "Lei 9.656/1998, art. 35-C",
+   "arts": [
+    "35-C"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cdc-plano",
+   "t": "O Código de Defesa do Consumidor se aplica de forma subsidiária aos contratos de plano de saúde.",
+   "lei": "Lei 9.656/1998, art. 35-G",
+   "arts": [
+    "35-G"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "interp",
+   "t": "As cláusulas do contrato são interpretadas da maneira mais favorável ao consumidor.",
+   "lei": "CDC, art. 47",
+   "arts": [
+    "47"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "clausulas",
+   "t": "São nulas as cláusulas que colocam o consumidor em desvantagem exagerada, restringem direitos essenciais do contrato ou permitem ao fornecedor mudar sozinho o preço ou o conteúdo do contrato.",
+   "lei": "CDC, art. 51",
+   "arts": [
+    "51"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "onus",
+   "t": "O juiz pode inverter o ônus da prova a favor do consumidor quando a alegação for verossímil ou ele for hipossuficiente.",
+   "lei": "CDC, art. 6º, VIII",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "serv",
+   "t": "O fornecedor de serviços, como o hospital e a clínica, responde pelos danos causados por defeito na prestação, independentemente de culpa; o profissional liberal, como o médico, só responde se houver culpa (§ 4º).",
+   "lei": "CDC, art. 14",
+   "arts": [
+    "14"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc",
+   "t": "O prazo para pedir reparação de danos causados por defeito do serviço é de 5 anos, contados do conhecimento do dano e de quem o causou.",
+   "lei": "CDC, art. 27",
+   "arts": [
+    "27"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "erro",
+   "t": "O profissional de saúde que, por negligência, imprudência ou imperícia, causa a morte do paciente, agrava o seu mal ou lhe causa lesão tem o dever de indenizar.",
+   "lei": "CC, art. 951",
+   "arts": [
+    "951"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lesao",
+   "t": "Na lesão à saúde, a indenização cobre as despesas do tratamento e o que a pessoa deixou de ganhar até a recuperação; se a capacidade de trabalho ficar reduzida, inclui pensão, que pode ser pedida de uma só vez.",
+   "lei": "CC, arts. 949 e 950",
+   "arts": [
+    "949",
+    "950"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ir",
+   "t": "São isentos de imposto de renda os proventos de aposentadoria de quem tem, entre outras, neoplasia maligna, cardiopatia grave, doença de Parkinson, esclerose múltipla, cegueira, nefropatia grave ou AIDS, com base em conclusão da medicina especializada, mesmo que a doença tenha surgido depois da aposentadoria.",
+   "lei": "Lei 7.713/1988, art. 6º, XIV",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7713compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-sus",
+   "assunto": "Fornecimento de medicamento pelo SUS (temas do STF)",
+   "porque": "Não lido na fonte."
+  },
+  {
+   "id": "p-coletivo",
+   "assunto": "Cancelamento e reajuste de plano coletivo (regras da ANS)",
+   "porque": "Resoluções da ANS não foram lidas."
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "area": "empresarial",
+ "nome": "Direito Empresarial",
+ "casa": [
+  "empres",
+  "societ",
+  "comercial",
+  "recuperacao judicial",
+  "falenc",
+  "marcas"
+ ],
+ "artigos": [
+  {
+   "id": "guia-empresarial",
+   "papel": "principal",
+   "busca": "direitos e deveres do sócio de empresa",
+   "titulo": "Sociedade, dívidas e marca: o que o empresário precisa saber da lei",
+   "perguntas": [
+    "Até onde o sócio responde pelas dívidas?",
+    "Como as decisões são tomadas na limitada?",
+    "O que fazer quando a empresa não consegue pagar os credores?",
+    "Como proteger a marca?",
+    "O que muda ao comprar ou vender um negócio?"
+   ],
+   "fatos": [
+    "ltda",
+    "uni",
+    "quorum",
+    "retirada",
+    "exclusao",
+    "desc",
+    "rj-req",
+    "rj-stay",
+    "rj-plano",
+    "fal-ped",
+    "m-prop",
+    "m-10",
+    "tresp-div",
+    "tresp-conc"
+   ],
+   "liga": [
+    "responsabilidade-do-socio",
+    "saida-de-socio",
+    "recuperacao-judicial-requisitos",
+    "registro-de-marca",
+    "compra-e-venda-de-empresa",
+    "desconsideracao-da-personalidade-juridica"
+   ],
+   "angulos": [
+    "quem vai abrir empresa com um sócio",
+    "empresário com dívidas crescendo",
+    "quem negocia a compra de um negócio em funcionamento"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "responsabilidade-do-socio",
+   "papel": "apoio",
+   "busca": "sócio responde pelas dívidas da empresa limitada",
+   "titulo": "Sociedade limitada: até onde vai a responsabilidade de cada sócio",
+   "perguntas": [
+    "O sócio responde com os bens pessoais?",
+    "O que é integralizar o capital?",
+    "Quem administra responde por mais?",
+    "E as dívidas de tributos?"
+   ],
+   "fatos": [
+    "ltda",
+    "capital",
+    "adm",
+    "desc",
+    "trib-adm"
+   ],
+   "liga": [
+    "desconsideracao-da-personalidade-juridica",
+    "sociedade-de-um-socio",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "sócio que só investiu e não administra",
+    "sócio com capital ainda não integralizado",
+    "administrador preocupado com dívida fiscal"
+   ],
+   "chaves": [
+    "socio",
+    "limitada",
+    "ltda",
+    "responsabilidade"
+   ]
+  },
+  {
+   "id": "sociedade-de-um-socio",
+   "papel": "apoio",
+   "busca": "sociedade limitada unipessoal",
+   "titulo": "Limitada com um só sócio: como funciona e o que a diferencia do MEI",
+   "perguntas": [
+    "Posso ter uma limitada sozinho?",
+    "Como fica a responsabilidade?",
+    "Qual é a diferença para o MEI?",
+    "Que limites de faturamento existem?"
+   ],
+   "fatos": [
+    "uni",
+    "ltda",
+    "mei",
+    "sn-lim",
+    "supl"
+   ],
+   "liga": [
+    "responsabilidade-do-socio",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "profissional que quer separar o patrimônio pessoal",
+    "MEI perto de estourar o limite",
+    "quem comprou a parte do ex-sócio"
+   ],
+   "chaves": [
+    "unipessoal",
+    "slu",
+    "abrir empresa",
+    "mei"
+   ]
+  },
+  {
+   "id": "desconsideracao-da-personalidade-juridica",
+   "papel": "apoio",
+   "busca": "desconsideração da personalidade jurídica requisitos",
+   "titulo": "Quando a Justiça alcança os bens do sócio: desvio de finalidade e confusão patrimonial",
+   "perguntas": [
+    "O que a lei exige?",
+    "O que é confusão patrimonial?",
+    "Pertencer a um grupo de empresas basta?",
+    "Dívida de tributo segue a mesma regra?"
+   ],
+   "fatos": [
+    "desc",
+    "ltda",
+    "trib-adm",
+    "adm"
+   ],
+   "liga": [
+    "responsabilidade-do-socio",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "empresa que paga contas pessoais do dono",
+    "credor que não acha bens da sociedade",
+    "sócio incluído numa execução"
+   ],
+   "chaves": [
+    "desconsidera",
+    "confusao patrimonial"
+   ],
+   "grupo": "socio"
+  },
+  {
+   "id": "saida-de-socio",
+   "papel": "apoio",
+   "busca": "como sair de uma sociedade limitada",
+   "titulo": "Sair da sociedade: cessão de quotas e direito de retirada",
+   "perguntas": [
+    "Posso vender minhas quotas a quem eu quiser?",
+    "Os outros sócios podem barrar?",
+    "Quando tenho direito de retirada?",
+    "Qual é o prazo?"
+   ],
+   "fatos": [
+    "cessao",
+    "retirada",
+    "quorum",
+    "supl"
+   ],
+   "liga": [
+    "exclusao-de-socio",
+    "decisoes-na-limitada",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "sócio que quer vender a parte a um terceiro",
+    "sócio vencido numa mudança do contrato",
+    "sociedade entre parentes em conflito"
+   ],
+   "chaves": [
+    "saida de socio",
+    "quotas",
+    "retirada"
+   ]
+  },
+  {
+   "id": "exclusao-de-socio",
+   "papel": "apoio",
+   "busca": "exclusão de sócio por justa causa",
+   "titulo": "Excluir um sócio: o que a lei exige e o direito de defesa",
+   "perguntas": [
+    "Quando um sócio pode ser excluído?",
+    "Que maioria é necessária?",
+    "O contrato precisa prever?",
+    "O sócio tem direito de se defender?"
+   ],
+   "fatos": [
+    "exclusao",
+    "quorum",
+    "delib",
+    "supl"
+   ],
+   "liga": [
+    "saida-de-socio",
+    "decisoes-na-limitada",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "sócio que concorre com a própria empresa",
+    "sócio que desvia recursos",
+    "sócio minoritário ameaçado de exclusão"
+   ],
+   "chaves": [
+    "exclusao",
+    "expulsar socio"
+   ]
+  },
+  {
+   "id": "decisoes-na-limitada",
+   "papel": "apoio",
+   "busca": "quórum de deliberação sociedade limitada",
+   "titulo": "Decisões na limitada: o que depende dos sócios e com quantos votos",
+   "perguntas": [
+    "Que assuntos os sócios têm de decidir?",
+    "Qual é o quórum para mudar o contrato?",
+    "E para as demais decisões?",
+    "Quem escolhe o administrador?"
+   ],
+   "fatos": [
+    "delib",
+    "quorum",
+    "adm",
+    "retirada"
+   ],
+   "liga": [
+    "saida-de-socio",
+    "exclusao-de-socio",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "sociedade com sócios em partes iguais",
+    "sócio majoritário que quer mudar o contrato",
+    "minoritário que quer entender o seu peso"
+   ],
+   "chaves": [
+    "quorum",
+    "deliberacao",
+    "contrato social"
+   ]
+  },
+  {
+   "id": "compra-e-venda-de-empresa",
+   "papel": "apoio",
+   "busca": "comprar empresa em funcionamento dívidas",
+   "titulo": "Comprar ou vender um negócio: quem fica com as dívidas e o registro do contrato",
+   "perguntas": [
+    "Quem compra responde pelas dívidas antigas?",
+    "E pelos tributos?",
+    "Por quanto tempo o vendedor continua obrigado?",
+    "O contrato precisa ser registrado?"
+   ],
+   "fatos": [
+    "estab",
+    "tresp-reg",
+    "tresp-div",
+    "trib-suc",
+    "tresp-conc"
+   ],
+   "liga": [
+    "concorrencia-depois-da-venda",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "quem vai comprar um ponto com clientela",
+    "vendedor que quer saber quando fica livre",
+    "comprador surpreendido por dívida não informada"
+   ],
+   "chaves": [
+    "trespasse",
+    "compra de empresa",
+    "venda de empresa"
+   ]
+  },
+  {
+   "id": "concorrencia-depois-da-venda",
+   "papel": "apoio",
+   "busca": "vendi minha empresa posso abrir outra igual",
+   "titulo": "Vendi o negócio: posso abrir outro no mesmo ramo?",
+   "perguntas": [
+    "A lei proíbe a concorrência?",
+    "Por quanto tempo?",
+    "O contrato pode liberar?",
+    "O que é concorrência desleal?"
+   ],
+   "fatos": [
+    "tresp-conc",
+    "tresp-reg",
+    "desleal",
+    "estab"
+   ],
+   "liga": [
+    "compra-e-venda-de-empresa",
+    "concorrencia-desleal",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "vendedor que quer continuar no ramo",
+    "comprador que viu o antigo dono abrir ao lado",
+    "quem vai redigir o contrato de venda"
+   ],
+   "chaves": [
+    "nao concorrencia",
+    "concorrer"
+   ]
+  },
+  {
+   "id": "recuperacao-judicial-requisitos",
+   "papel": "apoio",
+   "busca": "recuperação judicial quem pode pedir",
+   "titulo": "Recuperação judicial: quem pode pedir e o que acontece com as cobranças",
+   "perguntas": [
+    "Quem pode pedir?",
+    "Que documentos são exigidos?",
+    "As execuções param?",
+    "Que dívidas entram?"
+   ],
+   "fatos": [
+    "rj-obj",
+    "rj-req",
+    "rj-doc",
+    "rj-stay",
+    "rj-cred"
+   ],
+   "liga": [
+    "recuperacao-judicial-prazos",
+    "recuperacao-de-pequena-empresa",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "empresa com bloqueios e execuções em série",
+    "empresário que quer evitar a falência",
+    "contador que prepara a documentação"
+   ],
+   "chaves": [
+    "recuperacao judicial"
+   ]
+  },
+  {
+   "id": "recuperacao-judicial-prazos",
+   "papel": "apoio",
+   "busca": "prazos da recuperação judicial plano",
+   "titulo": "Recuperação judicial: os prazos do plano, da objeção e da assembleia",
+   "perguntas": [
+    "Em quanto tempo o plano tem de ser apresentado?",
+    "Como os credores reagem?",
+    "Como ficam os trabalhadores?",
+    "Quando a recuperação vira falência?"
+   ],
+   "fatos": [
+    "rj-plano",
+    "rj-obj30",
+    "rj-agc",
+    "rj-trab",
+    "rj-2anos",
+    "rj-conv"
+   ],
+   "liga": [
+    "recuperacao-judicial-requisitos",
+    "credor-de-empresa-em-recuperacao",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "empresa que acabou de ter o processamento deferido",
+    "credor que quer acompanhar",
+    "empregado com salários atrasados"
+   ],
+   "chaves": [
+    "plano de recuperacao",
+    "assembleia de credores"
+   ],
+   "grupo": "recuperacao"
+  },
+  {
+   "id": "recuperacao-de-pequena-empresa",
+   "papel": "apoio",
+   "busca": "recuperação judicial para microempresa",
+   "titulo": "Recuperação de micro e pequena empresa: o plano especial em até 36 parcelas",
+   "perguntas": [
+    "Pequena empresa pode pedir recuperação?",
+    "O que é o plano especial?",
+    "Em quantas parcelas?",
+    "Quando vence a primeira?"
+   ],
+   "fatos": [
+    "rj-me",
+    "rj-req",
+    "sn-lim",
+    "rj-stay"
+   ],
+   "liga": [
+    "recuperacao-judicial-requisitos",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "comércio pequeno com dívidas de fornecedores",
+    "prestador de serviço com queda de faturamento",
+    "quem acha que recuperação é só para empresa grande"
+   ],
+   "chaves": [
+    "pequena empresa",
+    "microempresa",
+    "parcelar dividas"
+   ]
+  },
+  {
+   "id": "credor-de-empresa-em-recuperacao",
+   "papel": "apoio",
+   "busca": "empresa devedora entrou em recuperação judicial",
+   "titulo": "Seu devedor pediu recuperação judicial: o que muda para o credor",
+   "perguntas": [
+    "Meu crédito entra na recuperação?",
+    "Minha execução para?",
+    "Posso contestar o plano?",
+    "Em que ordem se recebe na falência?"
+   ],
+   "fatos": [
+    "rj-cred",
+    "rj-stay",
+    "rj-obj30",
+    "fal-ordem",
+    "rj-trab"
+   ],
+   "liga": [
+    "pedido-de-falencia",
+    "recuperacao-judicial-prazos",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "fornecedor com duplicatas em aberto",
+    "ex-empregado com ação trabalhista",
+    "banco com garantia fiduciária"
+   ],
+   "chaves": [
+    "credor",
+    "habilitacao de credito"
+   ]
+  },
+  {
+   "id": "pedido-de-falencia",
+   "papel": "apoio",
+   "busca": "pedido de falência por dívida não paga",
+   "titulo": "Pedido de falência: quando o credor pode pedir e como o devedor evita",
+   "perguntas": [
+    "Quando o credor pode pedir a falência?",
+    "Qual é o valor mínimo?",
+    "Como o devedor se defende?",
+    "Em que ordem os credores recebem?"
+   ],
+   "fatos": [
+    "fal-ped",
+    "fal-def",
+    "fal-ordem",
+    "rj-conv"
+   ],
+   "liga": [
+    "credor-de-empresa-em-recuperacao",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "credor com título protestado",
+    "empresa citada num pedido de falência",
+    "sócio que quer entender o risco"
+   ],
+   "chaves": [
+    "falencia"
+   ]
+  },
+  {
+   "id": "registro-de-marca",
+   "papel": "apoio",
+   "busca": "como registrar marca e quanto tempo vale",
+   "titulo": "Registro de marca: o que pode ser registrado, os 10 anos e a renovação",
+   "perguntas": [
+    "O que pode ser marca?",
+    "O uso sem registro protege?",
+    "Por quanto tempo vale?",
+    "Alguém pode se opor ao meu pedido?"
+   ],
+   "fatos": [
+    "m-sinal",
+    "m-prop",
+    "m-10",
+    "m-opos",
+    "m-cad"
+   ],
+   "liga": [
+    "uso-indevido-de-marca",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "negócio novo escolhendo o nome",
+    "empresa que usa o nome há anos sem registro",
+    "quem recebeu oposição ao pedido"
+   ],
+   "chaves": [
+    "marca",
+    "inpi",
+    "registro"
+   ]
+  },
+  {
+   "id": "uso-indevido-de-marca",
+   "papel": "apoio",
+   "busca": "uso indevido de marca o que fazer",
+   "titulo": "Copiaram a sua marca: nulidade, caducidade e crime",
+   "perguntas": [
+    "Imitar marca é crime?",
+    "Como anular um registro indevido?",
+    "O que é caducidade?",
+    "Quem usava antes tem algum direito?"
+   ],
+   "fatos": [
+    "m-crime",
+    "m-nul",
+    "m-cad",
+    "m-prop",
+    "desleal"
+   ],
+   "liga": [
+    "registro-de-marca",
+    "concorrencia-desleal",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "concorrente usando nome parecido",
+    "marca registrada por terceiro de má-fé",
+    "marca registrada e abandonada por outro"
+   ],
+   "chaves": [
+    "copia",
+    "imitacao",
+    "pirataria"
+   ],
+   "grupo": "marca"
+  },
+  {
+   "id": "concorrencia-desleal",
+   "papel": "apoio",
+   "busca": "concorrência desleal o que é",
+   "titulo": "Concorrência desleal: o que a lei pune",
+   "perguntas": [
+    "O que é concorrência desleal?",
+    "Falar mal do concorrente é crime?",
+    "E desviar clientes?",
+    "Ex-sócio pode levar a clientela?"
+   ],
+   "fatos": [
+    "desleal",
+    "tresp-conc",
+    "m-crime",
+    "exclusao"
+   ],
+   "liga": [
+    "uso-indevido-de-marca",
+    "concorrencia-depois-da-venda",
+    "guia-empresarial"
+   ],
+   "angulos": [
+    "ex-funcionário que abriu negócio com a lista de clientes",
+    "concorrente que espalha informação falsa",
+    "uso de nome comercial parecido"
+   ],
+   "chaves": [
+    "concorrencia desleal",
+    "clientela"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "area": "previdenciario",
+ "nome": "Direito Previdenciário",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na Lei 8.213/1991 consolidada, na Emenda Constitucional 103/2019 e na Lei 8.742/1993 (LOAS), no site do Planalto. O texto é paráfrase fiel do resumo da página. Valores de teto e de salário mínimo mudam todo ano e não entram; cálculo de caso concreto depende do histórico de contribuições (CNIS).",
+ "fatos": [
+  {
+   "id": "seg",
+   "t": "São segurados obrigatórios da Previdência o empregado, o empregado doméstico, o contribuinte individual, o trabalhador avulso e o segurado especial.",
+   "lei": "Lei 8.213/1991, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "graca",
+   "t": "Quem para de contribuir mantém a qualidade de segurado por 12 meses, e por todo o tempo em que estiver recebendo benefício; a lei prevê prazos maiores em alguns casos.",
+   "lei": "Lei 8.213/1991, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses"
+   ],
+   "obs": "Os prazos maiores (mais contribuições, desemprego) não foram lidos em detalhe: não afirmar 24 ou 36 meses.",
+   "status": "ok"
+  },
+  {
+   "id": "dep",
+   "t": "São dependentes, em classes: o cônjuge, o companheiro e o filho não emancipado; depois os pais; depois o irmão não emancipado.",
+   "lei": "Lei 8.213/1991, art. 16",
+   "arts": [
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "acid",
+   "t": "Acidente do trabalho é o que ocorre pelo exercício do trabalho a serviço da empresa ou do empregador doméstico e provoca lesão ou redução da capacidade para o trabalho.",
+   "lei": "Lei 8.213/1991, art. 19",
+   "arts": [
+    "19"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "doenca-trab",
+   "t": "A doença profissional e a doença do trabalho são equiparadas a acidente do trabalho; a doença degenerativa fica de fora.",
+   "lei": "Lei 8.213/1991, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "trajeto",
+   "t": "Também se equiparam a acidente do trabalho outros casos ligados ao serviço, como o acidente no percurso entre a casa e o trabalho.",
+   "lei": "Lei 8.213/1991, art. 21",
+   "arts": [
+    "21"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cat",
+   "t": "A empresa deve comunicar o acidente do trabalho à Previdência (CAT) até o primeiro dia útil seguinte ao da ocorrência e, em caso de morte, de imediato.",
+   "lei": "Lei 8.213/1991, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "car",
+   "t": "A carência é de 12 contribuições para o auxílio por incapacidade temporária e a aposentadoria por incapacidade permanente, de 180 contribuições para a aposentadoria por idade, de 10 contribuições para o salário-maternidade de algumas seguradas e de 24 contribuições para o auxílio-reclusão.",
+   "lei": "Lei 8.213/1991, art. 25",
+   "arts": [
+    "25"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 contribuições",
+    "180 contribuições",
+    "10 contribuições",
+    "24 contribuições"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sem-car",
+   "t": "Não exigem carência a pensão por morte, o salário-família, o auxílio-acidente e os benefícios por incapacidade decorrentes de acidente de qualquer natureza ou de doença do trabalho.",
+   "lei": "Lei 8.213/1991, art. 26",
+   "arts": [
+    "26"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inv",
+   "t": "A aposentadoria por incapacidade permanente é devida ao segurado considerado incapaz e sem possibilidade de reabilitação para atividade que garanta o seu sustento, conforme perícia médica da Previdência.",
+   "lei": "Lei 8.213/1991, art. 42",
+   "arts": [
+    "42"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inv-25",
+   "t": "O aposentado por incapacidade permanente que precisa da assistência permanente de outra pessoa recebe acréscimo de 25%, devido mesmo que o valor passe do teto; o acréscimo termina com a morte do aposentado.",
+   "lei": "Lei 8.213/1991, art. 45",
+   "arts": [
+    "45"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "25%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rural",
+   "t": "Para o trabalhador rural, a idade da aposentadoria é reduzida para 60 anos, se homem, e 55 anos, se mulher.",
+   "lei": "Lei 8.213/1991, art. 48, § 1º",
+   "arts": [
+    "48"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 anos",
+    "55 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "aux-doenca",
+   "t": "O auxílio por incapacidade temporária é devido ao segurado que, cumprida a carência, fica incapaz para o seu trabalho ou atividade habitual por mais de 15 dias consecutivos.",
+   "lei": "Lei 8.213/1991, art. 59",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "aux-inicio",
+   "t": "Para o empregado, o auxílio por incapacidade temporária começa no 16º dia de afastamento; para os demais segurados, conta do início da incapacidade.",
+   "lei": "Lei 8.213/1991, art. 60",
+   "arts": [
+    "60"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mat",
+   "t": "O salário-maternidade é pago por 120 dias e pode começar até 28 dias antes do parto.",
+   "lei": "Lei 8.213/1991, art. 71",
+   "arts": [
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "120 dias",
+    "28 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pm-prazo",
+   "t": "A pensão por morte é paga desde a data do óbito quando é pedida em até 180 dias, para os filhos menores de 16 anos, ou em até 90 dias, para os demais dependentes; pedida depois, conta da data do requerimento.",
+   "lei": "Lei 8.213/1991, art. 74",
+   "arts": [
+    "74"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "180 dias",
+    "16 anos",
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pm-rateio",
+   "t": "Havendo mais de um pensionista, a pensão é dividida entre todos; a cota do filho termina, em regra, aos 21 anos, salvo invalidez ou deficiência.",
+   "lei": "Lei 8.213/1991, art. 77",
+   "arts": [
+    "77"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "21 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reclusao",
+   "t": "O auxílio-reclusão é devido aos dependentes do segurado de baixa renda preso em regime fechado, cumprida a carência, com certidão judicial do recolhimento à prisão.",
+   "lei": "Lei 8.213/1991, art. 80",
+   "arts": [
+    "80"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "aux-acid",
+   "t": "O auxílio-acidente é uma indenização paga quando, consolidadas as lesões do acidente, fica uma sequela que reduz a capacidade para o trabalho habitual; vale 50% do salário de benefício e não acumula com aposentadoria.",
+   "lei": "Lei 8.213/1991, art. 86",
+   "arts": [
+    "86"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cf-idade",
+   "t": "A aposentadoria exige 65 anos de idade para o homem e 62 anos para a mulher, com tempo mínimo de contribuição; para o trabalhador rural e quem trabalha em regime de economia familiar, 60 anos e 55 anos.",
+   "lei": "Constituição, art. 201, § 7º",
+   "arts": [
+    "201"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "65 anos",
+    "62 anos",
+    "60 anos",
+    "55 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-pontos",
+   "t": "Regra de transição por pontos: 30 anos de contribuição para a mulher e 35 anos para o homem, mais a soma de idade e tempo de contribuição, que começou em 86 pontos e 96 pontos e sobe 1 ponto por ano até 100 pontos e 105 pontos.",
+   "lei": "EC 103/2019, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 anos",
+    "35 anos",
+    "86 pontos",
+    "96 pontos",
+    "1 ponto",
+    "100 pontos",
+    "105 pontos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-idade-prog",
+   "t": "Regra de transição da idade progressiva: 30 anos de contribuição para a mulher e 35 anos para o homem, com idade mínima que começou em 56 anos e 61 anos e sobe 6 meses por ano até 62 anos e 65 anos.",
+   "lei": "EC 103/2019, art. 16",
+   "arts": [
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 anos",
+    "35 anos",
+    "56 anos",
+    "61 anos",
+    "6 meses",
+    "62 anos",
+    "65 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-ped50",
+   "t": "Regra do pedágio de 50%: vale para quem, na data da reforma, já tinha mais de 28 anos de contribuição, se mulher, ou 33 anos, se homem; exige completar 30 anos ou 35 anos e cumprir mais 50% do tempo que faltava.",
+   "lei": "EC 103/2019, art. 17",
+   "arts": [
+    "17"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%",
+    "28 anos",
+    "33 anos",
+    "30 anos",
+    "35 anos",
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-trans-idade",
+   "t": "Regra de transição por idade: 65 anos para o homem e, para a mulher, 60 anos com acréscimo de 6 meses por ano até 62 anos, com 15 anos de contribuição para os dois.",
+   "lei": "EC 103/2019, art. 18",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "65 anos",
+    "60 anos",
+    "6 meses",
+    "62 anos",
+    "15 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-novos",
+   "t": "Quem se filiou depois da reforma se aposenta aos 62 anos, se mulher, ou 65 anos, se homem, com 15 anos de contribuição para a mulher e 20 anos para o homem.",
+   "lei": "EC 103/2019, art. 19",
+   "arts": [
+    "19"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "62 anos",
+    "65 anos",
+    "15 anos",
+    "20 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-ped100",
+   "t": "Regra do pedágio de 100%: 57 anos de idade para a mulher e 60 anos para o homem, 30 anos ou 35 anos de contribuição, e mais um período igual ao tempo que faltava na data da reforma.",
+   "lei": "EC 103/2019, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "100%",
+    "57 anos",
+    "60 anos",
+    "30 anos",
+    "35 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-pm-cotas",
+   "t": "A pensão por morte corresponde a uma cota familiar de 50% do valor da aposentadoria, mais 10 pontos percentuais por dependente, até o limite de 100%.",
+   "lei": "EC 103/2019, art. 23",
+   "arts": [
+    "23"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%",
+    "10 pontos",
+    "100%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-acum",
+   "t": "Quando a lei permite acumular pensão e aposentadoria, a pessoa recebe o benefício mais vantajoso inteiro e só uma parte do outro, em faixas: 60% do que passa de 1 salário mínimo até 2, 40% do que passa de 2 até 3, 20% do que passa de 3 até 4 e 10% do que passa de 4.",
+   "lei": "EC 103/2019, art. 24",
+   "arts": [
+    "24"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60%",
+    "1 salário mínimo",
+    "40%",
+    "20%",
+    "10%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ec-calc",
+   "t": "O valor da aposentadoria parte de 60% da média dos salários de contribuição, com acréscimo de 2 pontos percentuais para cada ano que passar de 20 anos de contribuição.",
+   "lei": "EC 103/2019, art. 26",
+   "arts": [
+    "26"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60%",
+    "2 pontos",
+    "20 anos"
+   ],
+   "obs": "Para a mulher do regime geral o acréscimo conta a partir de 15 anos; esse detalhe não apareceu no resumo lido. Não afirmar o percentual de um caso.",
+   "status": "ok"
+  },
+  {
+   "id": "bpc",
+   "t": "O benefício de prestação continuada garante um salário mínimo por mês à pessoa com deficiência e ao idoso de 65 anos ou mais que não têm meios de se manter nem de ser mantidos pela família.",
+   "lei": "Lei 8.742/1993, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "65 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-fam",
+   "t": "Para o benefício de prestação continuada, a família é formada pelo requerente, o cônjuge ou companheiro, os pais, os irmãos solteiros, os filhos e enteados solteiros e os menores tutelados que vivam sob o mesmo teto.",
+   "lei": "Lei 8.742/1993, art. 20, § 1º",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-def",
+   "t": "Pessoa com deficiência, para o benefício assistencial, é quem tem impedimento de longo prazo, com efeitos por no mínimo 2 anos, que dificulta a participação plena na sociedade.",
+   "lei": "Lei 8.742/1993, art. 20, §§ 2º e 10",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-renda",
+   "t": "O critério de renda do benefício de prestação continuada é renda familiar mensal por pessoa igual ou inferior a 1/4 do salário mínimo.",
+   "lei": "Lei 8.742/1993, art. 20, § 3º",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Os tribunais admitem outros meios de prova da necessidade; isso não foi lido em fonte oficial.",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-acum",
+   "t": "O benefício de prestação continuada não pode ser acumulado com outro benefício da seguridade social, salvo assistência médica e pensão especial de natureza indenizatória.",
+   "lei": "Lei 8.742/1993, art. 20, § 4º",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-outro",
+   "t": "O benefício de até um salário mínimo recebido por idoso ou pessoa com deficiência da família não entra na conta da renda para outro pedido, e mais de uma pessoa da mesma família pode receber o benefício.",
+   "lei": "Lei 8.742/1993, art. 20, §§ 14 e 15",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bpc-rev",
+   "t": "O benefício de prestação continuada é revisto a cada 2 anos e termina quando as condições que o justificaram deixam de existir ou com a morte do beneficiário.",
+   "lei": "Lei 8.742/1993, art. 21",
+   "arts": [
+    "21"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8742compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-decadencia",
+   "assunto": "Prazo de 10 anos para revisar benefício (art. 103)",
+   "porque": "O trecho da lei com o art. 103 não foi lido."
+  },
+  {
+   "id": "p-especial",
+   "assunto": "Aposentadoria especial: idade mínima depois da reforma",
+   "porque": "O art. 19, § 1º, da EC 103 não apareceu no resumo lido; por isso não há artigo sobre o tema."
+  },
+  {
+   "id": "p-graca",
+   "assunto": "Período de graça estendido (24 e 36 meses)",
+   "porque": "Os parágrafos do art. 15 não foram lidos em detalhe."
+  }
+ ]
+}

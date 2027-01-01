@@ -1,0 +1,582 @@
+{
+ "area": "civil",
+ "nome": "Direito Civil",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 no Código Civil compilado, no Código de Processo Civil e na Lei 9.099/1995 (Juizados), no site do Planalto. O texto é paráfrase fiel do resumo da página. Valor de indenização não tem tabela na lei: o artigo nunca promete quantia.",
+ "fatos": [
+  {
+   "id": "ilicito",
+   "t": "Comete ato ilícito quem, por ação ou omissão voluntária, negligência ou imprudência, viola direito e causa dano a outra pessoa, ainda que o dano seja só moral.",
+   "lei": "CC, art. 186",
+   "arts": [
+    "186"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "abuso",
+   "t": "Também comete ato ilícito quem exerce um direito passando claramente dos limites da boa-fé, dos bons costumes ou da finalidade desse direito.",
+   "lei": "CC, art. 187",
+   "arts": [
+    "187"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "excl",
+   "t": "Não é ato ilícito o praticado em legítima defesa, no exercício regular de um direito ou para afastar perigo iminente, dentro do indispensável.",
+   "lei": "CC, art. 188",
+   "arts": [
+    "188"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-10",
+   "t": "Quando a lei não fixa prazo menor, a prescrição ocorre em 10 anos.",
+   "lei": "CC, art. 205",
+   "arts": [
+    "205"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-3",
+   "t": "O prazo para pedir reparação civil é de 3 anos.",
+   "lei": "CC, art. 206, § 3º, V",
+   "arts": [
+    "206"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 anos"
+   ],
+   "obs": "Em relação de consumo, em contrato e contra o poder público os prazos podem ser outros: conferir antes de afirmar o prazo de um caso.",
+   "status": "ok"
+  },
+  {
+   "id": "presc-enriq",
+   "t": "O prazo para pedir o ressarcimento de enriquecimento sem causa é de 3 anos.",
+   "lei": "CC, art. 206, § 3º, IV",
+   "arts": [
+    "206"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc-5",
+   "t": "O prazo para cobrar dívida líquida que consta de documento público ou particular é de 5 anos.",
+   "lei": "CC, art. 206, § 5º, I",
+   "arts": [
+    "206"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inad",
+   "t": "Quem não cumpre a obrigação responde por perdas e danos, juros, atualização monetária e honorários de advogado.",
+   "lei": "CC, art. 389",
+   "arts": [
+    "389"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mora",
+   "t": "O devedor em atraso responde pelos prejuízos que o atraso causar, com juros, atualização e honorários; se a prestação ficar inútil para o credor, ele pode recusá-la e exigir perdas e danos.",
+   "lei": "CC, art. 395",
+   "arts": [
+    "395"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "perdas",
+   "t": "As perdas e danos abrangem o que a pessoa efetivamente perdeu e o que razoavelmente deixou de ganhar.",
+   "lei": "CC, art. 402",
+   "arts": [
+    "402"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "juros",
+   "t": "Quando os juros não foram combinados ou a taxa não foi fixada, vale a taxa legal, que corresponde à Selic descontada a atualização monetária.",
+   "lei": "CC, art. 406",
+   "arts": [
+    "406"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "multa-teto",
+   "t": "O valor da multa prevista no contrato não pode passar do valor da obrigação principal.",
+   "lei": "CC, art. 412",
+   "arts": [
+    "412"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "multa-red",
+   "t": "O juiz deve reduzir a multa do contrato, com equidade, quando a obrigação foi cumprida em parte ou quando o valor é manifestamente excessivo.",
+   "lei": "CC, art. 413",
+   "arts": [
+    "413"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arras",
+   "t": "Se quem deu o sinal não cumpre o contrato, a outra parte pode desfazê-lo e ficar com o valor; se quem recebeu é que não cumpre, devolve o sinal mais o equivalente, com correção e juros.",
+   "lei": "CC, art. 418",
+   "arts": [
+    "418"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arras-mais",
+   "t": "A parte inocente pode pedir indenização maior que o sinal se provar prejuízo maior, ou exigir o cumprimento do contrato com perdas e danos.",
+   "lei": "CC, art. 419",
+   "arts": [
+    "419"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arras-arrep",
+   "t": "Se o contrato prevê direito de arrependimento, o sinal serve só de indenização: quem deu perde o valor e quem recebeu devolve em dobro, sem indenização a mais.",
+   "lei": "CC, art. 420",
+   "arts": [
+    "420"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "func",
+   "t": "A liberdade de contratar é exercida nos limites da função social do contrato, e a revisão do contrato pelo juiz é excepcional.",
+   "lei": "CC, art. 421",
+   "arts": [
+    "421"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "boafe",
+   "t": "As partes devem agir com probidade e boa-fé na conclusão e na execução do contrato.",
+   "lei": "CC, art. 422",
+   "arts": [
+    "422"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "vicio",
+   "t": "A coisa recebida por contrato pode ser rejeitada por defeito oculto que a torne imprópria ao uso ou diminua o seu valor.",
+   "lei": "CC, art. 441",
+   "arts": [
+    "441"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "vicio-prazo",
+   "t": "O prazo para rejeitar a coisa com defeito oculto ou pedir abatimento do preço é de 30 dias para bens móveis e de 1 ano para imóveis, contado da entrega.",
+   "lei": "CC, art. 445",
+   "arts": [
+    "445"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias",
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resol",
+   "t": "A parte prejudicada pelo descumprimento pode pedir o fim do contrato ou exigir o cumprimento, e nos dois casos tem direito a perdas e danos.",
+   "lei": "CC, art. 475",
+   "arts": [
+    "475"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "exc",
+   "t": "No contrato em que as duas partes têm obrigações, nenhuma pode exigir que a outra cumpra antes de cumprir a sua.",
+   "lei": "CC, art. 476",
+   "arts": [
+    "476"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "onerosa",
+   "t": "Nos contratos de execução continuada ou diferida, o devedor pode pedir o fim do contrato quando a sua prestação se torna excessivamente onerosa por acontecimentos extraordinários e imprevisíveis.",
+   "lei": "CC, art. 478",
+   "arts": [
+    "478"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fianca",
+   "t": "Pela fiança, uma pessoa garante ao credor que pagará a obrigação do devedor se ele não pagar.",
+   "lei": "CC, art. 818",
+   "arts": [
+    "818"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fiador-ordem",
+   "t": "O fiador cobrado pode exigir, até a contestação, que primeiro sejam executados os bens do devedor.",
+   "lei": "CC, art. 827",
+   "arts": [
+    "827"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fiador-sai",
+   "t": "O fiador de fiança sem prazo determinado pode se exonerar quando quiser, mas continua responsável por 60 dias depois de notificar o credor.",
+   "lei": "CC, art. 835",
+   "arts": [
+    "835"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fiador-livre",
+   "t": "O fiador fica desobrigado se o credor dá mais prazo ao devedor sem o consentimento dele ou aceita outra coisa em pagamento.",
+   "lei": "CC, art. 838",
+   "arts": [
+    "838"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dever",
+   "t": "Quem causa dano a outra pessoa por ato ilícito é obrigado a reparar; a reparação independe de culpa nos casos previstos em lei ou quando a atividade de quem causou o dano cria risco para os direitos dos outros.",
+   "lei": "CC, art. 927",
+   "arts": [
+    "927"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "terceiros",
+   "t": "Também respondem pela reparação os pais, pelos filhos menores sob a sua autoridade, o tutor e o curador, o empregador, pelos atos dos empregados no trabalho, e os donos de hotéis, pelos hóspedes.",
+   "lei": "CC, art. 932",
+   "arts": [
+    "932"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "extensao",
+   "t": "A indenização se mede pela extensão do dano; se houver desproporção excessiva entre a gravidade da culpa e o dano, o juiz pode reduzi-la.",
+   "lei": "CC, art. 944",
+   "arts": [
+    "944"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "concorr",
+   "t": "Se a vítima também teve culpa no acontecimento, a indenização leva em conta a gravidade da culpa dela em comparação com a de quem causou o dano.",
+   "lei": "CC, art. 945",
+   "arts": [
+    "945"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lesao",
+   "t": "Na lesão à saúde, a indenização cobre as despesas do tratamento e o que a pessoa deixou de ganhar até o fim da recuperação, além de outros prejuízos provados.",
+   "lei": "CC, art. 949",
+   "arts": [
+    "949"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pensao",
+   "t": "Se a lesão reduz a capacidade de trabalho, a indenização inclui pensão correspondente, que a vítima pode pedir em pagamento único.",
+   "lei": "CC, art. 950",
+   "arts": [
+    "950"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "honra",
+   "t": "A indenização por injúria, difamação ou calúnia consiste na reparação do dano; se a vítima não puder provar prejuízo material, o juiz fixa o valor com equidade.",
+   "lei": "CC, art. 953",
+   "arts": [
+    "953"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desc",
+   "t": "Em caso de abuso da personalidade jurídica, por desvio de finalidade ou confusão patrimonial, o juiz pode estender a dívida da empresa aos bens dos sócios ou administradores beneficiados; a simples existência de grupo econômico não basta.",
+   "lei": "CC, art. 50",
+   "arts": [
+    "50"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jec-40",
+   "t": "O Juizado Especial Cível julga as causas de menor complexidade de até 40 salários mínimos.",
+   "lei": "Lei 9.099/1995, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "40 salários mínimos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jec-20",
+   "t": "No Juizado Especial Cível, nas causas de até 20 salários mínimos a presença de advogado é facultativa; acima disso, é obrigatória.",
+   "lei": "Lei 9.099/1995, art. 9º",
+   "arts": [
+    "9"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "20 salários mínimos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jec-revel",
+   "t": "No Juizado, se o réu não comparece à audiência, os fatos alegados pelo autor são tidos como verdadeiros, salvo se o juiz se convencer do contrário.",
+   "lei": "Lei 9.099/1995, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jec-rec",
+   "t": "O recurso contra a sentença do Juizado deve ser apresentado em 10 dias, contados da ciência da sentença.",
+   "lei": "Lei 9.099/1995, art. 42",
+   "arts": [
+    "42"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jec-custas",
+   "t": "No Juizado, o processo em primeiro grau não tem custas nem honorários; no recurso, quem perde paga honorários de 10% a 20%.",
+   "lei": "Lei 9.099/1995, arts. 54 e 55",
+   "arts": [
+    "54",
+    "55"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10%",
+    "20%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "grat",
+   "t": "Quem não tem recursos para pagar as despesas do processo tem direito à gratuidade da justiça, que cobre custas, perícias e outras despesas; a declaração da pessoa física é presumida verdadeira, e ter advogado particular não impede o benefício.",
+   "lei": "CPC, arts. 98 e 99",
+   "arts": [
+    "98",
+    "99"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "honor",
+   "t": "Quem perde o processo paga honorários ao advogado da outra parte, fixados entre 10% e 20% do valor da condenação ou do proveito econômico.",
+   "lei": "CPC, art. 85, § 2º",
+   "arts": [
+    "85"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10%",
+    "20%"
+   ],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": []
+}

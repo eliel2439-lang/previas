@@ -1,0 +1,619 @@
+{
+ "area": "empresarial",
+ "nome": "Direito Empresarial",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 no Código Civil compilado, na Lei 11.101/2005 (recuperação e falência), na Lei 9.279/1996 (marcas), na Lei Complementar 123/2006 e no Código Tributário Nacional, no site do Planalto. O texto é paráfrase fiel do resumo da página. Regras de junta comercial e taxas do INPI não entram.",
+ "fatos": [
+  {
+   "id": "desc",
+   "t": "Em caso de abuso da personalidade jurídica, por desvio de finalidade ou confusão patrimonial, o juiz pode estender a dívida da empresa aos bens dos sócios ou administradores beneficiados; a simples existência de grupo econômico não basta.",
+   "lei": "CC, art. 50",
+   "arts": [
+    "50"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ltda",
+   "t": "Na sociedade limitada, a responsabilidade de cada sócio é restrita ao valor das suas quotas, mas todos respondem solidariamente pela integralização do capital social.",
+   "lei": "CC, art. 1.052",
+   "arts": [
+    "1.052"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "uni",
+   "t": "A sociedade limitada pode ser constituída por uma só pessoa.",
+   "lei": "CC, art. 1.052, § 1º",
+   "arts": [
+    "1.052"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "supl",
+   "t": "No que o contrato social for omisso, a limitada segue as regras da sociedade simples, e o contrato pode prever a aplicação supletiva das regras da sociedade anônima.",
+   "lei": "CC, art. 1.053",
+   "arts": [
+    "1.053"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "capital",
+   "t": "O capital da limitada se divide em quotas; os sócios respondem solidariamente, por 5 anos, pela avaliação dos bens usados para formar o capital, e não se admite contribuição em prestação de serviços.",
+   "lei": "CC, art. 1.055",
+   "arts": [
+    "1.055"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cessao",
+   "t": "Se o contrato social não tratar do assunto, o sócio pode ceder a sua quota a outro sócio livremente e a um estranho se não houver oposição de titulares de mais de 1/4 do capital.",
+   "lei": "CC, art. 1.057",
+   "arts": [
+    "1.057"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "adm",
+   "t": "A limitada é administrada por uma ou mais pessoas indicadas no contrato social ou em ato separado.",
+   "lei": "CC, art. 1.060",
+   "arts": [
+    "1.060"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "delib",
+   "t": "Dependem de deliberação dos sócios, entre outros assuntos, a aprovação das contas, a escolha e a destituição de administradores, a mudança do contrato social, a fusão, a incorporação e a dissolução da sociedade.",
+   "lei": "CC, art. 1.071",
+   "arts": [
+    "1.071"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "quorum",
+   "t": "A mudança do contrato social, a fusão, a incorporação e a dissolução exigem votos de mais da metade do capital social; nos demais casos, basta a maioria dos presentes, se o contrato não exigir mais.",
+   "lei": "CC, art. 1.076",
+   "arts": [
+    "1.076"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "retirada",
+   "t": "O sócio que discorda da mudança do contrato, da fusão ou da incorporação pode se retirar da sociedade nos 30 dias seguintes à reunião.",
+   "lei": "CC, art. 1.077",
+   "arts": [
+    "1.077"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "exclusao",
+   "t": "Sócios que representam mais da metade do capital podem excluir o sócio que põe em risco a continuidade da empresa por atos de inegável gravidade, desde que o contrato preveja a exclusão por justa causa e o acusado seja chamado para se defender em reunião.",
+   "lei": "CC, art. 1.085",
+   "arts": [
+    "1.085"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "estab",
+   "t": "Estabelecimento é o conjunto de bens organizado para o exercício da empresa; o local da atividade pode ser físico ou virtual.",
+   "lei": "CC, art. 1.142",
+   "arts": [
+    "1.142"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "tresp-reg",
+   "t": "O contrato de venda ou arrendamento do estabelecimento só vale perante terceiros depois de averbado no registro de empresas e publicado.",
+   "lei": "CC, art. 1.144",
+   "arts": [
+    "1.144"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "tresp-div",
+   "t": "Quem compra o estabelecimento responde pelos débitos anteriores regularmente contabilizados, e o vendedor continua solidariamente obrigado por 1 ano.",
+   "lei": "CC, art. 1.146",
+   "arts": [
+    "1.146"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "tresp-conc",
+   "t": "Sem autorização expressa no contrato, quem vende o estabelecimento não pode fazer concorrência ao comprador nos 5 anos seguintes à transferência.",
+   "lei": "CC, art. 1.147",
+   "arts": [
+    "1.147"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "trib-suc",
+   "t": "Quem compra um estabelecimento e continua a mesma atividade responde pelos tributos anteriores: integralmente, se o vendedor deixar a atividade; de forma subsidiária, se o vendedor continuar ou iniciar nova atividade em até 6 meses.",
+   "lei": "CTN, art. 133",
+   "arts": [
+    "133"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "trib-adm",
+   "t": "Diretores, gerentes e representantes de empresa respondem pessoalmente pelos tributos que resultam de atos praticados com excesso de poderes ou com infração de lei, contrato social ou estatuto.",
+   "lei": "CTN, art. 135",
+   "arts": [
+    "135"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-obj",
+   "t": "A recuperação judicial serve para superar a crise econômico-financeira do devedor, mantendo a empresa, os empregos e os interesses dos credores.",
+   "lei": "Lei 11.101/2005, art. 47",
+   "arts": [
+    "47"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-req",
+   "t": "Pode pedir recuperação judicial quem exerce a atividade regularmente há mais de 2 anos, não é falido e não obteve outra recuperação nos últimos 5 anos.",
+   "lei": "Lei 11.101/2005, art. 48",
+   "arts": [
+    "48"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-cred",
+   "t": "Entram na recuperação judicial todos os créditos existentes na data do pedido, vencidos ou não; ficam de fora, entre outros, o credor com alienação fiduciária e o arrendador.",
+   "lei": "Lei 11.101/2005, art. 49",
+   "arts": [
+    "49"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-doc",
+   "t": "O pedido de recuperação deve expor as causas da crise e trazer as demonstrações contábeis dos 3 últimos exercícios, a relação dos credores e a dos empregados, entre outros documentos.",
+   "lei": "Lei 11.101/2005, art. 51",
+   "arts": [
+    "51"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-stay",
+   "t": "Deferido o processamento da recuperação judicial, as execuções contra o devedor ficam suspensas por 180 dias, prazo que pode ser prorrogado uma única vez por igual período.",
+   "lei": "Lei 11.101/2005, art. 6º",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "180 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-plano",
+   "t": "O plano de recuperação deve ser apresentado em até 60 dias da decisão que defere o processamento, sob pena de falência.",
+   "lei": "Lei 11.101/2005, art. 53",
+   "arts": [
+    "53"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-trab",
+   "t": "O plano não pode prever prazo maior que 1 ano para pagar os créditos trabalhistas vencidos antes do pedido, e os salários atrasados de até 5 salários mínimos por trabalhador devem ser pagos em até 30 dias.",
+   "lei": "Lei 11.101/2005, art. 54",
+   "arts": [
+    "54"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano",
+    "5 salários mínimos",
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-obj30",
+   "t": "Qualquer credor pode apresentar objeção ao plano de recuperação em 30 dias.",
+   "lei": "Lei 11.101/2005, art. 55",
+   "arts": [
+    "55"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-agc",
+   "t": "Havendo objeção de credor, o juiz convoca a assembleia de credores, que deve ocorrer em até 150 dias do deferimento do processamento.",
+   "lei": "Lei 11.101/2005, art. 56",
+   "arts": [
+    "56"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "150 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-2anos",
+   "t": "Concedida a recuperação, o devedor pode ficar sob acompanhamento judicial até cumprir as obrigações do plano que vencem em até 2 anos; o descumprimento nesse período leva à falência.",
+   "lei": "Lei 11.101/2005, art. 61",
+   "arts": [
+    "61"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-me",
+   "t": "Microempresas e empresas de pequeno porte podem apresentar plano especial de recuperação, com pagamento em até 36 parcelas mensais e primeira parcela em até 180 dias do pedido.",
+   "lei": "Lei 11.101/2005, arts. 70 e 71",
+   "arts": [
+    "70",
+    "71"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "36 parcelas",
+    "180 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rj-conv",
+   "t": "A recuperação vira falência quando a assembleia decide assim, quando o plano não é apresentado no prazo, quando o plano é rejeitado ou quando o devedor descumpre obrigação do plano.",
+   "lei": "Lei 11.101/2005, art. 73",
+   "arts": [
+    "73"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-ordem",
+   "t": "Na falência, recebem primeiro os créditos trabalhistas, limitados a 150 salários mínimos por credor, e os de acidente de trabalho; depois os créditos com garantia real, os tributários e os quirografários.",
+   "lei": "Lei 11.101/2005, art. 83",
+   "arts": [
+    "83"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "150 salários mínimos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-ped",
+   "t": "O credor pode pedir a falência do devedor que, sem razão relevante, não paga dívida protestada de valor acima de 40 salários mínimos, ou que é executado e não paga nem indica bens.",
+   "lei": "Lei 11.101/2005, art. 94",
+   "arts": [
+    "94"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "40 salários mínimos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fal-def",
+   "t": "Citado no pedido de falência, o devedor pode contestar em 10 dias e evita a falência se depositar o valor cobrado, com correção, juros e honorários.",
+   "lei": "Lei 11.101/2005, art. 98",
+   "arts": [
+    "98"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-sinal",
+   "t": "Pode ser registrado como marca o sinal distintivo visualmente perceptível; não podem, entre outros, o sinal genérico ou simplesmente descritivo, a cor isolada, o símbolo oficial e o nome de terceiro sem consentimento.",
+   "lei": "Lei 9.279/1996, arts. 122 e 124",
+   "arts": [
+    "122",
+    "124"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-prop",
+   "t": "A propriedade da marca nasce do registro validamente concedido, que garante o uso exclusivo em todo o país; quem já usava de boa-fé marca igual ou parecida há pelo menos 6 meses tem precedência para registrar.",
+   "lei": "Lei 9.279/1996, art. 129",
+   "arts": [
+    "129"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-10",
+   "t": "O registro da marca vale por 10 anos, contados da concessão, e pode ser prorrogado por períodos iguais e sucessivos; o pedido de prorrogação é feito no último ano de vigência.",
+   "lei": "Lei 9.279/1996, art. 133",
+   "arts": [
+    "133"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-cad",
+   "t": "O registro da marca caduca, a pedido de interessado, se depois de 5 anos da concessão o uso não tiver começado no Brasil ou tiver ficado interrompido por mais de 5 anos seguidos.",
+   "lei": "Lei 9.279/1996, art. 143",
+   "arts": [
+    "143"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-opos",
+   "t": "Publicado o pedido de registro de marca, qualquer interessado tem 60 dias para apresentar oposição, e o depositante tem 60 dias para responder.",
+   "lei": "Lei 9.279/1996, art. 158",
+   "arts": [
+    "158"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias",
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-nul",
+   "t": "A nulidade administrativa do registro de marca pode ser pedida em até 180 dias da expedição do certificado, e a ação judicial de nulidade prescreve em 5 anos, contados da concessão.",
+   "lei": "Lei 9.279/1996, arts. 169 e 174",
+   "arts": [
+    "169",
+    "174"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "180 dias",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "m-crime",
+   "t": "Reproduzir ou imitar marca registrada sem autorização do titular é crime, com pena de detenção de 3 meses a 1 ano ou multa.",
+   "lei": "Lei 9.279/1996, art. 189",
+   "arts": [
+    "189"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 meses",
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desleal",
+   "t": "São atos de concorrência desleal, entre outros, divulgar informação falsa sobre o concorrente, desviar clientela por meio fraudulento e usar indevidamente o nome comercial alheio, com pena de detenção de 3 meses a 1 ano ou multa.",
+   "lei": "Lei 9.279/1996, art. 195",
+   "arts": [
+    "195"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 meses",
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sn-lim",
+   "t": "É microempresa quem tem receita bruta anual de até R$ 360.000,00 e empresa de pequeno porte quem fatura acima disso até R$ 4.800.000,00.",
+   "lei": "LC 123/2006, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "R$ 360.000,00",
+    "R$ 4.800.000,00"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mei",
+   "t": "É MEI o empresário individual com receita bruta de até R$ 81.000,00 no ano anterior, que recolhe tributos em valor fixo mensal e pode ter um único empregado.",
+   "lei": "LC 123/2006, arts. 18-A e 18-C",
+   "arts": [
+    "18-A",
+    "18-C"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "R$ 81.000,00"
+   ],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": []
+}

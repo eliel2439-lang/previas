@@ -1,0 +1,542 @@
+{
+ "area": "administrativo",
+ "nome": "Direito Administrativo",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na Lei 8.112/1990 (servidores federais), na Lei 9.784/1999 (processo administrativo federal), na Lei 12.016/2009 (mandado de segurança) e na Lei 8.429/1992, no site do Planalto. O texto é paráfrase fiel do resumo da página. ATENÇÃO: as Leis 8.112 e 9.784 valem para a esfera federal; servidor de estado ou município segue o estatuto próprio, que pode ter prazos diferentes. Todo artigo avisa isso.",
+ "fatos": [
+  {
+   "id": "conc-val",
+   "t": "No serviço federal, o concurso público vale por até 2 anos e pode ser prorrogado uma única vez por igual período.",
+   "lei": "Lei 8.112/1990, art. 12",
+   "arts": [
+    "12"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "posse",
+   "t": "O aprovado nomeado tem 30 dias, contados da publicação do ato, para tomar posse, e depois 15 dias para entrar em exercício.",
+   "lei": "Lei 8.112/1990, arts. 13 e 15",
+   "arts": [
+    "13",
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias",
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "req",
+   "t": "Para assumir cargo público federal exigem-se a nacionalidade brasileira, o gozo dos direitos políticos, a quitação militar e eleitoral, a escolaridade do cargo, a idade mínima de 18 anos e aptidão física e mental.",
+   "lei": "Lei 8.112/1990, art. 5º",
+   "arts": [
+    "5"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "18 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "estagio",
+   "t": "No estágio probatório, o servidor é avaliado em assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade.",
+   "lei": "Lei 8.112/1990, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "O texto da lei fala em 24 meses e a própria página anota que a Emenda Constitucional 19 fixou a estabilidade em 3 anos. Não afirmar a duração sem essa ressalva.",
+   "status": "ok"
+  },
+  {
+   "id": "estavel",
+   "t": "O servidor estável só perde o cargo por sentença judicial definitiva ou por processo administrativo disciplinar em que tenha ampla defesa.",
+   "lei": "Lei 8.112/1990, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "deveres",
+   "t": "A lei lista os deveres do servidor, como exercer o cargo com zelo, cumprir as normas e ser assíduo, e as proibições, como se ausentar do serviço sem autorização e receber vantagem indevida.",
+   "lei": "Lei 8.112/1990, arts. 116 e 117",
+   "arts": [
+    "116",
+    "117"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pen",
+   "t": "As penalidades disciplinares são a advertência, a suspensão, a demissão, a cassação de aposentadoria e a destituição de cargo em comissão.",
+   "lei": "Lei 8.112/1990, art. 127",
+   "arts": [
+    "127"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "susp",
+   "t": "A suspensão do servidor é aplicada na reincidência de faltas punidas com advertência e não pode passar de 90 dias.",
+   "lei": "Lei 8.112/1990, art. 130",
+   "arts": [
+    "130"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dem",
+   "t": "A demissão é aplicada em casos como crime contra a administração pública, abandono de cargo, inassiduidade habitual, improbidade administrativa, corrupção e acumulação ilegal de cargos.",
+   "lei": "Lei 8.112/1990, art. 132",
+   "arts": [
+    "132"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "acum",
+   "t": "Constatada a acumulação ilegal de cargos, o servidor é notificado para escolher um deles em 10 dias; o procedimento sumário deve terminar em 30 dias, prorrogáveis por até 15 dias.",
+   "lei": "Lei 8.112/1990, art. 133",
+   "arts": [
+    "133"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias",
+    "30 dias",
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc",
+   "t": "A ação disciplinar prescreve em 5 anos para as faltas punidas com demissão, em 2 anos para a suspensão e em 180 dias para a advertência.",
+   "lei": "Lei 8.112/1990, art. 142",
+   "arts": [
+    "142"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos",
+    "2 anos",
+    "180 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "apura",
+   "t": "A autoridade que toma conhecimento de irregularidade é obrigada a apurá-la de imediato, por sindicância ou processo disciplinar, garantida a ampla defesa.",
+   "lei": "Lei 8.112/1990, art. 143",
+   "arts": [
+    "143"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sind",
+   "t": "A sindicância pode terminar em arquivamento, em advertência ou suspensão de até 30 dias, ou na abertura de processo disciplinar, e deve ser concluída em 30 dias, prorrogáveis por igual período.",
+   "lei": "Lei 8.112/1990, art. 145",
+   "arts": [
+    "145"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias",
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "afast",
+   "t": "Para não influir na apuração, o servidor pode ser afastado do cargo por até 60 dias, prorrogáveis por igual prazo, sem perder a remuneração.",
+   "lei": "Lei 8.112/1990, art. 147",
+   "arts": [
+    "147"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pad-prazo",
+   "t": "O processo disciplinar deve ser concluído em 60 dias, prorrogáveis por igual prazo.",
+   "lei": "Lei 8.112/1990, art. 152",
+   "arts": [
+    "152"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pad-def",
+   "t": "No processo disciplinar, o servidor tem direito ao contraditório e à ampla defesa: pode acompanhar o processo pessoalmente ou por procurador, indicar e reinquirir testemunhas e produzir provas.",
+   "lei": "Lei 8.112/1990, arts. 153 e 156",
+   "arts": [
+    "153",
+    "156"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pad-10",
+   "t": "Depois de indiciado, com a indicação dos fatos e das provas, o servidor apresenta defesa escrita em 10 dias, ou em 20 dias quando há dois ou mais indiciados.",
+   "lei": "Lei 8.112/1990, art. 161",
+   "arts": [
+    "161"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias",
+    "20 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pad-julg",
+   "t": "A autoridade julgadora decide o processo disciplinar em 20 dias, contados do recebimento do processo.",
+   "lei": "Lei 8.112/1990, art. 167",
+   "arts": [
+    "167"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "20 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pad-rev",
+   "t": "O processo disciplinar pode ser revisto a qualquer tempo, a pedido ou de ofício, quando surgem fatos novos capazes de mostrar a inocência do punido ou a inadequação da pena.",
+   "lei": "Lei 8.112/1990, art. 174",
+   "arts": [
+    "174"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-princ",
+   "t": "A Administração Pública deve obedecer, entre outros, aos princípios da legalidade, da motivação, da razoabilidade, da proporcionalidade, da ampla defesa, do contraditório e da segurança jurídica.",
+   "lei": "Lei 9.784/1999, art. 2º",
+   "arts": [
+    "2"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-dir",
+   "t": "No processo administrativo, o cidadão tem direito de acompanhar o andamento, ver os autos, obter cópias, apresentar alegações e documentos antes da decisão e ser assistido por advogado.",
+   "lei": "Lei 9.784/1999, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-5",
+   "t": "Quando não há prazo específico, os atos do processo administrativo devem ser praticados em 5 dias, prazo que pode ser dobrado com justificativa.",
+   "lei": "Lei 9.784/1999, art. 24",
+   "arts": [
+    "24"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-10",
+   "t": "Encerrada a instrução do processo administrativo, o interessado pode se manifestar em até 10 dias.",
+   "lei": "Lei 9.784/1999, art. 44",
+   "arts": [
+    "44"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-dever",
+   "t": "A Administração tem o dever de decidir, de forma explícita, os processos e os pedidos que recebe.",
+   "lei": "Lei 9.784/1999, art. 48",
+   "arts": [
+    "48"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-30",
+   "t": "Concluída a instrução, a Administração tem até 30 dias para decidir, prorrogáveis por igual período com motivação expressa.",
+   "lei": "Lei 9.784/1999, art. 49",
+   "arts": [
+    "49"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-motiv",
+   "t": "Os atos que negam ou limitam direitos, impõem sanções ou decidem recursos devem ser motivados, com a indicação dos fatos e dos fundamentos jurídicos.",
+   "lei": "Lei 9.784/1999, art. 50",
+   "arts": [
+    "50"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-anula",
+   "t": "A Administração deve anular os seus atos ilegais, mas o direito de anular ato que beneficiou o cidadão decai em 5 anos, contados da prática do ato, salvo comprovada má-fé.",
+   "lei": "Lei 9.784/1999, arts. 53 e 54",
+   "arts": [
+    "53",
+    "54"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-rec",
+   "t": "Das decisões administrativas cabe recurso, por razões de legalidade e de mérito, em 10 dias, contados da ciência da decisão, e o recurso deve ser decidido em 30 dias.",
+   "lei": "Lei 9.784/1999, arts. 56 e 59",
+   "arts": [
+    "56",
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias",
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-susp",
+   "t": "Em regra, o recurso administrativo não suspende a decisão, mas a autoridade pode dar efeito suspensivo quando há risco de dano de difícil reparação.",
+   "lei": "Lei 9.784/1999, art. 61",
+   "arts": [
+    "61"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pa-prior",
+   "t": "Têm prioridade no andamento os processos administrativos de pessoa com 60 anos ou mais, de pessoa com deficiência e de pessoa com doença grave listada na lei.",
+   "lei": "Lei 9.784/1999, art. 69-A",
+   "arts": [
+    "69-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ms",
+   "t": "O mandado de segurança protege direito líquido e certo contra ato ilegal ou abusivo de autoridade.",
+   "lei": "Lei 12.016/2009, art. 1º",
+   "arts": [
+    "1"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ms-nao",
+   "t": "Não cabe mandado de segurança contra ato do qual caiba recurso administrativo com efeito suspensivo nem contra decisão judicial da qual caiba recurso com efeito suspensivo ou que já transitou em julgado.",
+   "lei": "Lei 12.016/2009, art. 5º",
+   "arts": [
+    "5"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ms-lim",
+   "t": "O juiz pode suspender por liminar o ato questionado quando o fundamento é relevante e a demora pode tornar a medida inútil; a lei veda liminar para reclassificar servidores ou conceder aumento ou extensão de vantagens.",
+   "lei": "Lei 12.016/2009, art. 7º",
+   "arts": [
+    "7"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ms-120",
+   "t": "O direito de pedir mandado de segurança acaba em 120 dias, contados da ciência do ato pelo interessado.",
+   "lei": "Lei 12.016/2009, art. 23",
+   "arts": [
+    "23"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "120 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ms-hon",
+   "t": "No mandado de segurança não há condenação em honorários de advogado.",
+   "lei": "Lei 12.016/2009, art. 25",
+   "arts": [
+    "25"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "improb",
+   "t": "Só há improbidade administrativa quando a conduta é dolosa, isto é, quando há vontade livre e consciente de alcançar o resultado ilícito; o simples exercício da função sem prova desse dolo não gera responsabilidade.",
+   "lei": "Lei 8.429/1992, art. 1º",
+   "arts": [
+    "1"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-estadual",
+   "assunto": "Estatutos de servidores estaduais e municipais",
+   "porque": "Cada ente tem lei própria; não foram lidas."
+  },
+  {
+   "id": "p-concurso",
+   "assunto": "Direito à nomeação de aprovado dentro das vagas (decisões do STF)",
+   "porque": "Não lido na fonte."
+  },
+  {
+   "id": "p-improb-presc",
+   "assunto": "Prescrição da improbidade (art. 23 da Lei 8.429)",
+   "porque": "O trecho não apareceu na leitura."
+  }
+ ]
+}

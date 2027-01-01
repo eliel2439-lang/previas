@@ -1,0 +1,479 @@
+{
+ "area": "digital",
+ "nome": "Direito Digital",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na LGPD (Lei 13.709/2018), no Marco Civil da Internet (Lei 12.965/2014), no Código Penal, no Código de Processo Penal, no Código de Defesa do Consumidor e no Decreto 7.962/2013, no site do Planalto. O texto é paráfrase fiel do resumo da página. Resoluções da ANPD e decisões do STF sobre responsabilidade das plataformas não entram.",
+ "fatos": [
+  {
+   "id": "dado",
+   "t": "Dado pessoal é a informação sobre pessoa identificada ou identificável; dado sensível é o que trata de origem racial, convicção religiosa, opinião política, saúde, vida sexual, genética ou biometria.",
+   "lei": "LGPD, art. 5º",
+   "arts": [
+    "5"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "princ",
+   "t": "O tratamento de dados pessoais deve seguir a boa-fé e princípios como finalidade, necessidade, transparência, segurança, prevenção, não discriminação e prestação de contas.",
+   "lei": "LGPD, art. 6º",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "bases",
+   "t": "Os dados pessoais só podem ser tratados numa das hipóteses da lei, como o consentimento do titular, o cumprimento de obrigação legal, a execução de contrato, o exercício de direitos em processo, a proteção da vida e o legítimo interesse.",
+   "lei": "LGPD, art. 7º",
+   "arts": [
+    "7"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "consent",
+   "t": "O consentimento deve ser dado para finalidades determinadas, cabe ao controlador provar que o obteve, autorizações genéricas são nulas e o titular pode revogá-lo a qualquer momento.",
+   "lei": "LGPD, art. 8º",
+   "arts": [
+    "8"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "transp",
+   "t": "O titular tem direito a informações claras sobre a finalidade do tratamento, a duração, o compartilhamento, a identidade e o contato do controlador e os seus direitos.",
+   "lei": "LGPD, art. 9º",
+   "arts": [
+    "9"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sens",
+   "t": "Os dados sensíveis só podem ser tratados com consentimento específico e destacado do titular ou, sem consentimento, nas hipóteses que a lei lista, como obrigação legal e tutela da saúde.",
+   "lei": "LGPD, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "crianca",
+   "t": "O tratamento de dados de crianças e adolescentes deve atender ao melhor interesse deles; para crianças, exige consentimento específico e em destaque de pelo menos um dos pais ou do responsável.",
+   "lei": "LGPD, art. 14",
+   "arts": [
+    "14"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fim",
+   "t": "O tratamento termina quando a finalidade é alcançada, quando os dados deixam de ser necessários ou quando o titular revoga o consentimento, e os dados devem ser eliminados, salvo para cumprir obrigação legal e em outros casos da lei.",
+   "lei": "LGPD, arts. 15 e 16",
+   "arts": [
+    "15",
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "direitos",
+   "t": "O titular pode pedir ao controlador a confirmação de que há tratamento, o acesso aos dados, a correção, a anonimização, o bloqueio ou a eliminação, a portabilidade, a informação sobre com quem os dados foram compartilhados e a revogação do consentimento.",
+   "lei": "LGPD, art. 18",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "prazo15",
+   "t": "A confirmação do tratamento e o acesso aos dados devem ser dados de imediato, em formato simplificado, ou em até 15 dias, por declaração completa.",
+   "lei": "LGPD, art. 19",
+   "arts": [
+    "19"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "encarregado",
+   "t": "O controlador deve indicar um encarregado pelos dados pessoais e divulgar a identidade e o contato dele, de preferência no site; o encarregado recebe reclamações dos titulares e fala com a ANPD.",
+   "lei": "LGPD, art. 41",
+   "arts": [
+    "41"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "repar",
+   "t": "Quem causa dano patrimonial ou moral por tratar dados em violação à lei é obrigado a reparar, e o juiz pode inverter o ônus da prova a favor do titular.",
+   "lei": "LGPD, art. 42",
+   "arts": [
+    "42"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "exime",
+   "t": "O agente de tratamento só não responde se provar que não tratou os dados, que não violou a lei ou que o dano veio de culpa exclusiva do titular ou de terceiro.",
+   "lei": "LGPD, art. 43",
+   "arts": [
+    "43"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "seg",
+   "t": "Quem trata dados deve adotar medidas de segurança, técnicas e administrativas, contra acesso não autorizado e contra perda, alteração ou vazamento, desde a concepção do produto ou serviço.",
+   "lei": "LGPD, art. 46",
+   "arts": [
+    "46"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "incid",
+   "t": "O controlador deve comunicar à ANPD e ao titular o incidente de segurança que possa causar risco ou dano relevante.",
+   "lei": "LGPD, art. 48",
+   "arts": [
+    "48"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "multa",
+   "t": "As sanções aplicadas pela ANPD vão da advertência à multa de até 2% do faturamento da empresa no Brasil, limitada a R$ 50.000.000,00 por infração.",
+   "lei": "LGPD, art. 52",
+   "arts": [
+    "52"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2%",
+    "R$ 50.000.000,00"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-dir",
+   "t": "O usuário da internet tem direito à inviolabilidade da intimidade e ao sigilo das comunicações, salvo ordem judicial, e a não ter os seus dados fornecidos a terceiros sem consentimento.",
+   "lei": "Lei 12.965/2014, art. 7º",
+   "arts": [
+    "7"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-sigilo",
+   "t": "Os registros de conexão e de acesso e o conteúdo das comunicações privadas só são entregues por ordem judicial.",
+   "lei": "Lei 12.965/2014, art. 10",
+   "arts": [
+    "10"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-1ano",
+   "t": "O provedor de conexão deve guardar os registros de conexão, em sigilo, por 1 ano.",
+   "lei": "Lei 12.965/2014, art. 13",
+   "arts": [
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-6m",
+   "t": "O provedor de aplicações que atua de forma organizada e com fins econômicos deve guardar os registros de acesso, em sigilo, por 6 meses.",
+   "lei": "Lei 12.965/2014, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-intima",
+   "t": "O provedor que, notificado pela pessoa retratada, não remove com diligência imagens íntimas de nudez ou de atos sexuais divulgadas sem autorização responde pelo dano.",
+   "lei": "Lei 12.965/2014, art. 21",
+   "arts": [
+    "21"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mci-reg",
+   "t": "Quem precisa identificar o autor de um ilícito pode pedir ao juiz que mande o provedor fornecer os registros de conexão ou de acesso, indicando os indícios do ilícito, a utilidade dos registros e o período.",
+   "lei": "Lei 12.965/2014, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "invasao",
+   "t": "Invadir dispositivo informático alheio é crime, com pena de reclusão de 1 ano a 4 anos e multa.",
+   "lei": "CP, art. 154-A",
+   "arts": [
+    "154-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano",
+    "4 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fraude",
+   "t": "A fraude eletrônica, em que o golpe usa informações fornecidas pela vítima ou por terceiro induzido a erro, tem pena de reclusão de 4 anos a 8 anos e multa.",
+   "lei": "CP, art. 171, § 2º-A",
+   "arts": [
+    "171"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "4 anos",
+    "8 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "honra",
+   "t": "Calúnia é atribuir falsamente a alguém um crime, difamação é atribuir fato ofensivo à reputação e injúria é ofender a dignidade ou o decoro; os três são crimes.",
+   "lei": "CP, arts. 138, 139 e 140",
+   "arts": [
+    "138",
+    "139",
+    "140"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "redes",
+   "t": "Nos crimes contra a honra, a pena é aplicada em triplo quando o crime é cometido ou divulgado em redes sociais.",
+   "lei": "CP, art. 141, § 2º",
+   "arts": [
+    "141"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "stalking",
+   "t": "Perseguir alguém de forma reiterada, por qualquer meio, ameaçando a sua integridade ou invadindo a sua liberdade ou privacidade, é crime com pena de reclusão de 6 meses a 2 anos e multa.",
+   "lei": "CP, art. 147-A",
+   "arts": [
+    "147-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "intima-crime",
+   "t": "Divulgar cena de sexo, nudez ou pornografia sem o consentimento da pessoa é crime, com pena de reclusão de 4 anos a 10 anos e multa, se o fato não for crime mais grave.",
+   "lei": "CP, art. 218-C",
+   "arts": [
+    "218-C"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "4 anos",
+    "10 anos"
+   ],
+   "obs": "Pena conforme o resumo lido em 01/01/2027; a lei foi alterada recentemente.",
+   "status": "ok"
+  },
+  {
+   "id": "decad",
+   "t": "O direito de queixa ou de representação se perde em 6 meses, contados do dia em que a vítima sabe quem é o autor do crime.",
+   "lei": "CPP, art. 38",
+   "arts": [
+    "38"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arrep",
+   "t": "Nas contratações feitas fora do estabelecimento comercial, o consumidor pode desistir em 7 dias, e os valores pagos são devolvidos de imediato, com correção.",
+   "lei": "CDC, art. 49",
+   "arts": [
+    "49"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "7 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ecom-info",
+   "t": "O site de vendas deve mostrar em destaque o nome e o CNPJ ou CPF do fornecedor, o endereço físico e o eletrônico, as características do produto, as despesas adicionais e as condições completas da oferta.",
+   "lei": "Decreto 7.962/2013, art. 2º",
+   "arts": [
+    "2"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ecom-atend",
+   "t": "No comércio eletrônico, o fornecedor deve confirmar de imediato o recebimento do pedido, manter atendimento eletrônico, usar mecanismos de segurança para o pagamento e os dados e responder às demandas do consumidor em até 5 dias.",
+   "lei": "Decreto 7.962/2013, art. 4º",
+   "arts": [
+    "4"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ecom-arrep",
+   "t": "Na compra pela internet, o fornecedor deve aceitar o arrependimento pela mesma ferramenta usada na compra e avisar de imediato o banco ou a administradora do cartão para que a cobrança não seja feita ou o valor seja estornado.",
+   "lei": "Decreto 7.962/2013, art. 5º",
+   "arts": [
+    "5"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-art19",
+   "assunto": "Responsabilidade das plataformas por conteúdo de terceiros (Marco Civil, art. 19, e decisão do STF de 2025)",
+   "porque": "A página da lei não traz a decisão do STF; por isso nenhum artigo afirma quando a plataforma responde por ofensa de terceiro."
+  },
+  {
+   "id": "p-anpd",
+   "assunto": "Prazos da ANPD para comunicar incidente e regras para pequenas empresas",
+   "porque": "Resoluções da ANPD não foram lidas."
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "area": "civil",
+ "nome": "Direito Civil",
+ "casa": [
+  "civil",
+  "civel",
+  "indeniza",
+  "responsabilidade civil",
+  "contratos"
+ ],
+ "artigos": [
+  {
+   "id": "guia-civil",
+   "papel": "principal",
+   "busca": "quando tenho direito a indenização",
+   "titulo": "Indenização e contratos: o que o Código Civil garante e os prazos para agir",
+   "perguntas": [
+    "Quando existe dever de indenizar?",
+    "Como o valor é medido?",
+    "Qual é o prazo para entrar com a ação?",
+    "O que posso exigir de quem descumpriu um contrato?",
+    "Quanto custa processar?"
+   ],
+   "fatos": [
+    "ilicito",
+    "dever",
+    "extensao",
+    "concorr",
+    "presc-3",
+    "presc-5",
+    "presc-10",
+    "inad",
+    "resol",
+    "perdas",
+    "multa-teto",
+    "jec-40",
+    "grat"
+   ],
+   "liga": [
+    "danos-morais",
+    "prazo-para-processar",
+    "quebra-de-contrato",
+    "cobranca-de-divida",
+    "juizado-especial-civel",
+    "acidente-com-lesao"
+   ],
+   "angulos": [
+    "quem sofreu um prejuízo e não sabe se vale processar",
+    "quem assinou um contrato que a outra parte não cumpre",
+    "quem foi processado e quer entender o risco"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "danos-morais",
+   "papel": "apoio",
+   "busca": "danos morais quando cabe",
+   "titulo": "Danos morais: quando cabem e como o juiz mede a indenização",
+   "perguntas": [
+    "O que a lei exige para haver dano moral?",
+    "Existe tabela de valores?",
+    "A culpa da vítima reduz a indenização?",
+    "Qual é o prazo?"
+   ],
+   "fatos": [
+    "ilicito",
+    "dever",
+    "extensao",
+    "concorr",
+    "honra",
+    "presc-3"
+   ],
+   "liga": [
+    "ofensa-a-honra",
+    "prazo-para-processar",
+    "guia-civil"
+   ],
+   "angulos": [
+    "constrangimento público em loja ou serviço",
+    "exposição indevida de nome ou imagem",
+    "quem quer saber se o aborrecimento que teve é indenizável"
+   ],
+   "chaves": [
+    "dano moral",
+    "danos morais",
+    "indeniza"
+   ]
+  },
+  {
+   "id": "ofensa-a-honra",
+   "papel": "apoio",
+   "busca": "indenização por calúnia e difamação",
+   "titulo": "Ofensa à honra: a indenização por calúnia, difamação e injúria",
+   "perguntas": [
+    "A ofensa gera indenização?",
+    "Preciso provar prejuízo financeiro?",
+    "Exercer um direito pode ser ofensa?",
+    "Qual é o prazo?"
+   ],
+   "fatos": [
+    "honra",
+    "ilicito",
+    "abuso",
+    "excl",
+    "extensao",
+    "presc-3"
+   ],
+   "liga": [
+    "danos-morais",
+    "prazo-para-processar",
+    "guia-civil"
+   ],
+   "angulos": [
+    "ofensa em rede social ou grupo de mensagens",
+    "acusação falsa no ambiente de trabalho",
+    "crítica dura a um serviço que virou processo"
+   ],
+   "chaves": [
+    "honra",
+    "ofensa",
+    "calunia",
+    "difama"
+   ]
+  },
+  {
+   "id": "prazo-para-processar",
+   "papel": "apoio",
+   "busca": "prescrição prazo para entrar com ação",
+   "titulo": "Prazo para processar: 3, 5 e 10 anos no Código Civil",
+   "perguntas": [
+    "O que é prescrição?",
+    "Qual é o prazo para pedir indenização?",
+    "E para cobrar uma dívida?",
+    "Qual é o prazo quando a lei não diz nada?"
+   ],
+   "fatos": [
+    "presc-3",
+    "presc-5",
+    "presc-10",
+    "presc-enriq"
+   ],
+   "liga": [
+    "cobranca-de-divida",
+    "danos-morais",
+    "guia-civil"
+   ],
+   "angulos": [
+    "fato que aconteceu há alguns anos",
+    "dívida antiga que o credor voltou a cobrar",
+    "quem emprestou dinheiro sem documento"
+   ],
+   "chaves": [
+    "prescri",
+    "prazo"
+   ]
+  },
+  {
+   "id": "cobranca-de-divida",
+   "papel": "apoio",
+   "busca": "prazo para cobrar dívida",
+   "titulo": "Cobrar uma dívida: o prazo de 5 anos, os juros e o que o devedor paga a mais",
+   "perguntas": [
+    "Qual é o prazo para cobrar?",
+    "Que juros incidem?",
+    "O devedor paga os honorários?",
+    "Vale cobrar sem contrato escrito?"
+   ],
+   "fatos": [
+    "presc-5",
+    "inad",
+    "mora",
+    "juros",
+    "perdas",
+    "honor"
+   ],
+   "liga": [
+    "prazo-para-processar",
+    "juizado-especial-civel",
+    "guia-civil"
+   ],
+   "angulos": [
+    "empréstimo a parente ou amigo que não foi pago",
+    "prestador de serviço que não recebeu",
+    "cheque ou nota promissória antiga"
+   ],
+   "chaves": [
+    "cobranca",
+    "divida",
+    "emprest"
+   ]
+  },
+  {
+   "id": "quebra-de-contrato",
+   "papel": "apoio",
+   "busca": "descumprimento de contrato o que fazer",
+   "titulo": "Contrato descumprido: desfazer ou exigir o cumprimento, sempre com perdas e danos",
+   "perguntas": [
+    "Que escolhas a lei dá a quem foi prejudicado?",
+    "O que entra nas perdas e danos?",
+    "Posso parar de cumprir a minha parte?",
+    "A multa do contrato vale por inteiro?"
+   ],
+   "fatos": [
+    "resol",
+    "exc",
+    "inad",
+    "perdas",
+    "multa-teto",
+    "boafe"
+   ],
+   "liga": [
+    "multa-contratual",
+    "revisao-de-contrato",
+    "guia-civil"
+   ],
+   "angulos": [
+    "serviço pago e não entregue",
+    "parceiro comercial que parou de cumprir",
+    "quem quer sair de um contrato sem ser o culpado"
+   ],
+   "chaves": [
+    "contrato",
+    "descumpr",
+    "rescis"
+   ]
+  },
+  {
+   "id": "multa-contratual",
+   "papel": "apoio",
+   "busca": "multa contratual abusiva limite",
+   "titulo": "Multa de contrato: o teto da lei e quando o juiz reduz",
+   "perguntas": [
+    "A multa tem limite?",
+    "Quando o juiz reduz?",
+    "Cumprir parte do contrato muda a multa?",
+    "Multa e indenização se somam?"
+   ],
+   "fatos": [
+    "multa-teto",
+    "multa-red",
+    "arras-mais",
+    "boafe",
+    "func"
+   ],
+   "liga": [
+    "quebra-de-contrato",
+    "sinal-e-arras",
+    "guia-civil"
+   ],
+   "angulos": [
+    "multa de fidelidade alta demais",
+    "contrato de prestação de serviço encerrado no meio",
+    "curso ou academia cancelados"
+   ],
+   "chaves": [
+    "multa",
+    "clausula penal"
+   ]
+  },
+  {
+   "id": "revisao-de-contrato",
+   "papel": "apoio",
+   "busca": "revisão de contrato onerosidade excessiva",
+   "titulo": "Quando o contrato fica pesado demais: a onerosidade excessiva",
+   "perguntas": [
+    "O que a lei exige para rever ou encerrar?",
+    "Qualquer dificuldade financeira serve?",
+    "O juiz revisa contrato com facilidade?",
+    "A boa-fé pesa na decisão?"
+   ],
+   "fatos": [
+    "onerosa",
+    "func",
+    "boafe",
+    "multa-red"
+   ],
+   "liga": [
+    "quebra-de-contrato",
+    "multa-contratual",
+    "guia-civil"
+   ],
+   "angulos": [
+    "contrato de longo prazo atingido por fato imprevisível",
+    "fornecedor com custo que disparou",
+    "quem quer renegociar antes de descumprir"
+   ],
+   "chaves": [
+    "revisao",
+    "onerosidade"
+   ]
+  },
+  {
+   "id": "sinal-e-arras",
+   "papel": "apoio",
+   "busca": "desistência de contrato sinal",
+   "titulo": "Sinal dado no negócio: quem perde, quem devolve em dobro",
+   "perguntas": [
+    "Para que serve o sinal?",
+    "Quem desiste perde o sinal?",
+    "E se quem recebeu desistir?",
+    "Dá para pedir mais que o sinal?"
+   ],
+   "fatos": [
+    "arras",
+    "arras-arrep",
+    "arras-mais",
+    "resol"
+   ],
+   "liga": [
+    "quebra-de-contrato",
+    "multa-contratual",
+    "guia-civil"
+   ],
+   "angulos": [
+    "entrada dada na compra de um carro",
+    "reserva de evento cancelada",
+    "negócio desfeito antes do contrato definitivo"
+   ],
+   "chaves": [
+    "sinal",
+    "arras",
+    "entrada"
+   ]
+  },
+  {
+   "id": "defeito-oculto",
+   "papel": "apoio",
+   "busca": "vício oculto prazo para reclamar",
+   "titulo": "Defeito escondido no bem comprado: os prazos de 30 dias e de 1 ano",
+   "perguntas": [
+    "O que é vício oculto?",
+    "Qual é o prazo para bens móveis?",
+    "E para imóveis?",
+    "Posso devolver ou só pedir desconto?"
+   ],
+   "fatos": [
+    "vicio",
+    "vicio-prazo",
+    "resol",
+    "perdas"
+   ],
+   "liga": [
+    "quebra-de-contrato",
+    "guia-civil"
+   ],
+   "angulos": [
+    "carro usado comprado de particular",
+    "máquina comprada entre empresas",
+    "casa com problema que o vendedor não contou"
+   ],
+   "chaves": [
+    "vicio oculto",
+    "defeito"
+   ]
+  },
+  {
+   "id": "fiador",
+   "papel": "apoio",
+   "busca": "fiador responsabilidade como sair",
+   "titulo": "Fiador: até onde vai a responsabilidade e como sair da fiança",
+   "perguntas": [
+    "O que é a fiança?",
+    "O fiador pode exigir que cobrem primeiro o devedor?",
+    "Como deixar de ser fiador?",
+    "O que libera o fiador?"
+   ],
+   "fatos": [
+    "fianca",
+    "fiador-ordem",
+    "fiador-sai",
+    "fiador-livre"
+   ],
+   "liga": [
+    "cobranca-de-divida",
+    "guia-civil"
+   ],
+   "angulos": [
+    "quem assinou como fiador de um parente",
+    "fiador cobrado antes do devedor",
+    "fiador de contrato renovado sem o seu aval"
+   ],
+   "chaves": [
+    "fiador",
+    "fianca",
+    "avalista"
+   ]
+  },
+  {
+   "id": "acidente-com-lesao",
+   "papel": "apoio",
+   "busca": "indenização por acidente com lesão",
+   "titulo": "Acidente com lesão: tratamento, lucros cessantes e pensão",
+   "perguntas": [
+    "O que a indenização cobre?",
+    "O que são lucros cessantes?",
+    "Quando há pensão?",
+    "A culpa da vítima muda o valor?"
+   ],
+   "fatos": [
+    "lesao",
+    "pensao",
+    "dever",
+    "extensao",
+    "concorr",
+    "perdas"
+   ],
+   "liga": [
+    "responsabilidade-por-terceiros",
+    "danos-morais",
+    "guia-civil"
+   ],
+   "angulos": [
+    "atropelamento ou colisão com afastamento do trabalho",
+    "queda em estabelecimento",
+    "lesão que deixou limitação permanente"
+   ],
+   "chaves": [
+    "acidente",
+    "lesao",
+    "pensao"
+   ]
+  },
+  {
+   "id": "responsabilidade-por-terceiros",
+   "papel": "apoio",
+   "busca": "pais respondem por atos dos filhos",
+   "titulo": "Quem paga pelo dano causado por outra pessoa: pais, patrões e outros",
+   "perguntas": [
+    "Os pais respondem pelos filhos menores?",
+    "O patrão responde pelo empregado?",
+    "Precisa haver culpa de quem responde?",
+    "Como o valor é medido?"
+   ],
+   "fatos": [
+    "terceiros",
+    "dever",
+    "extensao",
+    "ilicito"
+   ],
+   "liga": [
+    "acidente-com-lesao",
+    "danos-morais",
+    "guia-civil"
+   ],
+   "angulos": [
+    "dano causado por adolescente",
+    "prejuízo causado por funcionário em serviço",
+    "dano causado por hóspede"
+   ],
+   "chaves": [
+    "pais",
+    "filho menor",
+    "empregador"
+   ]
+  },
+  {
+   "id": "socio-responde-pela-divida",
+   "papel": "apoio",
+   "busca": "desconsideração da personalidade jurídica",
+   "titulo": "Quando os bens do sócio respondem pela dívida da empresa",
+   "perguntas": [
+    "O que é a desconsideração da personalidade jurídica?",
+    "O que a lei exige?",
+    "Grupo de empresas basta?",
+    "Quem paga os custos do processo?"
+   ],
+   "fatos": [
+    "desc",
+    "inad",
+    "honor",
+    "presc-5"
+   ],
+   "liga": [
+    "cobranca-de-divida",
+    "guia-civil"
+   ],
+   "angulos": [
+    "credor de empresa que fechou as portas",
+    "sócio cobrado por dívida da sociedade",
+    "empresa que mistura contas com as do dono"
+   ],
+   "chaves": [
+    "desconsidera",
+    "socio",
+    "empresa"
+   ]
+  },
+  {
+   "id": "juizado-especial-civel",
+   "papel": "apoio",
+   "busca": "juizado especial cível precisa de advogado",
+   "titulo": "Juizado Especial Cível: limite de valor, quando precisa de advogado e custos",
+   "perguntas": [
+    "Que causas o Juizado julga?",
+    "Até que valor não precisa de advogado?",
+    "O que acontece se o réu falta?",
+    "Qual é o prazo do recurso?",
+    "Tem custas?"
+   ],
+   "fatos": [
+    "jec-40",
+    "jec-20",
+    "jec-revel",
+    "jec-rec",
+    "jec-custas"
+   ],
+   "liga": [
+    "gratuidade-da-justica",
+    "cobranca-de-divida",
+    "guia-civil"
+   ],
+   "angulos": [
+    "causa de valor pequeno contra empresa",
+    "quem recebeu intimação do Juizado",
+    "quem perdeu e quer recorrer"
+   ],
+   "chaves": [
+    "juizado",
+    "pequenas causas"
+   ]
+  },
+  {
+   "id": "gratuidade-da-justica",
+   "papel": "apoio",
+   "busca": "justiça gratuita quem tem direito",
+   "titulo": "Justiça gratuita: quem tem direito e o que ela cobre",
+   "perguntas": [
+    "Quem pode pedir?",
+    "O que a gratuidade cobre?",
+    "Ter advogado particular impede?",
+    "Quem perde paga honorários?"
+   ],
+   "fatos": [
+    "grat",
+    "honor",
+    "jec-custas",
+    "jec-20"
+   ],
+   "liga": [
+    "juizado-especial-civel",
+    "guia-civil"
+   ],
+   "angulos": [
+    "quem não entra com a ação por medo das custas",
+    "aposentado com renda baixa",
+    "quem teve o pedido de gratuidade questionado"
+   ],
+   "chaves": [
+    "gratuita",
+    "custas"
+   ]
+  }
+ ]
+}

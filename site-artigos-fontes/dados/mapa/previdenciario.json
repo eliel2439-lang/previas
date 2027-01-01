@@ -1,0 +1,565 @@
+{
+ "area": "previdenciario",
+ "nome": "Direito Previdenciário",
+ "casa": [
+  "previd",
+  "inss",
+  "aposent",
+  "beneficio"
+ ],
+ "artigos": [
+  {
+   "id": "guia-previdenciario",
+   "papel": "principal",
+   "busca": "direitos no INSS",
+   "titulo": "Benefícios do INSS: quem tem direito a quê e por onde começar",
+   "perguntas": [
+    "Quais são as regras para se aposentar hoje?",
+    "Quantas contribuições cada benefício exige?",
+    "O que acontece se eu parar de contribuir?",
+    "Quem pode pedir pensão por morte?",
+    "Quem não contribuiu tem direito a algum benefício?"
+   ],
+   "fatos": [
+    "cf-idade",
+    "ec-novos",
+    "ec-trans-idade",
+    "car",
+    "sem-car",
+    "graca",
+    "aux-doenca",
+    "inv",
+    "pm-prazo",
+    "ec-pm-cotas",
+    "bpc",
+    "aux-acid",
+    "mat",
+    "ec-calc"
+   ],
+   "liga": [
+    "aposentadoria-por-idade",
+    "regras-de-transicao",
+    "auxilio-doenca",
+    "pensao-por-morte",
+    "bpc-loas",
+    "qualidade-de-segurado"
+   ],
+   "angulos": [
+    "quem está perto de se aposentar e quer conferir as regras",
+    "família de segurado que adoeceu ou faleceu",
+    "quem teve o pedido negado pelo INSS"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "aposentadoria-por-idade",
+   "papel": "apoio",
+   "busca": "aposentadoria por idade regras",
+   "titulo": "Aposentadoria por idade: a idade e o tempo de contribuição que a lei exige",
+   "perguntas": [
+    "Com que idade posso me aposentar?",
+    "Quanto tempo de contribuição é preciso?",
+    "O que muda para quem já contribuía antes da reforma?",
+    "Como o valor é calculado?"
+   ],
+   "fatos": [
+    "cf-idade",
+    "ec-novos",
+    "ec-trans-idade",
+    "car",
+    "ec-calc"
+   ],
+   "liga": [
+    "regras-de-transicao",
+    "calculo-da-aposentadoria",
+    "aposentadoria-rural",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "mulher que vai completar a idade nos próximos anos",
+    "homem com pouco tempo de contribuição",
+    "quem contribuiu de forma intercalada"
+   ],
+   "chaves": [
+    "aposentadoria por idade",
+    "idade"
+   ]
+  },
+  {
+   "id": "regras-de-transicao",
+   "papel": "apoio",
+   "busca": "regras de transição aposentadoria",
+   "titulo": "Regras de transição da aposentadoria: pontos, idade progressiva e pedágios",
+   "perguntas": [
+    "Quem pode usar as regras de transição?",
+    "Como funciona a regra de pontos?",
+    "O que são os pedágios de 50% e de 100%?",
+    "Qual regra vale a pena conferir primeiro?"
+   ],
+   "fatos": [
+    "ec-pontos",
+    "ec-idade-prog",
+    "ec-ped50",
+    "ec-ped100",
+    "ec-trans-idade"
+   ],
+   "liga": [
+    "aposentadoria-por-idade",
+    "calculo-da-aposentadoria",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "quem já contribuía antes de novembro de 2019",
+    "quem faltava pouco tempo quando a reforma chegou",
+    "quem quer comparar as regras antes de pedir"
+   ],
+   "chaves": [
+    "transicao",
+    "tempo de contribuicao",
+    "pedagio",
+    "pontos"
+   ]
+  },
+  {
+   "id": "calculo-da-aposentadoria",
+   "papel": "apoio",
+   "busca": "como é calculado o valor da aposentadoria",
+   "titulo": "Valor da aposentadoria: a média e o percentual que a reforma fixou",
+   "perguntas": [
+    "De onde sai o valor da aposentadoria?",
+    "O que significa 60% da média?",
+    "Quanto cada ano a mais acrescenta?",
+    "Vale a pena contribuir por mais tempo?"
+   ],
+   "fatos": [
+    "ec-calc",
+    "ec-novos",
+    "ec-trans-idade",
+    "car"
+   ],
+   "liga": [
+    "aposentadoria-por-idade",
+    "regras-de-transicao",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "quem recebeu a carta de concessão com valor menor que o esperado",
+    "quem decide se continua contribuindo",
+    "quem quer planejar a aposentadoria"
+   ],
+   "chaves": [
+    "calculo",
+    "valor",
+    "revisao",
+    "planejamento"
+   ]
+  },
+  {
+   "id": "aposentadoria-rural",
+   "papel": "apoio",
+   "busca": "aposentadoria rural idade",
+   "titulo": "Aposentadoria rural: a idade reduzida e quem a lei considera trabalhador do campo",
+   "perguntas": [
+    "Com que idade o trabalhador rural se aposenta?",
+    "Quem é segurado especial?",
+    "Quanto tempo de atividade é preciso comprovar?",
+    "E quem trabalhou parte da vida na cidade?"
+   ],
+   "fatos": [
+    "rural",
+    "cf-idade",
+    "seg",
+    "car"
+   ],
+   "liga": [
+    "aposentadoria-por-idade",
+    "guia-previdenciario",
+    "bpc-loas"
+   ],
+   "angulos": [
+    "agricultor familiar que nunca teve carteira assinada",
+    "filha de agricultores que ajudou na roça desde cedo",
+    "quem saiu do campo para a cidade"
+   ],
+   "chaves": [
+    "rural",
+    "lavrador",
+    "agricultor",
+    "segurado especial"
+   ]
+  },
+  {
+   "id": "auxilio-doenca",
+   "papel": "apoio",
+   "busca": "auxílio-doença quem tem direito",
+   "titulo": "Auxílio por incapacidade temporária: quem tem direito e a partir de quando é pago",
+   "perguntas": [
+    "Quem tem direito ao benefício?",
+    "Quantas contribuições são exigidas?",
+    "A partir de que dia o INSS paga?",
+    "E se a incapacidade vier de acidente?"
+   ],
+   "fatos": [
+    "aux-doenca",
+    "aux-inicio",
+    "car",
+    "sem-car",
+    "graca"
+   ],
+   "liga": [
+    "aposentadoria-por-invalidez",
+    "acidente-de-trabalho-inss",
+    "qualidade-de-segurado",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "empregado afastado por mais de 15 dias",
+    "autônomo que adoeceu e parou de trabalhar",
+    "quem teve o benefício cortado na perícia"
+   ],
+   "chaves": [
+    "auxilio doenca",
+    "incapacidade",
+    "afastamento",
+    "pericia"
+   ]
+  },
+  {
+   "id": "aposentadoria-por-invalidez",
+   "papel": "apoio",
+   "busca": "aposentadoria por invalidez requisitos",
+   "titulo": "Aposentadoria por incapacidade permanente e o acréscimo de 25%",
+   "perguntas": [
+    "Quando a incapacidade é considerada permanente?",
+    "Precisa ter recebido auxílio antes?",
+    "Quem tem direito ao acréscimo de 25%?",
+    "O acréscimo pode passar do teto?"
+   ],
+   "fatos": [
+    "inv",
+    "inv-25",
+    "car",
+    "sem-car",
+    "aux-doenca"
+   ],
+   "liga": [
+    "auxilio-doenca",
+    "bpc-loas",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "quem está afastado há muito tempo sem melhora",
+    "aposentado que passou a depender de cuidador",
+    "família que cuida de segurado acamado"
+   ],
+   "chaves": [
+    "invalidez",
+    "incapacidade permanente",
+    "25%"
+   ]
+  },
+  {
+   "id": "auxilio-acidente",
+   "papel": "apoio",
+   "busca": "auxílio-acidente quem tem direito",
+   "titulo": "Auxílio-acidente: a indenização de 50% para quem ficou com sequela",
+   "perguntas": [
+    "O que é o auxílio-acidente?",
+    "Precisa ser acidente de trabalho?",
+    "Exige carência?",
+    "Posso receber e continuar trabalhando?"
+   ],
+   "fatos": [
+    "aux-acid",
+    "sem-car",
+    "acid",
+    "trajeto"
+   ],
+   "liga": [
+    "acidente-de-trabalho-inss",
+    "auxilio-doenca",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "trabalhador que voltou ao serviço com limitação",
+    "acidente de moto que deixou sequela",
+    "quem recebeu alta do INSS ainda com redução de movimento"
+   ],
+   "chaves": [
+    "auxilio acidente",
+    "sequela"
+   ]
+  },
+  {
+   "id": "acidente-de-trabalho-inss",
+   "papel": "apoio",
+   "busca": "acidente de trabalho direitos no INSS",
+   "titulo": "Acidente e doença do trabalho no INSS: o que conta e o que a empresa tem de comunicar",
+   "perguntas": [
+    "O que a lei considera acidente do trabalho?",
+    "Doença causada pelo trabalho conta?",
+    "E o acidente no caminho?",
+    "Qual é o prazo da CAT?"
+   ],
+   "fatos": [
+    "acid",
+    "doenca-trab",
+    "trajeto",
+    "cat",
+    "sem-car",
+    "aux-acid"
+   ],
+   "liga": [
+    "auxilio-acidente",
+    "auxilio-doenca",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "empregado que se machucou e a empresa não emitiu a CAT",
+    "doença que apareceu depois de anos na mesma função",
+    "acidente no trajeto para o serviço"
+   ],
+   "chaves": [
+    "acidente de trabalho",
+    "cat",
+    "doenca ocupacional"
+   ]
+  },
+  {
+   "id": "pensao-por-morte",
+   "papel": "apoio",
+   "busca": "pensão por morte quem tem direito",
+   "titulo": "Pensão por morte: quem recebe, o prazo para pedir e como o valor é dividido",
+   "perguntas": [
+    "Quem são os dependentes?",
+    "Qual é o prazo para receber desde o óbito?",
+    "Como o valor é calculado?",
+    "Até quando o filho recebe?"
+   ],
+   "fatos": [
+    "dep",
+    "pm-prazo",
+    "pm-rateio",
+    "ec-pm-cotas",
+    "sem-car"
+   ],
+   "liga": [
+    "acumular-pensao-e-aposentadoria",
+    "qualidade-de-segurado",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "viúva ou viúvo que ainda não pediu o benefício",
+    "companheira em união estável sem papel passado",
+    "filhos menores do segurado falecido"
+   ],
+   "chaves": [
+    "pensao por morte",
+    "viuv",
+    "dependente"
+   ]
+  },
+  {
+   "id": "acumular-pensao-e-aposentadoria",
+   "papel": "apoio",
+   "busca": "posso acumular pensão e aposentadoria",
+   "titulo": "Pensão e aposentadoria juntas: as faixas de redução do segundo benefício",
+   "perguntas": [
+    "Posso receber os dois benefícios?",
+    "Qual deles vem inteiro?",
+    "Como funcionam as faixas?",
+    "Que benefícios não acumulam de jeito nenhum?"
+   ],
+   "fatos": [
+    "ec-acum",
+    "ec-pm-cotas",
+    "aux-acid",
+    "bpc-acum"
+   ],
+   "liga": [
+    "pensao-por-morte",
+    "bpc-loas",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "aposentada que ficou viúva",
+    "pensionista que vai se aposentar",
+    "quem recebe benefício assistencial e pensa em pedir outro"
+   ],
+   "chaves": [
+    "acumul",
+    "dois beneficios"
+   ]
+  },
+  {
+   "id": "salario-maternidade",
+   "papel": "apoio",
+   "busca": "salário-maternidade quem tem direito",
+   "titulo": "Salário-maternidade: os 120 dias e quem precisa cumprir carência",
+   "perguntas": [
+    "Por quanto tempo é pago?",
+    "Quando pode começar?",
+    "Quem precisa de carência?",
+    "Desempregada tem direito?"
+   ],
+   "fatos": [
+    "mat",
+    "car",
+    "seg",
+    "graca"
+   ],
+   "liga": [
+    "qualidade-de-segurado",
+    "guia-previdenciario",
+    "carencia-inss"
+   ],
+   "angulos": [
+    "autônoma ou MEI grávida",
+    "mulher que foi demitida antes do parto",
+    "segurada especial do campo"
+   ],
+   "chaves": [
+    "maternidade",
+    "gestante",
+    "parto"
+   ]
+  },
+  {
+   "id": "bpc-loas",
+   "papel": "apoio",
+   "busca": "BPC LOAS quem tem direito",
+   "titulo": "BPC/LOAS: o benefício de um salário mínimo para idoso e pessoa com deficiência",
+   "perguntas": [
+    "Quem pode pedir o BPC?",
+    "Qual é o critério de renda?",
+    "Quem entra na conta da família?",
+    "O BPC acumula com outro benefício?",
+    "De quanto em quanto tempo é revisto?"
+   ],
+   "fatos": [
+    "bpc",
+    "bpc-renda",
+    "bpc-fam",
+    "bpc-def",
+    "bpc-acum",
+    "bpc-outro",
+    "bpc-rev"
+   ],
+   "liga": [
+    "aposentadoria-por-idade",
+    "acumular-pensao-e-aposentadoria",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "idoso que nunca contribuiu",
+    "mãe de criança com deficiência",
+    "família em que já existe um benefício de salário mínimo"
+   ],
+   "chaves": [
+    "bpc",
+    "loas",
+    "assistencial",
+    "deficiencia"
+   ]
+  },
+  {
+   "id": "qualidade-de-segurado",
+   "papel": "apoio",
+   "busca": "perdi a qualidade de segurado",
+   "titulo": "Parei de contribuir: por quanto tempo continuo protegido pelo INSS",
+   "perguntas": [
+    "O que é qualidade de segurado?",
+    "Por quanto tempo ela se mantém?",
+    "Quem recebe benefício perde a qualidade?",
+    "Que benefícios dispensam carência?"
+   ],
+   "fatos": [
+    "graca",
+    "seg",
+    "car",
+    "sem-car"
+   ],
+   "liga": [
+    "carencia-inss",
+    "auxilio-doenca",
+    "pensao-por-morte",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "desempregado há alguns meses que adoeceu",
+    "autônomo que ficou um tempo sem pagar a guia",
+    "família de quem faleceu sem estar contribuindo"
+   ],
+   "chaves": [
+    "qualidade de segurado",
+    "periodo de graca",
+    "parei de contribuir"
+   ]
+  },
+  {
+   "id": "carencia-inss",
+   "papel": "apoio",
+   "busca": "carência do INSS quantas contribuições",
+   "titulo": "Carência no INSS: quantas contribuições cada benefício pede",
+   "perguntas": [
+    "O que é carência?",
+    "Quantas contribuições para cada benefício?",
+    "Quais benefícios não têm carência?",
+    "Acidente dispensa carência?"
+   ],
+   "fatos": [
+    "car",
+    "sem-car",
+    "graca",
+    "seg"
+   ],
+   "liga": [
+    "qualidade-de-segurado",
+    "auxilio-doenca",
+    "salario-maternidade",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "quem começou a contribuir há pouco tempo",
+    "quem voltou a contribuir depois de anos parado",
+    "quem sofreu acidente com poucas contribuições"
+   ],
+   "chaves": [
+    "carencia",
+    "contribuicoes"
+   ]
+  },
+  {
+   "id": "auxilio-reclusao",
+   "papel": "apoio",
+   "busca": "auxílio-reclusão quem tem direito",
+   "titulo": "Auxílio-reclusão: quem recebe e o que a lei exige",
+   "perguntas": [
+    "Quem recebe o auxílio-reclusão?",
+    "Vale para qualquer regime de prisão?",
+    "Existe carência?",
+    "Como o valor é dividido entre os dependentes?"
+   ],
+   "fatos": [
+    "reclusao",
+    "car",
+    "dep",
+    "pm-rateio"
+   ],
+   "liga": [
+    "pensao-por-morte",
+    "qualidade-de-segurado",
+    "guia-previdenciario"
+   ],
+   "angulos": [
+    "esposa de segurado preso",
+    "filhos menores de quem foi preso trabalhando registrado",
+    "família que não sabe se o preso era segurado"
+   ],
+   "chaves": [
+    "reclusao",
+    "preso"
+   ]
+  }
+ ]
+}

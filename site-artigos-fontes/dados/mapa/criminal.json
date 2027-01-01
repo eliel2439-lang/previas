@@ -1,0 +1,773 @@
+{
+ "area": "criminal",
+ "nome": "Direito Criminal",
+ "casa": [
+  "crim",
+  "penal",
+  "tribunal do juri"
+ ],
+ "artigos": [
+  {
+   "id": "guia-criminal",
+   "papel": "principal",
+   "busca": "fui intimado pela polícia o que fazer",
+   "titulo": "Investigação, prisão e processo criminal: o caminho e os direitos em cada fase",
+   "perguntas": [
+    "Quais são as fases de um caso criminal?",
+    "Quais são os direitos de quem é investigado?",
+    "Quando alguém pode ser preso antes da sentença?",
+    "Que acordos evitam o processo?",
+    "Quais são os prazos da defesa?"
+   ],
+   "fatos": [
+    "inq",
+    "silencio",
+    "prisao",
+    "flag",
+    "custodia",
+    "prev-req",
+    "caut-lista",
+    "fianca",
+    "anpp",
+    "resp",
+    "apel",
+    "presc",
+    "hc",
+    "den"
+   ],
+   "liga": [
+    "prisao-em-flagrante",
+    "audiencia-de-custodia",
+    "prisao-preventiva",
+    "acordo-de-nao-persecucao-penal",
+    "resposta-a-acusacao",
+    "prescricao-penal"
+   ],
+   "angulos": [
+    "quem recebeu uma intimação para depor",
+    "família de pessoa que acabou de ser presa",
+    "quem foi denunciado e nunca respondeu a processo"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "prisao-em-flagrante",
+   "papel": "apoio",
+   "busca": "prisão em flagrante o que acontece depois",
+   "titulo": "Prisão em flagrante: o que acontece nas primeiras 24 horas",
+   "perguntas": [
+    "O que é flagrante?",
+    "A quem a prisão tem de ser comunicada?",
+    "O delegado pode arbitrar fiança?",
+    "O preso é obrigado a falar?"
+   ],
+   "fatos": [
+    "flag",
+    "flag-com",
+    "custodia",
+    "fianca",
+    "silencio",
+    "prisao"
+   ],
+   "liga": [
+    "audiencia-de-custodia",
+    "fianca",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "família que recebeu a ligação da delegacia",
+    "quem foi levado à delegacia e liberado depois",
+    "flagrante em crime sem violência"
+   ],
+   "chaves": [
+    "flagrante",
+    "delegacia",
+    "preso"
+   ]
+  },
+  {
+   "id": "audiencia-de-custodia",
+   "papel": "apoio",
+   "busca": "audiência de custódia como funciona",
+   "titulo": "Audiência de custódia: as três decisões possíveis do juiz",
+   "perguntas": [
+    "Em quanto tempo acontece?",
+    "O que o juiz decide?",
+    "Quando a prisão é relaxada?",
+    "Quando vira preventiva?"
+   ],
+   "fatos": [
+    "custodia",
+    "prev-req",
+    "caut",
+    "caut-lista",
+    "fianca-valor",
+    "flag-com"
+   ],
+   "liga": [
+    "prisao-em-flagrante",
+    "prisao-preventiva",
+    "medidas-cautelares",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "primeira prisão de pessoa com emprego e endereço fixo",
+    "família que quer saber se pode acompanhar",
+    "preso que relatou agressão na abordagem"
+   ],
+   "chaves": [
+    "custodia"
+   ]
+  },
+  {
+   "id": "prisao-preventiva",
+   "papel": "apoio",
+   "busca": "prisão preventiva quanto tempo dura",
+   "titulo": "Prisão preventiva: requisitos, revisão a cada 90 dias e troca por domiciliar",
+   "perguntas": [
+    "Quando o juiz pode decretar?",
+    "Em quais crimes cabe?",
+    "Ela tem prazo?",
+    "Quem pode ir para prisão domiciliar?"
+   ],
+   "fatos": [
+    "prev-req",
+    "prev-crimes",
+    "prev-rev",
+    "domic",
+    "caut",
+    "hc-casos"
+   ],
+   "liga": [
+    "habeas-corpus",
+    "medidas-cautelares",
+    "audiencia-de-custodia",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "preso há meses sem sentença",
+    "mãe de criança pequena presa preventivamente",
+    "réu primário com residência fixa"
+   ],
+   "chaves": [
+    "preventiva",
+    "preso provisorio",
+    "liberdade provisoria"
+   ]
+  },
+  {
+   "id": "medidas-cautelares",
+   "papel": "apoio",
+   "busca": "medidas cautelares diversas da prisão",
+   "titulo": "Tornozeleira, comparecimento e outras medidas no lugar da prisão",
+   "perguntas": [
+    "Quais são as medidas cautelares?",
+    "Quando o juiz deve preferi-las à prisão?",
+    "O que acontece se forem descumpridas?",
+    "Elas têm prazo?"
+   ],
+   "fatos": [
+    "caut-lista",
+    "caut",
+    "prev-req",
+    "prev-rev",
+    "fianca-valor"
+   ],
+   "liga": [
+    "prisao-preventiva",
+    "fianca",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "quem saiu da custódia com tornozeleira",
+    "quem está proibido de se aproximar de alguém",
+    "quem precisa viajar a trabalho com cautelar em vigor"
+   ],
+   "chaves": [
+    "cautelar",
+    "tornozeleira",
+    "monitora"
+   ]
+  },
+  {
+   "id": "fianca",
+   "papel": "apoio",
+   "busca": "fiança como funciona e quem arbitra",
+   "titulo": "Fiança: quando o delegado pode conceder e como o valor é definido",
+   "perguntas": [
+    "Em quais crimes o delegado arbitra fiança?",
+    "E nos outros casos?",
+    "Como o valor é calculado?",
+    "Quem não pode pagar fica preso?"
+   ],
+   "fatos": [
+    "fianca",
+    "fianca-valor",
+    "custodia",
+    "caut-lista",
+    "tc"
+   ],
+   "liga": [
+    "prisao-em-flagrante",
+    "medidas-cautelares",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "família que precisa levantar o valor na madrugada",
+    "preso sem condição de pagar",
+    "crime de trânsito com flagrante"
+   ],
+   "chaves": [
+    "fianca"
+   ]
+  },
+  {
+   "id": "acordo-de-nao-persecucao-penal",
+   "papel": "apoio",
+   "busca": "acordo de não persecução penal requisitos",
+   "titulo": "Acordo de não persecução penal: quem pode fazer e o que é exigido",
+   "perguntas": [
+    "O que é o ANPP?",
+    "Quais são os requisitos?",
+    "É preciso confessar?",
+    "Qual é a diferença para a transação penal?"
+   ],
+   "fatos": [
+    "anpp",
+    "transacao",
+    "sursis-proc",
+    "mpo",
+    "subst"
+   ],
+   "liga": [
+    "transacao-penal-e-suspensao-do-processo",
+    "resposta-a-acusacao",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "investigado primário em crime sem violência",
+    "quem recebeu proposta do Ministério Público",
+    "empresário investigado por crime tributário ou ambiental"
+   ],
+   "chaves": [
+    "anpp",
+    "acordo",
+    "nao persecucao"
+   ]
+  },
+  {
+   "id": "transacao-penal-e-suspensao-do-processo",
+   "papel": "apoio",
+   "busca": "transação penal e sursis processual",
+   "titulo": "Juizado Criminal: termo circunstanciado, transação penal e suspensão do processo",
+   "perguntas": [
+    "O que é infração de menor potencial ofensivo?",
+    "O que é a transação penal?",
+    "Quando cabe suspender o processo?",
+    "Quem aceita fica com antecedentes?"
+   ],
+   "fatos": [
+    "mpo",
+    "tc",
+    "transacao",
+    "sursis-proc",
+    "comp",
+    "repres"
+   ],
+   "liga": [
+    "acordo-de-nao-persecucao-penal",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "quem assinou termo circunstanciado e foi liberado",
+    "briga de vizinhos que foi parar no Juizado",
+    "quem recebeu intimação para audiência preliminar"
+   ],
+   "chaves": [
+    "jecrim",
+    "juizado",
+    "transacao penal",
+    "termo circunstanciado"
+   ],
+   "grupo": "acordo"
+  },
+  {
+   "id": "inquerito-policial",
+   "papel": "apoio",
+   "busca": "inquérito policial prazo",
+   "titulo": "Inquérito policial: prazos, direito ao silêncio e o que vem depois",
+   "perguntas": [
+    "Quanto tempo dura o inquérito?",
+    "Sou obrigado a responder às perguntas?",
+    "Em quanto tempo sai a denúncia?",
+    "A vítima tem prazo para representar?"
+   ],
+   "fatos": [
+    "inq",
+    "silencio",
+    "den",
+    "decad",
+    "prisao"
+   ],
+   "liga": [
+    "resposta-a-acusacao",
+    "prisao-em-flagrante",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "quem foi chamado como investigado",
+    "vítima que registrou ocorrência e não teve notícia",
+    "quem quer saber se ainda dá tempo de representar"
+   ],
+   "chaves": [
+    "inquerito",
+    "intima",
+    "depoimento",
+    "investiga"
+   ]
+  },
+  {
+   "id": "resposta-a-acusacao",
+   "papel": "apoio",
+   "busca": "resposta à acusação prazo 10 dias",
+   "titulo": "Fui citado num processo criminal: os 10 dias da resposta à acusação",
+   "perguntas": [
+    "O que é a resposta à acusação?",
+    "Qual é o prazo?",
+    "O juiz pode absolver logo no começo?",
+    "E se eu não responder?"
+   ],
+   "fatos": [
+    "resp",
+    "abs-sum",
+    "absolv",
+    "silencio",
+    "apel"
+   ],
+   "liga": [
+    "inquerito-policial",
+    "apelacao-e-revisao-criminal",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "quem recebeu o oficial de justiça com a citação",
+    "réu que mora em outra cidade",
+    "quem acha que o fato nem é crime"
+   ],
+   "chaves": [
+    "citacao",
+    "denuncia",
+    "processo",
+    "defesa"
+   ]
+  },
+  {
+   "id": "prescricao-penal",
+   "papel": "apoio",
+   "busca": "prescrição de crime como calcular",
+   "titulo": "Prescrição penal: como o prazo é contado antes e depois da condenação",
+   "perguntas": [
+    "O que é prescrição?",
+    "Como se conta antes da sentença?",
+    "E depois da condenação?",
+    "A idade do réu muda o prazo?"
+   ],
+   "fatos": [
+    "presc",
+    "presc-exec",
+    "presc-metade",
+    "presc-int",
+    "ext",
+    "decad"
+   ],
+   "liga": [
+    "apelacao-e-revisao-criminal",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "processo antigo que nunca terminou",
+    "condenado que não começou a cumprir a pena",
+    "réu idoso"
+   ],
+   "chaves": [
+    "prescri"
+   ]
+  },
+  {
+   "id": "regime-e-substituicao-da-pena",
+   "papel": "apoio",
+   "busca": "regime inicial de cumprimento de pena",
+   "titulo": "Regime fechado, semiaberto ou aberto: como a pena começa e quando vira pena alternativa",
+   "perguntas": [
+    "Como o regime inicial é definido?",
+    "Quando a prisão vira pena restritiva de direitos?",
+    "O que é a suspensão da pena?",
+    "Reincidência muda tudo?"
+   ],
+   "fatos": [
+    "regime",
+    "subst",
+    "sursis",
+    "prog",
+    "presc-exec"
+   ],
+   "liga": [
+    "progressao-e-remicao",
+    "prescricao-penal",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "réu primário condenado a pena baixa",
+    "família que quer saber se haverá prisão",
+    "condenado em crime sem violência"
+   ],
+   "chaves": [
+    "regime",
+    "pena alternativa",
+    "condena"
+   ]
+  },
+  {
+   "id": "progressao-e-remicao",
+   "papel": "apoio",
+   "busca": "progressão de regime porcentagem",
+   "titulo": "Progressão de regime, remição e saída temporária",
+   "perguntas": [
+    "Como funciona a progressão?",
+    "Estudo e trabalho reduzem a pena?",
+    "Quem tem direito à saída temporária?",
+    "Quem pode cumprir o aberto em casa?"
+   ],
+   "fatos": [
+    "prog",
+    "remicao",
+    "saida",
+    "domic-aberto",
+    "regime"
+   ],
+   "liga": [
+    "regime-e-substituicao-da-pena",
+    "habeas-corpus",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "família de preso que estuda ou trabalha",
+    "condenado perto de mudar de regime",
+    "idoso ou doente grave no regime aberto"
+   ],
+   "chaves": [
+    "execucao penal",
+    "progressao",
+    "remicao"
+   ]
+  },
+  {
+   "id": "habeas-corpus",
+   "papel": "apoio",
+   "busca": "habeas corpus quando cabe",
+   "titulo": "Habeas corpus: quando cabe e quem pode pedir",
+   "perguntas": [
+    "Para que serve o habeas corpus?",
+    "Quem pode impetrar?",
+    "Em que casos a prisão é ilegal?",
+    "Vale para ameaça de prisão?"
+   ],
+   "fatos": [
+    "hc",
+    "hc-casos",
+    "prev-rev",
+    "prisao",
+    "prev-req"
+   ],
+   "liga": [
+    "prisao-preventiva",
+    "audiencia-de-custodia",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "prisão que passou do prazo",
+    "mandado expedido sem fundamento claro",
+    "quem teme ser preso numa investigação"
+   ],
+   "chaves": [
+    "habeas corpus",
+    "hc",
+    "soltura"
+   ]
+  },
+  {
+   "id": "apelacao-e-revisao-criminal",
+   "papel": "apoio",
+   "busca": "prazo para recorrer de sentença criminal",
+   "titulo": "Condenado em primeira instância: os 5 dias da apelação e a revisão criminal",
+   "perguntas": [
+    "Qual é o prazo da apelação?",
+    "E das razões?",
+    "O que é a revisão criminal?",
+    "Existe prazo para a revisão?"
+   ],
+   "fatos": [
+    "apel",
+    "revisao",
+    "absolv",
+    "presc-int",
+    "hc"
+   ],
+   "liga": [
+    "prescricao-penal",
+    "regime-e-substituicao-da-pena",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "réu que acabou de ser intimado da sentença",
+    "condenação antiga com prova nova",
+    "família de condenado que já cumpriu a pena"
+   ],
+   "chaves": [
+    "apelacao",
+    "recurso",
+    "revisao criminal"
+   ]
+  },
+  {
+   "id": "legitima-defesa",
+   "papel": "apoio",
+   "busca": "legítima defesa requisitos",
+   "titulo": "Legítima defesa: o que a lei exige e onde começa o excesso",
+   "perguntas": [
+    "O que caracteriza a legítima defesa?",
+    "O que é uso moderado dos meios?",
+    "O excesso é punido?",
+    "Em que momento do processo ela é reconhecida?"
+   ],
+   "fatos": [
+    "ld",
+    "excl",
+    "absolv",
+    "abs-sum"
+   ],
+   "liga": [
+    "resposta-a-acusacao",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "quem reagiu a um assalto",
+    "briga em que a pessoa se defendeu",
+    "quem defendeu um familiar"
+   ],
+   "chaves": [
+    "legitima defesa"
+   ]
+  },
+  {
+   "id": "medida-protetiva",
+   "papel": "apoio",
+   "busca": "medida protetiva como pedir",
+   "titulo": "Medida protetiva: como pedir, o prazo de 48 horas e o que o juiz pode determinar",
+   "perguntas": [
+    "Quem pode pedir?",
+    "Em quanto tempo o juiz decide?",
+    "Precisa de boletim de ocorrência?",
+    "Que medidas existem?",
+    "Por quanto tempo vale?"
+   ],
+   "fatos": [
+    "vd-def",
+    "vd-48",
+    "vd-vig",
+    "vd-agressor",
+    "vd-ofendida",
+    "vd-afast",
+    "vd-patr"
+   ],
+   "liga": [
+    "descumprimento-de-medida-protetiva",
+    "ameaca-e-perseguicao",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "mulher que decidiu sair de casa",
+    "filha que quer proteger a mãe",
+    "mulher ameaçada pelo ex depois da separação"
+   ],
+   "chaves": [
+    "maria da penha",
+    "protetiva",
+    "violencia domestica"
+   ]
+  },
+  {
+   "id": "descumprimento-de-medida-protetiva",
+   "papel": "apoio",
+   "busca": "descumprir medida protetiva pena",
+   "titulo": "Descumprimento de medida protetiva: o crime, a pena e a prisão",
+   "perguntas": [
+    "Descumprir a medida é crime?",
+    "Qual é a pena?",
+    "Cabe fiança na delegacia?",
+    "O agressor pode ser preso preventivamente?"
+   ],
+   "fatos": [
+    "vd-desc",
+    "vd-prev",
+    "prev-crimes",
+    "vd-9099",
+    "vd-renuncia"
+   ],
+   "liga": [
+    "medida-protetiva",
+    "prisao-preventiva",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "ex que continua mandando mensagens",
+    "homem intimado de uma medida que quer entender os limites",
+    "casal que reatou com a medida em vigor"
+   ],
+   "chaves": [
+    "descumprimento",
+    "protetiva"
+   ],
+   "grupo": "protetiva"
+  },
+  {
+   "id": "crimes-contra-a-honra",
+   "papel": "apoio",
+   "busca": "calúnia difamação e injúria diferença",
+   "titulo": "Calúnia, difamação e injúria: a diferença, as penas e o prazo de 6 meses",
+   "perguntas": [
+    "Qual é a diferença entre os três?",
+    "Ofensa na internet tem pena maior?",
+    "Quem tem de iniciar o processo?",
+    "Qual é o prazo?"
+   ],
+   "fatos": [
+    "honra",
+    "honra-redes",
+    "honra-queixa",
+    "decad",
+    "comp"
+   ],
+   "liga": [
+    "ameaca-e-perseguicao",
+    "transacao-penal-e-suspensao-do-processo",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "ofensa em grupo de mensagens",
+    "acusação falsa espalhada no bairro",
+    "quem foi processado por um comentário"
+   ],
+   "chaves": [
+    "calunia",
+    "difama",
+    "injuria",
+    "honra"
+   ]
+  },
+  {
+   "id": "ameaca-e-perseguicao",
+   "papel": "apoio",
+   "busca": "crime de ameaça e perseguição stalking",
+   "titulo": "Ameaça, perseguição e violência psicológica: o que é crime e as penas",
+   "perguntas": [
+    "O que a lei considera ameaça?",
+    "O que é perseguição?",
+    "O que é violência psicológica contra a mulher?",
+    "A vítima precisa representar?"
+   ],
+   "fatos": [
+    "ameaca",
+    "stalking",
+    "viol-psic",
+    "decad",
+    "vd-48",
+    "lesao"
+   ],
+   "liga": [
+    "medida-protetiva",
+    "crimes-contra-a-honra",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "ex-companheiro que vigia e segue",
+    "mensagens insistentes de um desconhecido",
+    "ameaça feita numa discussão"
+   ],
+   "chaves": [
+    "ameaca",
+    "persegui",
+    "stalking"
+   ]
+  },
+  {
+   "id": "uso-ou-trafico",
+   "papel": "apoio",
+   "busca": "diferença entre uso e tráfico de drogas",
+   "titulo": "Uso ou tráfico: como a lei separa e o que muda na pena",
+   "perguntas": [
+    "Quais são as penas para o uso?",
+    "Como o juiz separa uso de tráfico?",
+    "Qual é a pena do tráfico?",
+    "O que é o tráfico privilegiado?"
+   ],
+   "fatos": [
+    "uso",
+    "trafico",
+    "assoc",
+    "regime",
+    "subst"
+   ],
+   "liga": [
+    "prisao-em-flagrante",
+    "regime-e-substituicao-da-pena",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "jovem abordado com pequena quantidade",
+    "família de réu primário preso por tráfico",
+    "quem foi acusado de associação por estar junto"
+   ],
+   "chaves": [
+    "droga",
+    "trafico",
+    "entorpecente"
+   ]
+  },
+  {
+   "id": "furto-roubo-e-estelionato",
+   "papel": "apoio",
+   "busca": "pena de furto roubo e estelionato",
+   "titulo": "Furto, roubo e estelionato: as penas e o que muda no caminho do processo",
+   "perguntas": [
+    "Qual é a diferença entre furto e roubo?",
+    "Qual é a pena do estelionato?",
+    "E do golpe pela internet?",
+    "Em quais deles cabe acordo?"
+   ],
+   "fatos": [
+    "furto",
+    "estel",
+    "anpp",
+    "subst",
+    "regime"
+   ],
+   "liga": [
+    "acordo-de-nao-persecucao-penal",
+    "regime-e-substituicao-da-pena",
+    "guia-criminal"
+   ],
+   "angulos": [
+    "acusado de furto em loja",
+    "quem caiu em golpe e quer saber o que é crime",
+    "acusado de golpe por ter emprestado a conta"
+   ],
+   "chaves": [
+    "furto",
+    "roubo",
+    "estelionato",
+    "golpe"
+   ]
+  }
+ ]
+}

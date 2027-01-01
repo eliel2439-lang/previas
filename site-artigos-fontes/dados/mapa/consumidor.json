@@ -1,0 +1,534 @@
+{
+ "area": "consumidor",
+ "nome": "Direito do Consumidor",
+ "casa": [
+  "consum"
+ ],
+ "artigos": [
+  {
+   "id": "guia-consumidor",
+   "papel": "principal",
+   "busca": "direitos do consumidor",
+   "titulo": "Direitos do consumidor: o que o Código garante da compra à cobrança",
+   "perguntas": [
+    "O que fazer quando o produto vem com defeito?",
+    "Quando posso desistir de uma compra?",
+    "O que a loja é obrigada a cumprir do que anunciou?",
+    "O que fazer diante de uma cobrança indevida?",
+    "Qual é o prazo para reclamar?"
+   ],
+   "fatos": [
+    "vicio-30",
+    "prazo-recl",
+    "arrep-7",
+    "oferta",
+    "oferta-recusa",
+    "cobr-dobro",
+    "cobr-vex",
+    "cad-5",
+    "clausulas",
+    "multa-2",
+    "presc-5",
+    "onus",
+    "foro",
+    "abus"
+   ],
+   "liga": [
+    "produto-com-defeito",
+    "arrependimento-compra-online",
+    "cobranca-indevida",
+    "nome-negativado",
+    "oferta-nao-cumprida",
+    "clausulas-abusivas"
+   ],
+   "angulos": [
+    "quem acabou de ter um problema com uma compra e não sabe por onde começar",
+    "quem quer conferir se a loja ou o banco pode fazer o que está fazendo",
+    "quem está juntando provas antes de reclamar"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "produto-com-defeito",
+   "papel": "apoio",
+   "busca": "produto com defeito o que fazer",
+   "titulo": "Produto com defeito: o prazo de 30 dias para o conserto e as três saídas do consumidor",
+   "perguntas": [
+    "Quanto tempo a loja tem para consertar?",
+    "Posso pedir o dinheiro de volta?",
+    "Reclamo com a loja ou com o fabricante?",
+    "Até quando posso reclamar do defeito?"
+   ],
+   "fatos": [
+    "vicio-30",
+    "vicio-solid",
+    "prazo-recl",
+    "gar-contr",
+    "pecas",
+    "onus"
+   ],
+   "liga": [
+    "garantia-legal-e-contratual",
+    "servico-mal-feito",
+    "acidente-de-consumo",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "produto que voltou da assistência com o mesmo defeito",
+    "defeito que só apareceu meses depois da compra",
+    "loja e fabricante empurrando o problema um para o outro"
+   ],
+   "chaves": [
+    "defeito",
+    "vicio",
+    "troca",
+    "assistencia"
+   ]
+  },
+  {
+   "id": "garantia-legal-e-contratual",
+   "papel": "apoio",
+   "busca": "garantia legal e garantia contratual",
+   "titulo": "Garantia legal e garantia do fabricante: qual vale e por quanto tempo",
+   "perguntas": [
+    "O que é a garantia legal?",
+    "A garantia do fabricante substitui a da lei?",
+    "O que é vício oculto?",
+    "Por quanto tempo tem de haver peça de reposição?"
+   ],
+   "fatos": [
+    "prazo-recl",
+    "gar-contr",
+    "vicio-30",
+    "pecas",
+    "info"
+   ],
+   "liga": [
+    "produto-com-defeito",
+    "guia-consumidor",
+    "servico-mal-feito"
+   ],
+   "angulos": [
+    "eletrodoméstico que quebrou logo depois do fim da garantia do fabricante",
+    "quem comprou garantia estendida e quer entender o que já tinha por lei",
+    "produto sem peça de reposição no mercado"
+   ],
+   "chaves": [
+    "garantia"
+   ]
+  },
+  {
+   "id": "arrependimento-compra-online",
+   "papel": "apoio",
+   "busca": "direito de arrependimento 7 dias",
+   "titulo": "Direito de arrependimento: os 7 dias para desistir da compra feita fora da loja",
+   "perguntas": [
+    "Em quais compras vale o arrependimento?",
+    "De quando contam os 7 dias?",
+    "A loja devolve o frete e o valor inteiro?",
+    "Como fica a cobrança no cartão?"
+   ],
+   "fatos": [
+    "arrep-7",
+    "ecom-arrep",
+    "ecom-info",
+    "ecom-atend",
+    "oferta"
+   ],
+   "liga": [
+    "produto-nao-entregue",
+    "oferta-nao-cumprida",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "compra pela internet que não agradou ao chegar",
+    "contrato assinado por telefone ou em casa, sob pressão do vendedor",
+    "loja virtual que dificulta a devolução"
+   ],
+   "chaves": [
+    "arrependimento",
+    "internet",
+    "online",
+    "devolu"
+   ]
+  },
+  {
+   "id": "produto-nao-entregue",
+   "papel": "apoio",
+   "busca": "comprei e não recebi o produto",
+   "titulo": "Comprei e não recebi: o que a lei garante quando a entrega atrasa ou não acontece",
+   "perguntas": [
+    "A loja é obrigada a cumprir o prazo que anunciou?",
+    "Posso cancelar e receber o dinheiro de volta?",
+    "Em quanto tempo a loja tem de me responder?",
+    "Posso exigir a entrega em vez do cancelamento?"
+   ],
+   "fatos": [
+    "ecom-entrega",
+    "oferta",
+    "oferta-recusa",
+    "ecom-atend",
+    "tutela",
+    "arrep-7"
+   ],
+   "liga": [
+    "arrependimento-compra-online",
+    "oferta-nao-cumprida",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "encomenda com o prazo vencido e a loja sem resposta",
+    "presente comprado para uma data que já passou",
+    "loja que oferece vale-compra no lugar do dinheiro"
+   ],
+   "chaves": [
+    "entrega",
+    "atraso",
+    "nao recebi"
+   ]
+  },
+  {
+   "id": "oferta-nao-cumprida",
+   "papel": "apoio",
+   "busca": "loja não cumpriu a oferta",
+   "titulo": "Oferta não cumprida: o anúncio obriga a loja e o consumidor escolhe a saída",
+   "perguntas": [
+    "Anúncio obriga a loja?",
+    "O que posso exigir se a loja recusar?",
+    "Que informações a oferta tem de trazer?",
+    "E se o preço anunciado estava errado?"
+   ],
+   "fatos": [
+    "oferta",
+    "oferta-recusa",
+    "info",
+    "pub-eng",
+    "ecom-info"
+   ],
+   "liga": [
+    "propaganda-enganosa",
+    "produto-nao-entregue",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "preço do anúncio diferente do cobrado no caixa",
+    "promoção cancelada depois da compra",
+    "serviço contratado com condições diferentes das anunciadas"
+   ],
+   "chaves": [
+    "oferta",
+    "anuncio",
+    "promocao"
+   ]
+  },
+  {
+   "id": "propaganda-enganosa",
+   "papel": "apoio",
+   "busca": "propaganda enganosa o que fazer",
+   "titulo": "Propaganda enganosa e abusiva: a diferença e quem tem de provar",
+   "perguntas": [
+    "O que é publicidade enganosa?",
+    "O que é publicidade abusiva?",
+    "Quem prova que o anúncio é verdadeiro?",
+    "O que o consumidor pode exigir?"
+   ],
+   "fatos": [
+    "pub-eng",
+    "pub-abus",
+    "pub-prova",
+    "oferta",
+    "oferta-recusa"
+   ],
+   "liga": [
+    "oferta-nao-cumprida",
+    "praticas-abusivas",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "produto que não faz o que o anúncio prometia",
+    "anúncio que escondeu uma condição importante",
+    "publicidade dirigida a criança"
+   ],
+   "chaves": [
+    "propaganda",
+    "publicidade",
+    "enganos"
+   ]
+  },
+  {
+   "id": "praticas-abusivas",
+   "papel": "apoio",
+   "busca": "venda casada é proibida",
+   "titulo": "Venda casada e outras práticas que o Código do Consumidor proíbe",
+   "perguntas": [
+    "O que é venda casada?",
+    "Recebi um produto que não pedi: tenho de pagar?",
+    "O serviço pode ser feito sem orçamento?",
+    "Por quanto tempo vale o orçamento?"
+   ],
+   "fatos": [
+    "abus",
+    "amostra",
+    "orcamento",
+    "clausulas"
+   ],
+   "liga": [
+    "clausulas-abusivas",
+    "propaganda-enganosa",
+    "servico-mal-feito",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "seguro ou serviço embutido na compra sem a pessoa pedir",
+    "cartão ou produto que chegou em casa sem pedido",
+    "oficina que fez o serviço sem passar o orçamento"
+   ],
+   "chaves": [
+    "venda casada",
+    "abusiv",
+    "orcamento"
+   ]
+  },
+  {
+   "id": "clausulas-abusivas",
+   "papel": "apoio",
+   "busca": "cláusula abusiva em contrato",
+   "titulo": "Cláusula abusiva: o que a lei considera nulo no contrato de consumo",
+   "perguntas": [
+    "Que cláusulas a lei considera nulas?",
+    "Como o contrato é interpretado na dúvida?",
+    "O contrato pode ter letra miúda?",
+    "Posso perder tudo o que paguei se atrasar?"
+   ],
+   "fatos": [
+    "clausulas",
+    "interp",
+    "adesao",
+    "multa-2",
+    "perda-parc"
+   ],
+   "liga": [
+    "juros-multa-e-quitacao",
+    "praticas-abusivas",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "contrato de adesão assinado sem negociar nada",
+    "cláusula que tira a responsabilidade da empresa",
+    "financiamento em que a pessoa teme perder as parcelas pagas"
+   ],
+   "chaves": [
+    "contrato",
+    "clausula",
+    "adesao"
+   ]
+  },
+  {
+   "id": "juros-multa-e-quitacao",
+   "papel": "apoio",
+   "busca": "multa por atraso máximo 2%",
+   "titulo": "Multa por atraso e quitação antecipada: os limites do Código do Consumidor",
+   "perguntas": [
+    "Qual é o limite da multa por atraso?",
+    "Tenho desconto se quitar antes?",
+    "O que o banco tem de informar antes do crédito?",
+    "Posso quitar só uma parte antes do prazo?"
+   ],
+   "fatos": [
+    "multa-2",
+    "quit",
+    "super-info",
+    "clausulas"
+   ],
+   "liga": [
+    "clausulas-abusivas",
+    "superendividamento",
+    "cobranca-indevida"
+   ],
+   "angulos": [
+    "boleto atrasado com multa alta",
+    "quem quer antecipar parcelas do financiamento",
+    "crédito contratado sem saber o custo total"
+   ],
+   "chaves": [
+    "multa",
+    "juros",
+    "quitacao",
+    "financiamento"
+   ]
+  },
+  {
+   "id": "cobranca-indevida",
+   "papel": "apoio",
+   "busca": "cobrança indevida devolução em dobro",
+   "titulo": "Cobrança indevida: quando o consumidor tem direito à devolução em dobro",
+   "perguntas": [
+    "Quando cabe a devolução em dobro?",
+    "Vale para cobrança que eu não paguei?",
+    "A empresa pode me cobrar no trabalho ou expor a dívida?",
+    "Onde posso entrar com a ação?"
+   ],
+   "fatos": [
+    "cobr-dobro",
+    "cobr-vex",
+    "onus",
+    "foro"
+   ],
+   "liga": [
+    "nome-negativado",
+    "juros-multa-e-quitacao",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "serviço cancelado que continuou sendo cobrado",
+    "desconto em conta de algo que a pessoa não contratou",
+    "ligações de cobrança insistentes e constrangedoras"
+   ],
+   "chaves": [
+    "cobranca",
+    "indevid",
+    "dobro"
+   ]
+  },
+  {
+   "id": "nome-negativado",
+   "papel": "apoio",
+   "busca": "nome negativado indevidamente",
+   "titulo": "Nome negativado: por quanto tempo o registro pode ficar e como corrigir o erro",
+   "perguntas": [
+    "Por quanto tempo o nome pode ficar negativado?",
+    "Tenho de ser avisado antes?",
+    "Como corrigir um dado errado?",
+    "Quem tem de provar a dívida?"
+   ],
+   "fatos": [
+    "cad-5",
+    "cad-aviso",
+    "cad-corr",
+    "cobr-vex",
+    "foro",
+    "onus"
+   ],
+   "liga": [
+    "cobranca-indevida",
+    "superendividamento",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "negativação por dívida que a pessoa não reconhece",
+    "dívida paga e nome ainda no cadastro",
+    "registro antigo que continua aparecendo"
+   ],
+   "chaves": [
+    "negativ",
+    "serasa",
+    "spc",
+    "nome sujo"
+   ]
+  },
+  {
+   "id": "acidente-de-consumo",
+   "papel": "apoio",
+   "busca": "acidente de consumo indenização",
+   "titulo": "Acidente de consumo: quem responde quando o produto ou o serviço causa dano",
+   "perguntas": [
+    "Quem responde pelo dano?",
+    "Preciso provar a culpa da empresa?",
+    "Qual é o prazo para pedir indenização?",
+    "O que é recall?"
+   ],
+   "fatos": [
+    "fato-prod",
+    "fato-serv",
+    "presc-5",
+    "recall",
+    "onus"
+   ],
+   "liga": [
+    "produto-com-defeito",
+    "servico-mal-feito",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "produto que causou ferimento ou dano à casa",
+    "serviço mal executado que gerou prejuízo maior",
+    "produto convocado para recall"
+   ],
+   "chaves": [
+    "acidente",
+    "dano",
+    "indeniza",
+    "recall"
+   ]
+  },
+  {
+   "id": "servico-mal-feito",
+   "papel": "apoio",
+   "busca": "serviço mal feito direitos",
+   "titulo": "Serviço mal feito: refazer, devolver o dinheiro ou abater o preço",
+   "perguntas": [
+    "O que posso exigir do prestador?",
+    "Qual é o prazo para reclamar?",
+    "O orçamento obriga o prestador?",
+    "O profissional liberal responde como as empresas?"
+   ],
+   "fatos": [
+    "vicio-serv",
+    "orcamento",
+    "prazo-recl",
+    "fato-serv"
+   ],
+   "liga": [
+    "produto-com-defeito",
+    "praticas-abusivas",
+    "acidente-de-consumo"
+   ],
+   "angulos": [
+    "reforma ou conserto que ficou com defeito",
+    "serviço entregue diferente do combinado",
+    "prestador que cobrou além do orçamento"
+   ],
+   "chaves": [
+    "servico",
+    "prestador",
+    "reforma",
+    "conserto"
+   ]
+  },
+  {
+   "id": "superendividamento",
+   "papel": "apoio",
+   "busca": "lei do superendividamento como funciona",
+   "titulo": "Superendividamento: como funciona o plano de pagamento de até 5 anos",
+   "perguntas": [
+    "Quem a lei considera superendividado?",
+    "Que dívidas entram?",
+    "Como é a audiência com os credores?",
+    "E se um credor não aceitar o acordo?"
+   ],
+   "fatos": [
+    "super-def",
+    "super-plano",
+    "super-comp",
+    "super-info",
+    "super-assedio",
+    "super-dever"
+   ],
+   "liga": [
+    "juros-multa-e-quitacao",
+    "nome-negativado",
+    "guia-consumidor"
+   ],
+   "angulos": [
+    "quem não consegue mais pagar as contas básicas por causa das parcelas",
+    "aposentado que recebeu oferta insistente de crédito",
+    "quem quer reunir todos os credores num plano só"
+   ],
+   "chaves": [
+    "superendivid",
+    "divida",
+    "renegocia"
+   ]
+  }
+ ]
+}

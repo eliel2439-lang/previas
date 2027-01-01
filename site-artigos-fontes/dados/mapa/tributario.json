@@ -1,0 +1,519 @@
+{
+ "area": "tributario",
+ "nome": "Direito Tributário",
+ "casa": [
+  "tribut",
+  "fiscal",
+  "imposto"
+ ],
+ "artigos": [
+  {
+   "id": "guia-tributario",
+   "papel": "principal",
+   "busca": "dívida com o fisco o que fazer",
+   "titulo": "Dívida com o Fisco: prazos, defesas e o que a lei garante a quem deve tributo",
+   "perguntas": [
+    "Em quanto tempo uma dívida tributária prescreve?",
+    "O que suspende a cobrança?",
+    "Como funciona a execução fiscal?",
+    "Posso pedir de volta o que paguei a mais?",
+    "O sócio responde pela dívida da empresa?"
+   ],
+   "fatos": [
+    "decad",
+    "presc",
+    "homolog",
+    "susp",
+    "ext",
+    "lef-5",
+    "lef-emb",
+    "lef-presun",
+    "rest",
+    "rest-5",
+    "resp-135",
+    "cnd",
+    "cpen",
+    "den-esp"
+   ],
+   "liga": [
+    "execucao-fiscal",
+    "prescricao-divida-tributaria",
+    "socio-responde",
+    "restituicao-tributo",
+    "certidao-negativa",
+    "auto-de-infracao"
+   ],
+   "angulos": [
+    "empresário que recebeu a primeira cobrança e quer entender o caminho",
+    "pessoa física com débito antigo inscrito em dívida ativa",
+    "quem precisa de certidão para fechar um negócio"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "execucao-fiscal",
+   "papel": "apoio",
+   "busca": "execução fiscal o que fazer",
+   "titulo": "Execução fiscal: os 5 dias para pagar ou garantir e os 30 dias para os embargos",
+   "perguntas": [
+    "O que acontece depois da citação?",
+    "Como garantir a execução?",
+    "Qual é o prazo dos embargos?",
+    "Dá para discutir a dívida sem garantir?"
+   ],
+   "fatos": [
+    "lef-5",
+    "lef-gar",
+    "lef-emb",
+    "lef-presun",
+    "lef-38",
+    "lef-ordem"
+   ],
+   "liga": [
+    "penhora-execucao-fiscal",
+    "prescricao-intercorrente",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "quem acabou de ser citado numa execução fiscal",
+    "empresa sem caixa para depositar o valor",
+    "quem acha que a dívida cobrada está errada"
+   ],
+   "chaves": [
+    "execucao fiscal",
+    "divida ativa"
+   ]
+  },
+  {
+   "id": "penhora-execucao-fiscal",
+   "papel": "apoio",
+   "busca": "penhora em execução fiscal",
+   "titulo": "Penhora na execução fiscal: a ordem dos bens e o risco de vender depois da inscrição",
+   "perguntas": [
+    "Qual é a ordem dos bens na penhora?",
+    "Posso oferecer seguro garantia?",
+    "Vender um bem depois da inscrição é fraude?",
+    "O crédito tributário passa na frente de quais outros?"
+   ],
+   "fatos": [
+    "lef-ordem",
+    "lef-gar",
+    "fraude",
+    "pref",
+    "lef-emb"
+   ],
+   "liga": [
+    "execucao-fiscal",
+    "socio-responde",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "conta bancária bloqueada por dívida de tributo",
+    "quem pensa em vender um imóvel tendo débito inscrito",
+    "empresa que quer trocar a penhora de dinheiro por seguro"
+   ],
+   "chaves": [
+    "penhora",
+    "bloqueio"
+   ]
+  },
+  {
+   "id": "prescricao-divida-tributaria",
+   "papel": "apoio",
+   "busca": "dívida ativa prescreve em quanto tempo",
+   "titulo": "Dívida tributária prescreve? Os prazos de 5 anos para lançar e para cobrar",
+   "perguntas": [
+    "Qual é o prazo para o Fisco lançar?",
+    "Qual é o prazo para cobrar?",
+    "O que muda nos tributos que o contribuinte mesmo declara?",
+    "O prazo pode ser interrompido?"
+   ],
+   "fatos": [
+    "decad",
+    "presc",
+    "homolog",
+    "lef-susp",
+    "ext"
+   ],
+   "liga": [
+    "prescricao-intercorrente",
+    "execucao-fiscal",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "IPTU ou outro tributo de muitos anos atrás que voltou a ser cobrado",
+    "empresa que recebeu auto de infração de período antigo",
+    "quem quer saber se ainda pode ser executado"
+   ],
+   "chaves": [
+    "prescri",
+    "decad",
+    "divida antiga"
+   ],
+   "grupo": "prescricao"
+  },
+  {
+   "id": "prescricao-intercorrente",
+   "papel": "apoio",
+   "busca": "prescrição intercorrente execução fiscal",
+   "titulo": "Prescrição intercorrente: quando a execução fiscal parada deixa de poder seguir",
+   "perguntas": [
+    "O que é prescrição intercorrente?",
+    "O que acontece quando não acham bens?",
+    "Quanto tempo o processo fica suspenso?",
+    "O juiz pode reconhecer sozinho?"
+   ],
+   "fatos": [
+    "lef-40",
+    "presc",
+    "ext",
+    "lef-susp"
+   ],
+   "liga": [
+    "prescricao-divida-tributaria",
+    "execucao-fiscal",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "execução fiscal antiga que nunca encontrou bens",
+    "processo arquivado que voltou a andar",
+    "herdeiro que descobriu execução contra o falecido"
+   ],
+   "chaves": [
+    "intercorrente",
+    "arquivad"
+   ],
+   "grupo": "prescricao"
+  },
+  {
+   "id": "socio-responde",
+   "papel": "apoio",
+   "busca": "sócio responde por dívida tributária da empresa",
+   "titulo": "Sócio responde pela dívida tributária da empresa? O que o CTN exige",
+   "perguntas": [
+    "Quando o administrador responde com os bens dele?",
+    "Ser sócio basta para responder?",
+    "Quem mais a lei chama para pagar?",
+    "O que é responsabilidade solidária?"
+   ],
+   "fatos": [
+    "resp-135",
+    "resp-134",
+    "solid",
+    "sujeito"
+   ],
+   "liga": [
+    "compra-de-empresa-com-dividas",
+    "penhora-execucao-fiscal",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "sócio que saiu da empresa e foi incluído na execução",
+    "administrador de empresa que fechou com dívidas",
+    "sócio minoritário que nunca administrou"
+   ],
+   "chaves": [
+    "socio",
+    "redirecion",
+    "administrador"
+   ]
+  },
+  {
+   "id": "compra-de-empresa-com-dividas",
+   "papel": "apoio",
+   "busca": "comprar empresa com dívida tributária",
+   "titulo": "Comprar empresa ou ponto com dívidas: quem responde pelos tributos antigos",
+   "perguntas": [
+    "Quem compra o estabelecimento herda os tributos?",
+    "O que muda se o vendedor continuar no ramo?",
+    "E quem compra só um bem?",
+    "O herdeiro responde pelos tributos do falecido?"
+   ],
+   "fatos": [
+    "suc-estab",
+    "suc-131",
+    "fraude",
+    "solid"
+   ],
+   "liga": [
+    "socio-responde",
+    "certidao-negativa",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "quem negocia a compra de um comércio em funcionamento",
+    "comprador que descobriu débitos depois de fechar o negócio",
+    "herdeiros de quem deixou tributos a pagar"
+   ],
+   "chaves": [
+    "compra de empresa",
+    "sucess",
+    "estabelecimento"
+   ]
+  },
+  {
+   "id": "denuncia-espontanea",
+   "papel": "apoio",
+   "busca": "denúncia espontânea tributária",
+   "titulo": "Denúncia espontânea: pagar antes da fiscalização e o que isso afasta",
+   "perguntas": [
+    "O que é denúncia espontânea?",
+    "O que precisa ser pago?",
+    "Até quando ela é considerada espontânea?",
+    "Vale para obrigação acessória?"
+   ],
+   "fatos": [
+    "den-esp",
+    "juros",
+    "obrig",
+    "lanc"
+   ],
+   "liga": [
+    "auto-de-infracao",
+    "guia-tributario",
+    "restituicao-tributo"
+   ],
+   "angulos": [
+    "empresa que descobriu um erro de apuração",
+    "contador que achou tributo não recolhido de anos anteriores",
+    "quem recebeu um termo de início de fiscalização"
+   ],
+   "chaves": [
+    "denuncia espontanea",
+    "regulariz"
+   ]
+  },
+  {
+   "id": "auto-de-infracao",
+   "papel": "apoio",
+   "busca": "auto de infração como se defender",
+   "titulo": "Auto de infração: como o lançamento funciona e o que suspende a cobrança",
+   "perguntas": [
+    "O que é o lançamento?",
+    "Depois de notificado, ele pode mudar?",
+    "A defesa administrativa suspende a cobrança?",
+    "Até quando o Fisco pode lançar?"
+   ],
+   "fatos": [
+    "lanc",
+    "lanc-alt",
+    "susp",
+    "homolog",
+    "decad"
+   ],
+   "liga": [
+    "denuncia-espontanea",
+    "certidao-negativa",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "empresa que recebeu um auto e tem prazo correndo",
+    "quem quer discutir o valor antes de ir à Justiça",
+    "auto lavrado sobre fatos de muitos anos atrás"
+   ],
+   "chaves": [
+    "auto de infracao",
+    "defesa",
+    "impugna"
+   ]
+  },
+  {
+   "id": "certidao-negativa",
+   "papel": "apoio",
+   "busca": "certidão positiva com efeito de negativa",
+   "titulo": "Certidão negativa e positiva com efeito de negativa: quando cada uma sai",
+   "perguntas": [
+    "Em quanto tempo a certidão tem de sair?",
+    "Quem tem débito consegue certidão?",
+    "O que suspende a exigibilidade?",
+    "Parcelamento dá direito à certidão?"
+   ],
+   "fatos": [
+    "cnd",
+    "cpen",
+    "susp",
+    "lef-gar"
+   ],
+   "liga": [
+    "auto-de-infracao",
+    "execucao-fiscal",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "empresa que precisa da certidão para licitação ou financiamento",
+    "quem parcelou a dívida e precisa comprovar regularidade",
+    "certidão negada por débito em discussão"
+   ],
+   "chaves": [
+    "certidao",
+    "cnd",
+    "regularidade"
+   ]
+  },
+  {
+   "id": "restituicao-tributo",
+   "papel": "apoio",
+   "busca": "restituição de tributo pago a mais",
+   "titulo": "Tributo pago a mais: o direito à restituição e o prazo de 5 anos",
+   "perguntas": [
+    "Quem tem direito à restituição?",
+    "Qual é o prazo para pedir?",
+    "Posso compensar em vez de receber?",
+    "Preciso ter reclamado na hora do pagamento?"
+   ],
+   "fatos": [
+    "rest",
+    "rest-5",
+    "ext",
+    "juros"
+   ],
+   "liga": [
+    "isencao-ir-doenca-grave",
+    "guia-tributario",
+    "denuncia-espontanea"
+   ],
+   "angulos": [
+    "empresa que recolheu sobre base errada",
+    "pessoa física que pagou imposto sobre verba isenta",
+    "quem descobriu o erro anos depois"
+   ],
+   "chaves": [
+    "restitui",
+    "pago a mais",
+    "indebito"
+   ]
+  },
+  {
+   "id": "simples-nacional",
+   "papel": "apoio",
+   "busca": "quem pode optar pelo simples nacional",
+   "titulo": "Simples Nacional: limites de faturamento e quem a lei deixa de fora",
+   "perguntas": [
+    "Qual é o limite de faturamento?",
+    "Que tributos entram na guia única?",
+    "Quem não pode optar?",
+    "Dívida impede a opção?"
+   ],
+   "fatos": [
+    "sn-def",
+    "sn-lim",
+    "sn-veda",
+    "sn-veda17",
+    "mei-lim"
+   ],
+   "liga": [
+    "mei-limites",
+    "certidao-negativa",
+    "guia-tributario"
+   ],
+   "angulos": [
+    "quem vai abrir empresa e escolhe o regime",
+    "empresa que cresceu e teme passar do limite",
+    "empresa excluída por débito"
+   ],
+   "chaves": [
+    "simples nacional",
+    "regime"
+   ]
+  },
+  {
+   "id": "mei-limites",
+   "papel": "apoio",
+   "busca": "limite de faturamento do MEI",
+   "titulo": "MEI: o limite de R$ 81 mil, o valor fixo mensal e o único empregado",
+   "perguntas": [
+    "Qual é o limite de faturamento do MEI?",
+    "Como o MEI paga os tributos?",
+    "O MEI pode ter empregado?",
+    "Quando passa a ser microempresa?"
+   ],
+   "fatos": [
+    "mei-lim",
+    "mei-fixo",
+    "mei-emp",
+    "sn-lim",
+    "sn-def"
+   ],
+   "liga": [
+    "simples-nacional",
+    "guia-tributario",
+    "certidao-negativa"
+   ],
+   "angulos": [
+    "autônomo que quer se formalizar",
+    "MEI que está perto de estourar o limite",
+    "MEI que precisa contratar um ajudante"
+   ],
+   "chaves": [
+    "mei",
+    "microempreendedor"
+   ]
+  },
+  {
+   "id": "isencao-ir-doenca-grave",
+   "papel": "apoio",
+   "busca": "isenção de imposto de renda por doença grave",
+   "titulo": "Isenção de imposto de renda por doença grave: quem tem direito e sobre o que vale",
+   "perguntas": [
+    "Quais doenças dão direito?",
+    "Vale para salário ou só para aposentadoria e pensão?",
+    "E se a doença veio depois da aposentadoria?",
+    "Dá para recuperar o que foi pago?"
+   ],
+   "fatos": [
+    "ir-doenca",
+    "ir-pensao",
+    "rest",
+    "rest-5"
+   ],
+   "liga": [
+    "restituicao-tributo",
+    "guia-tributario",
+    "auto-de-infracao"
+   ],
+   "angulos": [
+    "aposentado com diagnóstico recente",
+    "pensionista que não sabia da isenção",
+    "família que cuida de idoso com doença da lista"
+   ],
+   "chaves": [
+    "isencao",
+    "doenca grave",
+    "imposto de renda"
+   ]
+  },
+  {
+   "id": "imposto-taxa-contribuicao",
+   "papel": "apoio",
+   "busca": "diferença entre imposto e taxa",
+   "titulo": "Imposto, taxa e contribuição de melhoria: a diferença que muda a defesa",
+   "perguntas": [
+    "O que é tributo?",
+    "O que diferencia imposto de taxa?",
+    "Quando cabe contribuição de melhoria?",
+    "O que é obrigação acessória?"
+   ],
+   "fatos": [
+    "trib",
+    "imp",
+    "taxa",
+    "melhoria",
+    "obrig"
+   ],
+   "liga": [
+    "guia-tributario",
+    "auto-de-infracao",
+    "restituicao-tributo"
+   ],
+   "angulos": [
+    "quem recebeu uma taxa nova e desconfia da cobrança",
+    "moradores cobrados por obra na rua",
+    "empresa multada por não entregar declaração"
+   ],
+   "chaves": [
+    "taxa",
+    "contribuicao de melhoria"
+   ]
+  }
+ ]
+}

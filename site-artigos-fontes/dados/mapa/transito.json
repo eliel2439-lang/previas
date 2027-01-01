@@ -1,0 +1,552 @@
+{
+ "area": "transito",
+ "nome": "Direito de Trânsito",
+ "casa": [
+  "transit",
+  "multa",
+  "cnh",
+  "habilita"
+ ],
+ "artigos": [
+  {
+   "id": "guia-transito",
+   "papel": "principal",
+   "busca": "recebi uma multa de trânsito o que fazer",
+   "titulo": "Multa, pontos e suspensão: o caminho inteiro de uma autuação de trânsito",
+   "perguntas": [
+    "Quais são as etapas depois da autuação?",
+    "Quais são os prazos de defesa e de recurso?",
+    "Quantos pontos suspendem a CNH?",
+    "Vale a pena pagar com desconto ou recorrer?",
+    "Quando a infração vira crime?"
+   ],
+   "fatos": [
+    "notif",
+    "defesa",
+    "recurso",
+    "jari",
+    "segunda",
+    "sem-pagar",
+    "desconto",
+    "pontos",
+    "susp",
+    "cass",
+    "adv",
+    "indic",
+    "proc",
+    "crime-alcool"
+   ],
+   "liga": [
+    "recurso-de-multa",
+    "suspensao-da-cnh-por-pontos",
+    "lei-seca",
+    "indicacao-de-condutor",
+    "desconto-na-multa",
+    "cassacao-da-cnh"
+   ],
+   "angulos": [
+    "motorista que recebeu a primeira notificação",
+    "motorista profissional perto do limite de pontos",
+    "quem foi parado em blitz"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "recurso-de-multa",
+   "papel": "apoio",
+   "busca": "como recorrer de multa de trânsito",
+   "titulo": "Recurso de multa: defesa prévia, JARI e segunda instância, com os prazos",
+   "perguntas": [
+    "Quais são as três fases de defesa?",
+    "Qual é o prazo de cada uma?",
+    "Preciso pagar para recorrer?",
+    "A multa fica suspensa durante o recurso?"
+   ],
+   "fatos": [
+    "defesa",
+    "recurso",
+    "jari",
+    "segunda",
+    "sem-pagar",
+    "auto",
+    "notif"
+   ],
+   "liga": [
+    "notificacao-fora-do-prazo",
+    "desconto-na-multa",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem acha que a autuação está errada",
+    "quem perdeu a defesa prévia e quer saber o que resta",
+    "frota de empresa com muitas notificações"
+   ],
+   "chaves": [
+    "recurso",
+    "defesa",
+    "jari"
+   ]
+  },
+  {
+   "id": "notificacao-fora-do-prazo",
+   "papel": "apoio",
+   "busca": "multa notificação fora do prazo de 30 dias",
+   "titulo": "Notificação fora do prazo de 30 dias: quando o auto é arquivado",
+   "perguntas": [
+    "Qual é o prazo para expedir a notificação?",
+    "O que acontece se passar?",
+    "O que o auto precisa conter?",
+    "Como alegar isso na defesa?"
+   ],
+   "fatos": [
+    "notif",
+    "auto",
+    "defesa",
+    "recurso"
+   ],
+   "liga": [
+    "recurso-de-multa",
+    "guia-transito"
+   ],
+   "angulos": [
+    "multa antiga que só chegou agora",
+    "quem mudou de endereço e não recebeu nada",
+    "auto com dados errados do veículo"
+   ],
+   "chaves": [
+    "notificacao",
+    "prazo",
+    "nulidade"
+   ]
+  },
+  {
+   "id": "indicacao-de-condutor",
+   "papel": "apoio",
+   "busca": "indicar condutor multa prazo",
+   "titulo": "Indicação de condutor: os 30 dias para dizer quem dirigia",
+   "perguntas": [
+    "Quando posso indicar outro condutor?",
+    "Qual é o prazo?",
+    "Para quem vão os pontos?",
+    "E se eu perder o prazo?"
+   ],
+   "fatos": [
+    "indic",
+    "pontos",
+    "susp",
+    "defesa"
+   ],
+   "liga": [
+    "suspensao-da-cnh-por-pontos",
+    "recurso-de-multa",
+    "guia-transito"
+   ],
+   "angulos": [
+    "carro da família usado por várias pessoas",
+    "veículo vendido e ainda não transferido",
+    "empresa com vários motoristas"
+   ],
+   "chaves": [
+    "indicacao de condutor",
+    "real infrator"
+   ]
+  },
+  {
+   "id": "suspensao-da-cnh-por-pontos",
+   "papel": "apoio",
+   "busca": "quantos pontos para suspender a CNH",
+   "titulo": "Suspensão da CNH por pontos: os limites de 20, 30 e 40",
+   "perguntas": [
+    "Com quantos pontos a CNH é suspensa?",
+    "Quanto tempo dura a suspensão?",
+    "Como os pontos são contados?",
+    "O que fazer para reaver a CNH?"
+   ],
+   "fatos": [
+    "susp",
+    "pontos",
+    "susp-recic",
+    "proc",
+    "jari"
+   ],
+   "liga": [
+    "cassacao-da-cnh",
+    "processo-de-suspensao",
+    "guia-transito"
+   ],
+   "angulos": [
+    "motorista de aplicativo com muitos pontos",
+    "quem recebeu a notificação de processo de suspensão",
+    "quem quer saber quanto falta para o limite"
+   ],
+   "chaves": [
+    "pontos",
+    "suspens",
+    "pontuacao"
+   ]
+  },
+  {
+   "id": "processo-de-suspensao",
+   "papel": "apoio",
+   "busca": "defesa no processo de suspensão da CNH",
+   "titulo": "Processo de suspensão da CNH: a defesa antes de entregar a habilitação",
+   "perguntas": [
+    "A suspensão é automática?",
+    "Como me defender?",
+    "Posso dirigir enquanto recorro?",
+    "O que acontece se dirigir suspenso?"
+   ],
+   "fatos": [
+    "proc",
+    "susp",
+    "jari",
+    "susp-recic",
+    "cnh-susp",
+    "cass"
+   ],
+   "liga": [
+    "suspensao-da-cnh-por-pontos",
+    "cassacao-da-cnh",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem depende da CNH para trabalhar",
+    "quem recebeu a penalidade sem ter sido ouvido",
+    "quem já entregou a CNH e quer entender os prazos"
+   ],
+   "chaves": [
+    "processo administrativo",
+    "suspensao"
+   ],
+   "grupo": "suspensao"
+  },
+  {
+   "id": "cassacao-da-cnh",
+   "papel": "apoio",
+   "busca": "cassação da CNH quando acontece",
+   "titulo": "Cassação da CNH: quando acontece e os 2 anos para a reabilitação",
+   "perguntas": [
+    "Qual é a diferença entre suspensão e cassação?",
+    "O que leva à cassação?",
+    "Depois de quanto tempo posso tirar outra?",
+    "Dirigir suspenso gera cassação?"
+   ],
+   "fatos": [
+    "cass",
+    "cnh-susp",
+    "proc",
+    "susp"
+   ],
+   "liga": [
+    "suspensao-da-cnh-por-pontos",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem foi flagrado dirigindo no período de suspensão",
+    "quem recebeu a notificação de cassação",
+    "quem quer voltar a dirigir depois da cassação"
+   ],
+   "chaves": [
+    "cassa"
+   ]
+  },
+  {
+   "id": "lei-seca",
+   "papel": "apoio",
+   "busca": "multa lei seca valor e suspensão",
+   "titulo": "Lei Seca: a multa multiplicada por 10, os 12 meses de suspensão e quando vira crime",
+   "perguntas": [
+    "Qual é a penalidade administrativa?",
+    "Quando dirigir alcoolizado é crime?",
+    "O que acontece na reincidência?",
+    "O veículo fica retido?"
+   ],
+   "fatos": [
+    "alcool",
+    "crime-alcool",
+    "teste",
+    "recusa",
+    "valores"
+   ],
+   "liga": [
+    "recusa-ao-bafometro",
+    "crimes-de-transito",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem foi autuado em blitz",
+    "quem se envolveu em acidente depois de beber",
+    "motorista profissional autuado"
+   ],
+   "chaves": [
+    "lei seca",
+    "alcool",
+    "embriaguez",
+    "bafometro"
+   ]
+  },
+  {
+   "id": "recusa-ao-bafometro",
+   "papel": "apoio",
+   "busca": "recusar bafômetro o que acontece",
+   "titulo": "Recusar o bafômetro: as penalidades e o que muda em relação ao crime",
+   "perguntas": [
+    "Posso recusar o teste?",
+    "Qual é a penalidade da recusa?",
+    "A recusa evita o processo criminal?",
+    "Cabe recurso?"
+   ],
+   "fatos": [
+    "recusa",
+    "teste",
+    "alcool",
+    "crime-alcool",
+    "defesa"
+   ],
+   "liga": [
+    "lei-seca",
+    "recurso-de-multa",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem recusou o teste e recebeu a autuação",
+    "quem quer saber o que fazer numa blitz",
+    "quem não tinha bebido e recusou por medo"
+   ],
+   "chaves": [
+    "recusa",
+    "bafometro"
+   ],
+   "grupo": "leiseca"
+  },
+  {
+   "id": "excesso-de-velocidade",
+   "papel": "apoio",
+   "busca": "multa por excesso de velocidade acima de 50%",
+   "titulo": "Excesso de velocidade: as três faixas e quando suspende a CNH",
+   "perguntas": [
+    "Como a infração é classificada?",
+    "Quantos pontos cada faixa gera?",
+    "Quando há suspensão direta?",
+    "Dá para converter em advertência?"
+   ],
+   "fatos": [
+    "vel",
+    "pontos",
+    "valores",
+    "adv",
+    "susp"
+   ],
+   "liga": [
+    "suspensao-da-cnh-por-pontos",
+    "advertencia-por-escrito",
+    "guia-transito"
+   ],
+   "angulos": [
+    "radar em trecho com limite reduzido",
+    "quem passou muito acima do limite em rodovia",
+    "várias multas do mesmo radar"
+   ],
+   "chaves": [
+    "velocidade",
+    "radar"
+   ]
+  },
+  {
+   "id": "dirigir-sem-cnh",
+   "papel": "apoio",
+   "busca": "dirigir sem habilitação multa",
+   "titulo": "Dirigir sem habilitação ou com a CNH suspensa: as penalidades",
+   "perguntas": [
+    "Qual é a multa para quem não tem CNH?",
+    "E para quem está com a CNH suspensa?",
+    "O veículo é retido?",
+    "Quem está na permissão pode perder o direito?"
+   ],
+   "fatos": [
+    "sem-cnh",
+    "cnh-susp",
+    "cass",
+    "ppd",
+    "valores"
+   ],
+   "liga": [
+    "cassacao-da-cnh",
+    "cnh-provisoria",
+    "guia-transito"
+   ],
+   "angulos": [
+    "dono do veículo que emprestou a quem não era habilitado",
+    "quem dirigiu no período de suspensão",
+    "jovem em processo de habilitação"
+   ],
+   "chaves": [
+    "sem habilitacao",
+    "sem cnh",
+    "inabilitado"
+   ]
+  },
+  {
+   "id": "cnh-provisoria",
+   "papel": "apoio",
+   "busca": "multa na CNH provisória perde a carteira",
+   "titulo": "Permissão para dirigir: o que faz o motorista novo perder a CNH",
+   "perguntas": [
+    "Quanto dura a permissão?",
+    "Que infração impede a CNH definitiva?",
+    "O que acontece se perder?",
+    "Dá para recorrer da multa?"
+   ],
+   "fatos": [
+    "ppd",
+    "pontos",
+    "defesa",
+    "recurso",
+    "adv"
+   ],
+   "liga": [
+    "recurso-de-multa",
+    "advertencia-por-escrito",
+    "guia-transito"
+   ],
+   "angulos": [
+    "recém-habilitado que levou multa grave",
+    "pais de motorista novo",
+    "quem está a poucos meses da definitiva"
+   ],
+   "chaves": [
+    "provisoria",
+    "permissao",
+    "ppd"
+   ]
+  },
+  {
+   "id": "advertencia-por-escrito",
+   "papel": "apoio",
+   "busca": "converter multa em advertência",
+   "titulo": "Advertência por escrito: quando a multa leve ou média não é cobrada",
+   "perguntas": [
+    "Em que casos vale a advertência?",
+    "Qual é o requisito?",
+    "Os pontos são lançados?",
+    "Como pedir?"
+   ],
+   "fatos": [
+    "adv",
+    "pen",
+    "pontos",
+    "defesa"
+   ],
+   "liga": [
+    "desconto-na-multa",
+    "recurso-de-multa",
+    "guia-transito"
+   ],
+   "angulos": [
+    "motorista sem multa no último ano",
+    "primeira infração em muito tempo",
+    "quem quer evitar o pagamento de infração leve"
+   ],
+   "chaves": [
+    "advertencia"
+   ]
+  },
+  {
+   "id": "desconto-na-multa",
+   "papel": "apoio",
+   "busca": "desconto de 40% na multa de trânsito",
+   "titulo": "Pagar a multa com desconto: 20% até o vencimento ou 40% pelo sistema eletrônico",
+   "perguntas": [
+    "Qual é o desconto normal?",
+    "Como chegar aos 40%?",
+    "Quem paga com desconto pode recorrer?",
+    "Se eu ganhar o recurso, recebo de volta?"
+   ],
+   "fatos": [
+    "desconto",
+    "sem-pagar",
+    "valores",
+    "recurso"
+   ],
+   "liga": [
+    "recurso-de-multa",
+    "advertencia-por-escrito",
+    "guia-transito"
+   ],
+   "angulos": [
+    "quem está em dúvida entre pagar e recorrer",
+    "quem recebeu várias multas de uma vez",
+    "quem usa o aplicativo da carteira digital"
+   ],
+   "chaves": [
+    "desconto",
+    "sne",
+    "pagar multa"
+   ]
+  },
+  {
+   "id": "celular-ao-volante",
+   "papel": "apoio",
+   "busca": "multa por usar celular dirigindo",
+   "titulo": "Celular ao volante: quando é infração média e quando é gravíssima",
+   "perguntas": [
+    "Qual é a infração?",
+    "Segurar o aparelho muda a penalidade?",
+    "Quantos pontos gera?",
+    "Qual é o valor?"
+   ],
+   "fatos": [
+    "celular",
+    "pontos",
+    "valores",
+    "adv"
+   ],
+   "liga": [
+    "suspensao-da-cnh-por-pontos",
+    "guia-transito"
+   ],
+   "angulos": [
+    "motorista de aplicativo que usa o celular no suporte",
+    "autuação por câmera",
+    "quem foi multado parado no semáforo"
+   ],
+   "chaves": [
+    "celular"
+   ]
+  },
+  {
+   "id": "crimes-de-transito",
+   "papel": "apoio",
+   "busca": "crimes de trânsito penas",
+   "titulo": "Quando o acidente vira processo criminal: os crimes de trânsito e as penas",
+   "perguntas": [
+    "Quais são os principais crimes de trânsito?",
+    "Qual é a pena do homicídio culposo?",
+    "O álcool muda a pena?",
+    "A CNH é suspensa pelo juiz?"
+   ],
+   "fatos": [
+    "crime-hom",
+    "crime-lesao",
+    "crime-alcool",
+    "crime-racha",
+    "racha"
+   ],
+   "liga": [
+    "lei-seca",
+    "guia-transito",
+    "cassacao-da-cnh"
+   ],
+   "angulos": [
+    "quem se envolveu em acidente com vítima",
+    "família de vítima de acidente",
+    "quem foi chamado à delegacia depois de uma colisão"
+   ],
+   "chaves": [
+    "crime de transito",
+    "acidente",
+    "homicidio culposo"
+   ]
+  }
+ ]
+}

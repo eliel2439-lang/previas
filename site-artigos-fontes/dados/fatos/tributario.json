@@ -1,0 +1,607 @@
+{
+ "area": "tributario",
+ "nome": "Direito Tributário",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 no Código Tributário Nacional compilado, na Lei de Execuções Fiscais (6.830/1980), na Lei Complementar 123/2006 e na Lei 7.713/1988, no site do Planalto. O texto é paráfrase fiel do resumo da página. Regra de estado ou município (ICMS, ISS, IPTU, ITCMD, parcelamentos locais) não entra.",
+ "fatos": [
+  {
+   "id": "trib",
+   "t": "Tributo é a prestação em dinheiro, obrigatória, que não é punição por ato ilícito, criada por lei e cobrada por atividade administrativa vinculada.",
+   "lei": "CTN, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "imp",
+   "t": "Imposto é o tributo cuja cobrança não depende de nenhuma atividade específica do Estado em favor de quem paga.",
+   "lei": "CTN, art. 16",
+   "arts": [
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "taxa",
+   "t": "A taxa é cobrada pelo exercício do poder de polícia ou pelo uso, efetivo ou potencial, de serviço público específico e divisível, e não pode ter a mesma base de cálculo de imposto.",
+   "lei": "CTN, art. 77",
+   "arts": [
+    "77"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "melhoria",
+   "t": "A contribuição de melhoria custeia obra pública que valoriza imóveis; o total cobrado não passa do custo da obra e cada dono paga no máximo o quanto o seu imóvel valorizou.",
+   "lei": "CTN, art. 81",
+   "arts": [
+    "81"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "obrig",
+   "t": "A obrigação tributária é principal (pagar tributo ou multa) ou acessória (declarar, emitir nota, guardar livros); descumprir a acessória gera multa.",
+   "lei": "CTN, art. 113",
+   "arts": [
+    "113"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sujeito",
+   "t": "Quem deve pagar é o contribuinte, que tem relação pessoal e direta com o fato gerador, ou o responsável, quando a lei expressamente manda.",
+   "lei": "CTN, art. 121",
+   "arts": [
+    "121"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "solid",
+   "t": "Respondem solidariamente as pessoas com interesse comum no fato gerador e as que a lei indicar, sem benefício de ordem.",
+   "lei": "CTN, art. 124",
+   "arts": [
+    "124"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "suc-131",
+   "t": "Respondem pessoalmente pelos tributos: quem adquire o bem, pelos tributos desse bem; o sucessor e o cônjuge meeiro, até o limite do que receberam; e o espólio, pelos tributos devidos até a abertura da sucessão.",
+   "lei": "CTN, art. 131",
+   "arts": [
+    "131"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "suc-estab",
+   "t": "Quem compra um estabelecimento e continua a mesma atividade responde pelos tributos anteriores: integralmente, se o vendedor deixar a atividade; de forma subsidiária, se o vendedor continuar ou iniciar nova atividade em até 6 meses.",
+   "lei": "CTN, art. 133",
+   "arts": [
+    "133"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resp-134",
+   "t": "Quando o contribuinte não consegue pagar, respondem com ele, nos atos em que intervieram, pais, tutores, administradores de bens de terceiros, inventariante e sócios na liquidação de sociedade de pessoas, entre outros.",
+   "lei": "CTN, art. 134",
+   "arts": [
+    "134"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "resp-135",
+   "t": "Diretores, gerentes e representantes de empresa respondem pessoalmente pelos tributos que resultam de atos praticados com excesso de poderes ou com infração de lei, contrato social ou estatuto.",
+   "lei": "CTN, art. 135",
+   "arts": [
+    "135"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "den-esp",
+   "t": "A denúncia espontânea afasta a responsabilidade pela infração quando vem com o pagamento do tributo e dos juros; não é espontânea a que chega depois de iniciada a fiscalização ou qualquer procedimento sobre o assunto.",
+   "lei": "CTN, art. 138",
+   "arts": [
+    "138"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lanc",
+   "t": "O lançamento é ato privativo da autoridade administrativa: apura o fato gerador, calcula o valor, identifica quem deve e, se for o caso, propõe a penalidade.",
+   "lei": "CTN, art. 142",
+   "arts": [
+    "142"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lanc-alt",
+   "t": "Depois de notificado ao contribuinte, o lançamento só pode ser alterado por impugnação dele, por recurso de ofício ou por iniciativa da autoridade nos casos que a lei lista.",
+   "lei": "CTN, art. 145",
+   "arts": [
+    "145"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "homolog",
+   "t": "Nos tributos que o próprio contribuinte apura e paga, o Fisco tem 5 anos, contados do fato gerador, para conferir; passado o prazo em silêncio, o pagamento fica homologado, salvo dolo, fraude ou simulação.",
+   "lei": "CTN, art. 150, § 4º",
+   "arts": [
+    "150"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "susp",
+   "t": "Suspendem a cobrança do crédito tributário, entre outros: a moratória, o depósito do valor integral, a impugnação e o recurso administrativo, a liminar em mandado de segurança ou em outra ação e o parcelamento.",
+   "lei": "CTN, art. 151",
+   "arts": [
+    "151"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ext",
+   "t": "O crédito tributário se extingue, entre outras formas, pelo pagamento, pela compensação, pela transação, pela remissão, pela prescrição e pela decadência.",
+   "lei": "CTN, art. 156",
+   "arts": [
+    "156"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "juros",
+   "t": "O tributo não pago no vencimento é acrescido de juros de mora de 1% ao mês, se a lei não fixar outra taxa.",
+   "lei": "CTN, art. 161",
+   "arts": [
+    "161"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1%"
+   ],
+   "obs": "Na prática, a lei de cada ente costuma fixar outra taxa (nos tributos federais, a Selic). Não afirmar a taxa de um caso sem ver a lei do ente.",
+   "status": "ok"
+  },
+  {
+   "id": "rest",
+   "t": "Quem pagou tributo indevido ou maior que o devido tem direito à restituição, sem precisar de protesto prévio.",
+   "lei": "CTN, art. 165",
+   "arts": [
+    "165"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "rest-5",
+   "t": "O prazo para pedir a restituição é de 5 anos.",
+   "lei": "CTN, art. 168",
+   "arts": [
+    "168"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "decad",
+   "t": "A Fazenda tem 5 anos para constituir o crédito pelo lançamento, contados do primeiro dia do exercício seguinte àquele em que poderia ter lançado.",
+   "lei": "CTN, art. 173",
+   "arts": [
+    "173"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "presc",
+   "t": "A ação de cobrança do crédito tributário prescreve em 5 anos, contados da constituição definitiva; o prazo pode ser interrompido nas hipóteses da lei e, interrompido, recomeça.",
+   "lei": "CTN, art. 174",
+   "arts": [
+    "174"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fraude",
+   "t": "Presume-se fraudulenta a venda de bens por devedor com débito inscrito em dívida ativa, salvo se ele reservou bens suficientes para pagar a dívida.",
+   "lei": "CTN, art. 185",
+   "arts": [
+    "185"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pref",
+   "t": "O crédito tributário tem preferência sobre os demais, exceto os créditos trabalhistas e os de acidente de trabalho.",
+   "lei": "CTN, art. 186",
+   "arts": [
+    "186"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cnd",
+   "t": "A certidão negativa deve ser fornecida em até 10 dias do pedido.",
+   "lei": "CTN, art. 205",
+   "arts": [
+    "205"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cpen",
+   "t": "Tem o mesmo efeito da certidão negativa a certidão que aponta créditos ainda não vencidos, em execução com penhora ou com a exigibilidade suspensa.",
+   "lei": "CTN, art. 206",
+   "arts": [
+    "206"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-susp",
+   "t": "A inscrição em dívida ativa suspende a prescrição por 180 dias ou até a distribuição da execução fiscal, se esta vier antes.",
+   "lei": "Lei 6.830/1980, art. 2º, § 3º",
+   "arts": [
+    "2"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "180 dias"
+   ],
+   "obs": "Para dívida tributária, os tribunais discutem o alcance dessa suspensão. Não usar para calcular prazo de caso concreto.",
+   "status": "ok"
+  },
+  {
+   "id": "lef-presun",
+   "t": "A dívida ativa regularmente inscrita presume-se certa e líquida, mas essa presunção pode ser derrubada por prova inequívoca do executado.",
+   "lei": "Lei 6.830/1980, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-5",
+   "t": "Na execução fiscal, o executado é citado para pagar a dívida ou garantir a execução em 5 dias.",
+   "lei": "Lei 6.830/1980, art. 8º",
+   "arts": [
+    "8"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-gar",
+   "t": "A execução fiscal pode ser garantida por depósito em dinheiro, fiança bancária ou seguro garantia, ou pela indicação de bens à penhora.",
+   "lei": "Lei 6.830/1980, art. 9º",
+   "arts": [
+    "9"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-ordem",
+   "t": "A penhora na execução fiscal segue esta ordem: dinheiro; títulos da dívida pública e títulos de crédito com cotação em bolsa; pedras e metais preciosos; imóveis; navios e aeronaves; veículos; móveis; direitos e ações.",
+   "lei": "Lei 6.830/1980, art. 11",
+   "arts": [
+    "11"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-emb",
+   "t": "O executado pode apresentar embargos em 30 dias, contados do depósito, da juntada da prova da fiança ou do seguro ou da intimação da penhora; os embargos não são admitidos antes de garantida a execução.",
+   "lei": "Lei 6.830/1980, art. 16",
+   "arts": [
+    "16"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-38",
+   "t": "Fora da execução, a dívida ativa pode ser discutida por mandado de segurança, ação de repetição do indébito ou ação anulatória.",
+   "lei": "Lei 6.830/1980, art. 38",
+   "arts": [
+    "38"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "lef-40",
+   "t": "Quando o devedor ou bens penhoráveis não são encontrados, o juiz suspende a execução; depois de 1 ano, o processo é arquivado, e a prescrição intercorrente pode ser reconhecida pelo juiz, ouvida a Fazenda.",
+   "lei": "Lei 6.830/1980, art. 40",
+   "arts": [
+    "40"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sn-def",
+   "t": "O Simples Nacional é um regime unificado de arrecadação para microempresas e empresas de pequeno porte e reúne numa guia IRPJ, IPI, CSLL, Cofins, PIS/Pasep, contribuição patronal, ICMS e ISS.",
+   "lei": "LC 123/2006, arts. 12 e 13",
+   "arts": [
+    "12",
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sn-lim",
+   "t": "É microempresa quem tem receita bruta anual de até R$ 360.000,00 e empresa de pequeno porte quem fatura acima disso até R$ 4.800.000,00.",
+   "lei": "LC 123/2006, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "R$ 360.000,00",
+    "R$ 4.800.000,00"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sn-veda",
+   "t": "Não pode ter o tratamento de micro ou pequena empresa, entre outras, a pessoa jurídica que tenha outra pessoa jurídica como sócia, a filial de empresa estrangeira, a sociedade por ações e a instituição financeira.",
+   "lei": "LC 123/2006, art. 3º, § 4º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sn-veda17",
+   "t": "Não pode optar pelo Simples Nacional, entre outros casos, a empresa com sócio domiciliado no exterior, a que tem débito exigível com o INSS ou com as Fazendas, a de factoring e a que faz locação de mão de obra.",
+   "lei": "LC 123/2006, art. 17",
+   "arts": [
+    "17"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mei-lim",
+   "t": "É MEI o empresário individual optante do Simples com receita bruta de até R$ 81.000,00 no ano anterior.",
+   "lei": "LC 123/2006, art. 18-A, § 1º",
+   "arts": [
+    "18-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "R$ 81.000,00"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mei-fixo",
+   "t": "O MEI recolhe os tributos do Simples em valores fixos mensais, que não dependem do faturamento do mês.",
+   "lei": "LC 123/2006, art. 18-A",
+   "arts": [
+    "18-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "mei-emp",
+   "t": "O MEI pode ter um único empregado, que receba um salário mínimo ou o piso da categoria.",
+   "lei": "LC 123/2006, art. 18-C",
+   "arts": [
+    "18-C"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ir-doenca",
+   "t": "São isentos de imposto de renda os proventos de aposentadoria ou reforma de quem tem, entre outras, neoplasia maligna, cardiopatia grave, doença de Parkinson, esclerose múltipla, cegueira, nefropatia grave, hepatopatia grave, paralisia irreversível e incapacitante, alienação mental, hanseníase, tuberculose ativa ou AIDS, com base em conclusão da medicina especializada, mesmo que a doença tenha surgido depois da aposentadoria.",
+   "lei": "Lei 7.713/1988, art. 6º, XIV",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7713compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ir-pensao",
+   "t": "A isenção por doença grave alcança também a pensão recebida por quem tem uma dessas doenças, ainda que contraída depois da concessão.",
+   "lei": "Lei 7.713/1988, art. 6º, XXI",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7713compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-transacao",
+   "assunto": "Transação tributária federal e parcelamentos (Lei 13.988/2020 e leis de cada ente)",
+   "porque": "Não lida na fonte; parcelamento depende da lei de cada ente."
+  },
+  {
+   "id": "p-174",
+   "assunto": "Causas exatas de interrupção da prescrição (art. 174, parágrafo único, depois da LC 236/2026)",
+   "porque": "A página resumiu que a lista foi ampliada, sem os incisos."
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "area": "transito",
+ "nome": "Direito de Trânsito",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 no Código de Trânsito Brasileiro compilado (Lei 9.503/1997), no site do Planalto. O texto é paráfrase fiel do resumo da página. Prazos e formulários de cada Detran e resoluções do Contran não entram.",
+ "fatos": [
+  {
+   "id": "ppd",
+   "t": "A CNH definitiva é emitida ao fim de 1 ano de permissão para dirigir, desde que o condutor não tenha cometido infração grave ou gravíssima nesse período; quem não cumpre a condição recomeça o processo de habilitação.",
+   "lei": "CTB, art. 148",
+   "arts": [
+    "148"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sem-cnh",
+   "t": "Dirigir sem possuir habilitação é infração gravíssima, com multa multiplicada por 3 vezes e retenção do veículo até aparecer condutor habilitado.",
+   "lei": "CTB, art. 162, I",
+   "arts": [
+    "162"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cnh-susp",
+   "t": "Dirigir com a habilitação cassada ou suspensa é infração gravíssima, com multa multiplicada por 3 vezes, recolhimento do documento e retenção do veículo.",
+   "lei": "CTB, art. 162, II",
+   "arts": [
+    "162"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alcool",
+   "t": "Dirigir sob a influência de álcool é infração gravíssima, com multa multiplicada por 10 vezes e suspensão do direito de dirigir por 12 meses, além do recolhimento da habilitação e da retenção do veículo; a multa dobra se houver reincidência em 12 meses.",
+   "lei": "CTB, art. 165",
+   "arts": [
+    "165"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 vezes",
+    "12 meses",
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "recusa",
+   "t": "Recusar o teste do bafômetro ou outro exame é infração gravíssima, com as mesmas penalidades de quem dirige sob a influência de álcool: multa multiplicada por 10 vezes e suspensão por 12 meses.",
+   "lei": "CTB, art. 165-A",
+   "arts": [
+    "165-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 vezes",
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "teste",
+   "t": "O condutor envolvido em sinistro ou parado em fiscalização pode ser submetido a teste de álcool ou de outra substância; a recusa leva às penalidades do art. 165-A.",
+   "lei": "CTB, art. 277",
+   "arts": [
+    "277"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "racha",
+   "t": "Disputar corrida e fazer manobra perigosa ou exibição em via pública são infrações gravíssimas, com multa multiplicada por 10 vezes, suspensão do direito de dirigir e apreensão do veículo; a multa dobra na reincidência.",
+   "lei": "CTB, arts. 173 e 175",
+   "arts": [
+    "173",
+    "175"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "vel",
+   "t": "O excesso de velocidade é infração média quando fica até 20% acima do limite, grave quando fica entre 20% e 50% e gravíssima quando passa de 50%, caso em que a multa é multiplicada por 3 vezes e há suspensão do direito de dirigir.",
+   "lei": "CTB, art. 218",
+   "arts": [
+    "218"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "20%",
+    "20%",
+    "50%",
+    "50%",
+    "3 vezes"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "celular",
+   "t": "Dirigir usando fones ou telefone celular é infração média; segurar ou manusear o aparelho ao volante é infração gravíssima.",
+   "lei": "CTB, art. 252",
+   "arts": [
+    "252"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pen",
+   "t": "As penalidades de trânsito são a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da habilitação e o curso de reciclagem.",
+   "lei": "CTB, art. 256",
+   "arts": [
+    "256"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "indic",
+   "t": "Quando o infrator não é identificado na hora, o proprietário ou o principal condutor tem 30 dias, contados da notificação, para indicar quem dirigia.",
+   "lei": "CTB, art. 257, § 7º",
+   "arts": [
+    "257"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "valores",
+   "t": "As multas valem R$ 293,47 na infração gravíssima, R$ 195,23 na grave, R$ 130,16 na média e R$ 88,38 na leve.",
+   "lei": "CTB, art. 258",
+   "arts": [
+    "258"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "R$ 293,47",
+    "R$ 195,23",
+    "R$ 130,16",
+    "R$ 88,38"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pontos",
+   "t": "Cada infração gera pontos no prontuário: 7 pontos a gravíssima, 5 pontos a grave, 4 pontos a média e 3 pontos a leve.",
+   "lei": "CTB, art. 259",
+   "arts": [
+    "259"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "7 pontos",
+    "5 pontos",
+    "4 pontos",
+    "3 pontos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "susp",
+   "t": "A suspensão do direito de dirigir ocorre quando o condutor soma, em 12 meses, 20 pontos com duas ou mais infrações gravíssimas, 30 pontos com uma gravíssima ou 40 pontos sem nenhuma gravíssima; a suspensão dura de 6 meses a 1 ano e, na reincidência, de 8 meses a 2 anos.",
+   "lei": "CTB, art. 261",
+   "arts": [
+    "261"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses",
+    "20 pontos",
+    "30 pontos",
+    "40 pontos",
+    "6 meses",
+    "1 ano",
+    "8 meses",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "susp-recic",
+   "t": "Cumprida a suspensão e feito o curso de reciclagem, a habilitação é devolvida e os pontos são eliminados; dirigir depois de notificado da suspensão é nova infração.",
+   "lei": "CTB, art. 261, §§ 2º a 5º",
+   "arts": [
+    "261"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cass",
+   "t": "A habilitação é cassada quando o condutor dirige com o direito suspenso, reincide em 12 meses em determinadas infrações ou é condenado judicialmente por delito de trânsito; a reabilitação só pode ser pedida depois de 2 anos.",
+   "lei": "CTB, art. 263",
+   "arts": [
+    "263"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "proc",
+   "t": "A suspensão e a cassação só podem ser aplicadas por decisão fundamentada, em processo administrativo com ampla defesa.",
+   "lei": "CTB, art. 265",
+   "arts": [
+    "265"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "adv",
+   "t": "A infração leve ou média é punida só com advertência por escrito quando o infrator não cometeu outra infração nos últimos 12 meses.",
+   "lei": "CTB, art. 267",
+   "arts": [
+    "267"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "auto",
+   "t": "O auto de infração deve trazer a tipificação, o local, a data e a hora, a placa do veículo e a identificação de quem autuou.",
+   "lei": "CTB, art. 280",
+   "arts": [
+    "280"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "notif",
+   "t": "O auto de infração é arquivado se for considerado inconsistente ou se a notificação da autuação não for expedida em 30 dias.",
+   "lei": "CTB, art. 281",
+   "arts": [
+    "281"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "defesa",
+   "t": "A notificação da autuação deve dar ao condutor prazo para a defesa prévia não inferior a 30 dias.",
+   "lei": "CTB, art. 281-A",
+   "arts": [
+    "281-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "recurso",
+   "t": "Sem defesa ou com a defesa rejeitada, a penalidade é aplicada e o infrator recebe nova notificação, com prazo para recurso não inferior a 30 dias.",
+   "lei": "CTB, art. 282",
+   "arts": [
+    "282"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "desconto",
+   "t": "A multa pode ser paga até o vencimento por 80% do valor; quem adere ao sistema de notificação eletrônica e reconhece a infração, sem defesa nem recurso, paga 60% do valor.",
+   "lei": "CTB, art. 284",
+   "arts": [
+    "284"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "80%",
+    "60%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "jari",
+   "t": "O recurso contra a penalidade tem efeito suspensivo e deve ser julgado em até 24 meses.",
+   "lei": "CTB, art. 285",
+   "arts": [
+    "285"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "24 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sem-pagar",
+   "t": "O recurso contra a multa pode ser apresentado sem o pagamento do valor; quem pagou e ganhou o recurso recebe o dinheiro de volta.",
+   "lei": "CTB, art. 286",
+   "arts": [
+    "286"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "segunda",
+   "t": "Da decisão da JARI cabe novo recurso em 30 dias, contados da publicação ou da notificação.",
+   "lei": "CTB, art. 288",
+   "arts": [
+    "288"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "crime-hom",
+   "t": "O homicídio culposo na direção de veículo tem pena de detenção de 2 anos a 4 anos e suspensão ou proibição da habilitação; se o condutor estava sob efeito de álcool, a pena é de reclusão de 5 anos a 8 anos.",
+   "lei": "CTB, art. 302",
+   "arts": [
+    "302"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos",
+    "4 anos",
+    "5 anos",
+    "8 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "crime-lesao",
+   "t": "A lesão corporal culposa na direção de veículo tem pena de detenção de 6 meses a 2 anos e suspensão ou proibição da habilitação.",
+   "lei": "CTB, art. 303",
+   "arts": [
+    "303"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses",
+    "2 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "crime-alcool",
+   "t": "Dirigir com a capacidade psicomotora alterada por álcool ou outra substância é crime, com pena de detenção de 6 meses a 3 anos, multa e suspensão ou proibição da habilitação.",
+   "lei": "CTB, art. 306",
+   "arts": [
+    "306"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses",
+    "3 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "crime-racha",
+   "t": "Participar de corrida ou disputa não autorizada em via pública, com risco para as pessoas, é crime com pena de detenção de 6 meses a 3 anos, multa e suspensão ou proibição da habilitação.",
+   "lei": "CTB, art. 308",
+   "arts": [
+    "308"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "6 meses",
+    "3 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": []
+}

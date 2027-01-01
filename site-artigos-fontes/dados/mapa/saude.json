@@ -1,0 +1,489 @@
+{
+ "area": "saude",
+ "nome": "Direito da Saúde",
+ "casa": [
+  "saude",
+  "medic",
+  "plano de saude",
+  "hospital"
+ ],
+ "artigos": [
+  {
+   "id": "guia-plano-de-saude",
+   "papel": "principal",
+   "busca": "direitos do paciente no plano de saúde",
+   "titulo": "Plano de saúde: o que a lei garante em cobertura, carência, reajuste e cancelamento",
+   "perguntas": [
+    "O que o plano é obrigado a cobrir?",
+    "Quais são as carências máximas?",
+    "Quando o plano pode cancelar o contrato?",
+    "O reajuste por idade tem limite?",
+    "O que fazer diante de uma negativa?"
+   ],
+   "fatos": [
+    "ref",
+    "rol",
+    "fora-rol",
+    "car",
+    "preex",
+    "resc",
+    "intern",
+    "reaj",
+    "urg",
+    "cdc-plano",
+    "interp",
+    "dem",
+    "apos"
+   ],
+   "liga": [
+    "negativa-de-cobertura",
+    "carencia-do-plano",
+    "cancelamento-do-plano",
+    "reajuste-por-idade",
+    "tratamento-fora-do-rol",
+    "urgencia-e-emergencia"
+   ],
+   "angulos": [
+    "quem vai contratar o primeiro plano",
+    "paciente com tratamento negado",
+    "família que cuida de idoso com plano antigo"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "negativa-de-cobertura",
+   "papel": "apoio",
+   "busca": "plano de saúde negou cobertura o que fazer",
+   "titulo": "Plano negou o procedimento: o que a lei manda cobrir e como reagir",
+   "perguntas": [
+    "O que o plano tem de cobrir?",
+    "O rol da ANS é o limite?",
+    "E em caso de urgência?",
+    "Quem tem de provar o quê?"
+   ],
+   "fatos": [
+    "ref",
+    "rol",
+    "fora-rol",
+    "urg",
+    "cdc-plano",
+    "onus",
+    "interp"
+   ],
+   "liga": [
+    "tratamento-fora-do-rol",
+    "urgencia-e-emergencia",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "cirurgia marcada e negada na véspera",
+    "exame pedido pelo médico e recusado",
+    "negativa dada só por telefone"
+   ],
+   "chaves": [
+    "negativa",
+    "negou",
+    "cobertura",
+    "recusa"
+   ]
+  },
+  {
+   "id": "tratamento-fora-do-rol",
+   "papel": "apoio",
+   "busca": "tratamento fora do rol da ANS plano cobre",
+   "titulo": "Tratamento fora do rol da ANS: quando o plano tem de autorizar",
+   "perguntas": [
+    "O que é o rol da ANS?",
+    "Quando o plano cobre o que não está no rol?",
+    "O que é a Conitec?",
+    "Que documentos ajudam?"
+   ],
+   "fatos": [
+    "rol",
+    "fora-rol",
+    "ref",
+    "onus",
+    "cdc-plano"
+   ],
+   "liga": [
+    "negativa-de-cobertura",
+    "medicamento-oral-para-cancer",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "terapia nova indicada pelo médico",
+    "criança com tratamento multidisciplinar",
+    "medicamento de alto custo"
+   ],
+   "chaves": [
+    "rol",
+    "ans",
+    "fora do rol"
+   ],
+   "grupo": "negativa"
+  },
+  {
+   "id": "medicamento-oral-para-cancer",
+   "papel": "apoio",
+   "busca": "plano cobre quimioterapia oral",
+   "titulo": "Quimioterapia oral em casa: a cobertura obrigatória pelo plano",
+   "perguntas": [
+    "O plano cobre remédio oral contra o câncer?",
+    "Quais são as condições?",
+    "E se o remédio não estiver no rol?",
+    "O plano pode cancelar durante o tratamento?"
+   ],
+   "fatos": [
+    "cancer-oral",
+    "fora-rol",
+    "rol",
+    "intern",
+    "resc"
+   ],
+   "liga": [
+    "tratamento-fora-do-rol",
+    "negativa-de-cobertura",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "paciente que saiu da quimioterapia no hospital para a oral",
+    "família diante de negativa de medicamento",
+    "tratamento longo com remédio caro"
+   ],
+   "chaves": [
+    "cancer",
+    "quimio",
+    "oncolog",
+    "medicamento"
+   ]
+  },
+  {
+   "id": "carencia-do-plano",
+   "papel": "apoio",
+   "busca": "carência plano de saúde prazos máximos",
+   "titulo": "Carência no plano de saúde: 24 horas, 180 dias e 300 dias",
+   "perguntas": [
+    "Quais são as carências máximas?",
+    "Urgência tem carência?",
+    "Posso ter de cumprir carência de novo?",
+    "E a doença que eu já tinha?"
+   ],
+   "fatos": [
+    "car",
+    "recont",
+    "preex",
+    "urg",
+    "contr"
+   ],
+   "liga": [
+    "doenca-preexistente",
+    "urgencia-e-emergencia",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "gestante que contratou o plano há poucos meses",
+    "quem trocou de plano",
+    "emergência logo depois da contratação"
+   ],
+   "chaves": [
+    "carencia"
+   ]
+  },
+  {
+   "id": "doenca-preexistente",
+   "papel": "apoio",
+   "busca": "doença preexistente plano de saúde 24 meses",
+   "titulo": "Doença preexistente: o limite de 24 meses e quem tem de provar",
+   "perguntas": [
+    "O plano pode negar por doença preexistente?",
+    "Por quanto tempo?",
+    "Quem prova que eu sabia da doença?",
+    "O atendimento pode ser suspenso enquanto isso?"
+   ],
+   "fatos": [
+    "preex",
+    "car",
+    "onus",
+    "contr"
+   ],
+   "liga": [
+    "carencia-do-plano",
+    "negativa-de-cobertura",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "diagnóstico que veio logo depois da contratação",
+    "plano que acusa omissão na declaração de saúde",
+    "quem vai preencher a declaração"
+   ],
+   "chaves": [
+    "preexistente",
+    "declaracao de saude"
+   ]
+  },
+  {
+   "id": "cancelamento-do-plano",
+   "papel": "apoio",
+   "busca": "plano de saúde pode cancelar por atraso",
+   "titulo": "Cancelamento por atraso: os 60 dias, o aviso até o 50º dia e a internação",
+   "perguntas": [
+    "Quando a operadora pode cancelar?",
+    "Ela tem de avisar antes?",
+    "E se o titular estiver internado?",
+    "Vale para plano coletivo?"
+   ],
+   "fatos": [
+    "resc",
+    "intern",
+    "recont",
+    "cdc-plano",
+    "clausulas"
+   ],
+   "liga": [
+    "reajuste-por-idade",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "quem atrasou mensalidades por aperto financeiro",
+    "plano cancelado sem aviso",
+    "paciente internado com boleto em aberto"
+   ],
+   "chaves": [
+    "cancel",
+    "rescis",
+    "atraso",
+    "inadimpl"
+   ]
+  },
+  {
+   "id": "reajuste-por-idade",
+   "papel": "apoio",
+   "busca": "reajuste plano de saúde aos 60 anos",
+   "titulo": "Reajuste por faixa etária: o que o contrato precisa dizer e a proteção depois dos 60",
+   "perguntas": [
+    "O plano pode aumentar por idade?",
+    "O que tem de estar no contrato?",
+    "Quem está protegido do reajuste?",
+    "O que fazer com um aumento abusivo?"
+   ],
+   "fatos": [
+    "reaj",
+    "contr",
+    "idade",
+    "clausulas",
+    "interp"
+   ],
+   "liga": [
+    "cancelamento-do-plano",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "quem fez 59 anos e recebeu aumento alto",
+    "idoso com mais de 10 anos de plano",
+    "filhos que pagam o plano dos pais"
+   ],
+   "chaves": [
+    "reajuste",
+    "aumento",
+    "idoso",
+    "faixa etaria"
+   ]
+  },
+  {
+   "id": "demitido-pode-manter-o-plano",
+   "papel": "apoio",
+   "busca": "demitido pode continuar no plano de saúde da empresa",
+   "titulo": "Fui demitido: por quanto tempo posso continuar no plano da empresa",
+   "perguntas": [
+    "Quem tem direito de continuar?",
+    "Por quanto tempo?",
+    "Quem paga a mensalidade?",
+    "A cobertura muda?"
+   ],
+   "fatos": [
+    "dem",
+    "apos",
+    "contr",
+    "cdc-plano"
+   ],
+   "liga": [
+    "aposentado-pode-manter-o-plano",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "empregado em aviso prévio com tratamento em curso",
+    "quem saiu e não foi informado do direito",
+    "família dependente do plano do titular"
+   ],
+   "chaves": [
+    "demiti",
+    "ex-empregado",
+    "plano da empresa"
+   ]
+  },
+  {
+   "id": "aposentado-pode-manter-o-plano",
+   "papel": "apoio",
+   "busca": "aposentado pode manter plano de saúde da empresa",
+   "titulo": "Aposentei: a regra dos 10 anos para continuar no plano da empresa",
+   "perguntas": [
+    "Quem se aposenta pode ficar no plano?",
+    "O que muda com menos de 10 anos de contribuição?",
+    "Quanto vou pagar?",
+    "A cobertura continua igual?"
+   ],
+   "fatos": [
+    "apos",
+    "dem",
+    "reaj",
+    "contr"
+   ],
+   "liga": [
+    "demitido-pode-manter-o-plano",
+    "reajuste-por-idade",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "empregado perto de se aposentar",
+    "aposentado que continuou trabalhando e agora vai sair",
+    "quem recebeu cobrança muito acima do que pagava"
+   ],
+   "chaves": [
+    "aposentad",
+    "plano da empresa"
+   ],
+   "grupo": "manter"
+  },
+  {
+   "id": "urgencia-e-emergencia",
+   "papel": "apoio",
+   "busca": "plano de saúde urgência e emergência carência",
+   "titulo": "Urgência e emergência: a cobertura obrigatória e a carência de 24 horas",
+   "perguntas": [
+    "O que a lei chama de urgência e de emergência?",
+    "Qual é a carência?",
+    "Quem declara a emergência?",
+    "A rede pode recusar o atendimento?"
+   ],
+   "fatos": [
+    "urg",
+    "car",
+    "rede",
+    "ref"
+   ],
+   "liga": [
+    "carencia-do-plano",
+    "negativa-de-cobertura",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "pronto-socorro que pediu cheque ou depósito",
+    "acidente poucos dias depois da contratação",
+    "complicação na gravidez dentro da carência do parto"
+   ],
+   "chaves": [
+    "urgencia",
+    "emergencia",
+    "pronto-socorro"
+   ]
+  },
+  {
+   "id": "erro-medico",
+   "papel": "apoio",
+   "busca": "erro médico indenização",
+   "titulo": "Erro médico: quem responde, o que precisa ser provado e o prazo",
+   "perguntas": [
+    "Quando há dever de indenizar?",
+    "O hospital responde do mesmo jeito que o médico?",
+    "O que a indenização cobre?",
+    "Qual é o prazo?"
+   ],
+   "fatos": [
+    "erro",
+    "serv",
+    "lesao",
+    "presc",
+    "onus"
+   ],
+   "liga": [
+    "negativa-de-cobertura",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "complicação depois de cirurgia",
+    "diagnóstico errado que atrasou o tratamento",
+    "família de paciente que faleceu"
+   ],
+   "chaves": [
+    "erro medico",
+    "indeniza",
+    "negligencia"
+   ]
+  },
+  {
+   "id": "contrato-do-plano",
+   "papel": "apoio",
+   "busca": "o que conferir no contrato do plano de saúde",
+   "titulo": "Contrato do plano de saúde: o que a lei obriga a informar",
+   "perguntas": [
+    "O que o contrato tem de trazer?",
+    "Como a dúvida é interpretada?",
+    "Que cláusulas são nulas?",
+    "O plano pode recusar alguém pela idade?"
+   ],
+   "fatos": [
+    "contr",
+    "interp",
+    "clausulas",
+    "idade",
+    "car"
+   ],
+   "liga": [
+    "carencia-do-plano",
+    "reajuste-por-idade",
+    "guia-plano-de-saude"
+   ],
+   "angulos": [
+    "quem está comparando planos",
+    "empresa pequena contratando plano coletivo",
+    "quem nunca recebeu cópia do contrato"
+   ],
+   "chaves": [
+    "contrato",
+    "contratar"
+   ]
+  },
+  {
+   "id": "isencao-de-ir-por-doenca",
+   "papel": "apoio",
+   "busca": "isenção de imposto de renda doença grave aposentado",
+   "titulo": "Doença grave e imposto de renda: a isenção sobre a aposentadoria",
+   "perguntas": [
+    "Quais doenças dão direito?",
+    "Vale para quem ainda trabalha?",
+    "E se a doença veio depois da aposentadoria?",
+    "Que laudo é preciso?"
+   ],
+   "fatos": [
+    "ir",
+    "erro",
+    "lesao",
+    "presc"
+   ],
+   "liga": [
+    "guia-plano-de-saude",
+    "erro-medico"
+   ],
+   "angulos": [
+    "aposentado em tratamento de câncer",
+    "família que cuida de idoso com Parkinson",
+    "pensionista com cardiopatia"
+   ],
+   "chaves": [
+    "isencao",
+    "imposto de renda",
+    "doenca grave"
+   ]
+  }
+ ]
+}

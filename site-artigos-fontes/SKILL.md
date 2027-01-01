@@ -22,7 +22,7 @@ Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-f
 - `referencias/pesquisa.md`: o que foi estudado (skills, Google, estudos) e o que virou regra.
 - `dados/escrita-ia.json`: os vícios de escrita de IA em português, por categoria.
 - `scripts/pauta.py`, `scripts/conferir.py`, `scripts/duvidas.py`, `scripts/escrita_ia.py`, `scripts/comum.py`.
-Áreas prontas: **familia** (21 artigos, 74 fatos, 1 pendência) e **trabalhista** (18 artigos, 70 fatos da CLT, 8 pendências). Cliente com duas áreas prontas divide os 12 artigos entre elas; área sem mapa fica de fora e o resumo avisa.
+Áreas prontas: 15 (lista e números na seção "Áreas com mapa e fichas").
 
 ## Passo a passo (a pasta da skill na conta é só leitura: copiar antes)
 ```
@@ -117,10 +117,17 @@ Uma página por área, com os serviços dentro; artigo é conteúdo de apoio, nu
 Gravar a saída em `<pasta do site>/artigos-do-blog/` (ou apontar `artigos_proprios` na entrada para o `artigos-para-o-site.json`). O `fazer.py` da site-completo acha o arquivo sozinho e roda `scripts/artigos_proprios.py`: os artigos do modelo da área saem e entram os do cliente, cada um com página própria (`#/conteudos/<id>`), quadro "Em resumo" com os pontos, exemplos em destaque, "Perguntas rápidas", fontes oficiais, foto já vista ligada ao assunto e dados estruturados (Article e FAQPage). Link para artigo que não entrou naquele site vira texto. A pauta lê a mesma `entrada.json` da site-completo (pessoa, OAB, cidade do endereço, áreas e o que cada área inclui).
 Ordem num site novo: `pauta.py` → escrever → `conferir.py` → `fazer.py` da site-completo → site fechado → `conferir.py --fechar` e push do kit.
 
+## Áreas com mapa e fichas (01/jan/2027): 15
+administrativo, bancário, civil, condominial, consumidor, criminal, digital, empresarial, família e sucessões, imobiliário, previdenciário, saúde, trabalhista, trânsito e tributário. São 248 artigos no mapa e 647 fichas, todas lidas no site do Planalto (e, em Família, também no STF e no CNJ). Cada `dados/fatos/<area>.json` diz em `como` quais leis foram lidas e em `pendencias` o que NÃO foi lido e por isso não tem artigo.
+- O nome da área que o cliente escreveu é casado com o mapa pelos termos de `casa` (ganha o mapa com mais termos achados). Área sem nenhum termo (ambiental, militar, eleitoral...) fica sem artigo próprio e o resumo avisa.
+- Cliente com várias áreas: os 12 artigos são divididos por igual entre elas, sempre com o artigo principal de cada uma.
+- Administrativo: as Leis 8.112 e 9.784 são federais. Todo artigo dessa área avisa que servidor de estado ou município segue o estatuto próprio.
+- Criminal: as leis penais mudaram várias vezes de 2024 a 2026. Antes de escrever, reler a ficha e o `obs` de cada fato; nunca calcular pena, progressão ou prescrição de caso concreto.
+
 ## O que ainda falta (01/jan/2027)
-- Mapas e fichas de 10 áreas (previdenciário, consumidor, tributário, criminal, trânsito, imobiliário, empresarial, bancário, saúde, civil).
-- Trabalhista: nenhum artigo foi escrito ainda com essas fichas; 8 assuntos importantes estão em pendência (FGTS e multa de 40%, aviso proporcional, 13º, gestante, acidente, seguro-desemprego, vínculo e pejotização, justiça gratuita) e por isso não têm artigo.
-- Família: 1 pendência (divórcio em cartório com filhos menores: o site de atos do CNJ não abriu em três tentativas).
+- As fichas vêm do resumo que a leitura de página devolve, não da letra da lei. A conferência confere número de artigo e números, não o sentido: por isso o texto do artigo nunca vai além do que a ficha diz.
+- Nas 13 áreas novas, só Consumidor teve artigo escrito e conferido de ponta a ponta. Nas outras, o mapa, as fichas e a pauta foram testados (12 artigos por área), mas o primeiro artigo de cada uma ainda vai ser escrito no primeiro cliente.
+- Pendências por área (o que falta ler na fonte) estão em cada arquivo de fichas: súmulas do STJ (bancário), resoluções da ANS (saúde) e da ANPD (digital), decisões do STF sobre plataformas, maconha e nomeação em concurso, usucapião em cartório, aposentadoria especial, divórcio em cartório com filhos menores.
 - Um site inteiro com os 12 artigos ainda não foi escrito.
 - A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade.
 - O diagnóstico de cara de IA pode deixar passar vício que não está na lista.

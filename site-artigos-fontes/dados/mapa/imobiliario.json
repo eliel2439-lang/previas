@@ -1,0 +1,616 @@
+{
+ "area": "imobiliario",
+ "nome": "Direito Imobiliário",
+ "casa": [
+  "imobili",
+  "locac",
+  "inquilin",
+  "usucap"
+ ],
+ "artigos": [
+  {
+   "id": "guia-imobiliario",
+   "papel": "principal",
+   "busca": "direito imobiliário dúvidas",
+   "titulo": "Imóvel: o que a lei garante em compra, aluguel e regularização",
+   "perguntas": [
+    "Quais são os prazos da usucapião?",
+    "O que acontece se a construtora atrasa?",
+    "Quando o locador pode pedir o imóvel?",
+    "O inquilino pode sair antes do fim do contrato?",
+    "Contrato de compra e venda garante a escritura?"
+   ],
+   "fatos": [
+    "usu-ext",
+    "usu-urb",
+    "usu-ord",
+    "atraso",
+    "distrato",
+    "l-multa",
+    "l-30m",
+    "l-menos30",
+    "l-purga",
+    "l-gar",
+    "promessa",
+    "adjud",
+    "vicio-im"
+   ],
+   "liga": [
+    "usucapiao-tipos-e-prazos",
+    "atraso-na-entrega-do-imovel",
+    "distrato-imovel-na-planta",
+    "despejo-por-falta-de-pagamento",
+    "contrato-de-gaveta",
+    "multa-por-sair-do-aluguel"
+   ],
+   "angulos": [
+    "quem vai comprar o primeiro imóvel",
+    "proprietário que aluga e quer evitar problema",
+    "família com imóvel sem escritura"
+   ],
+   "chaves": []
+  },
+  {
+   "id": "usucapiao-tipos-e-prazos",
+   "papel": "apoio",
+   "busca": "usucapião prazos",
+   "titulo": "Usucapião: os tipos e os prazos de 2, 5, 10 e 15 anos",
+   "perguntas": [
+    "Quais são os tipos de usucapião?",
+    "Qual é o prazo de cada um?",
+    "Posso somar o tempo do antigo possuidor?",
+    "Quem já tem outro imóvel pode pedir?"
+   ],
+   "fatos": [
+    "usu-ext",
+    "usu-ord",
+    "usu-urb",
+    "usu-rural",
+    "usu-fam",
+    "usu-soma"
+   ],
+   "liga": [
+    "usucapiao-urbana",
+    "usucapiao-familiar",
+    "contrato-de-gaveta",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "quem mora há muitos anos em imóvel sem escritura",
+    "herdeiros de quem comprou só com recibo",
+    "quem cuida de terreno abandonado pelo dono"
+   ],
+   "chaves": [
+    "usucapi",
+    "regulariza"
+   ]
+  },
+  {
+   "id": "usucapiao-urbana",
+   "papel": "apoio",
+   "busca": "usucapião urbana 250 metros",
+   "titulo": "Usucapião urbana: 5 anos de moradia em área de até 250 m²",
+   "perguntas": [
+    "Quais são os requisitos?",
+    "Precisa de contrato ou recibo?",
+    "Quem tem outro imóvel pode?",
+    "O tempo do antigo morador conta?"
+   ],
+   "fatos": [
+    "usu-urb",
+    "usu-soma",
+    "usu-ext",
+    "usu-ord"
+   ],
+   "liga": [
+    "usucapiao-tipos-e-prazos",
+    "usucapiao-familiar",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "família que construiu em lote sem documento",
+    "quem comprou de quem não era o dono no registro",
+    "morador de área irregular consolidada"
+   ],
+   "chaves": [
+    "usucapiao urbana",
+    "lote",
+    "terreno"
+   ],
+   "grupo": "usucapiao"
+  },
+  {
+   "id": "usucapiao-familiar",
+   "papel": "apoio",
+   "busca": "usucapião por abandono do lar",
+   "titulo": "Usucapião familiar: quando quem ficou no imóvel passa a ser dono da parte do ex",
+   "perguntas": [
+    "O que é usucapião familiar?",
+    "Qual é o prazo?",
+    "O que conta como abandono do lar?",
+    "Vale para imóvel de qualquer tamanho?"
+   ],
+   "fatos": [
+    "usu-fam",
+    "usu-urb",
+    "usu-soma",
+    "cond-div"
+   ],
+   "liga": [
+    "usucapiao-tipos-e-prazos",
+    "imovel-com-varios-donos",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "mulher que ficou na casa depois que o marido foi embora",
+    "ex-companheiro que sumiu e deixou as parcelas",
+    "quem quer vender e precisa da assinatura do ex"
+   ],
+   "chaves": [
+    "abandono do lar",
+    "ex",
+    "familiar"
+   ],
+   "grupo": "usucapiao"
+  },
+  {
+   "id": "atraso-na-entrega-do-imovel",
+   "papel": "apoio",
+   "busca": "atraso na entrega do imóvel na planta",
+   "titulo": "Construtora atrasou a entrega: a tolerância de 180 dias e o que vem depois",
+   "perguntas": [
+    "A construtora pode atrasar sem pagar nada?",
+    "O que posso pedir depois da tolerância?",
+    "Em quanto tempo devolvem o dinheiro?",
+    "Posso ficar com o imóvel e receber indenização?"
+   ],
+   "fatos": [
+    "atraso",
+    "distrato",
+    "perda-parc",
+    "vicio-im"
+   ],
+   "liga": [
+    "distrato-imovel-na-planta",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "comprador que paga aluguel enquanto espera as chaves",
+    "obra parada sem nova data",
+    "quem quer desistir por causa do atraso"
+   ],
+   "chaves": [
+    "atraso",
+    "construtora",
+    "planta",
+    "entrega"
+   ]
+  },
+  {
+   "id": "distrato-imovel-na-planta",
+   "papel": "apoio",
+   "busca": "distrato de imóvel na planta quanto recebo",
+   "titulo": "Distrato de imóvel na planta: quanto a incorporadora pode reter",
+   "perguntas": [
+    "Quanto volta para o comprador?",
+    "Qual é o teto da multa?",
+    "O que é patrimônio de afetação?",
+    "Existe prazo de arrependimento?"
+   ],
+   "fatos": [
+    "distrato",
+    "distrato-7",
+    "perda-parc",
+    "atraso"
+   ],
+   "liga": [
+    "atraso-na-entrega-do-imovel",
+    "sinal-na-compra-de-imovel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "comprador que perdeu renda e não consegue mais pagar",
+    "quem assinou no estande e se arrependeu",
+    "quem recebeu proposta de devolução muito baixa"
+   ],
+   "chaves": [
+    "distrato",
+    "desist",
+    "rescis"
+   ]
+  },
+  {
+   "id": "contrato-de-gaveta",
+   "papel": "apoio",
+   "busca": "contrato de compra e venda sem escritura",
+   "titulo": "Comprei com contrato e o vendedor não passa a escritura: a adjudicação",
+   "perguntas": [
+    "O contrato particular garante o imóvel?",
+    "Por que registrar a promessa?",
+    "O que fazer se o vendedor se recusa?",
+    "E se o vendedor morreu ou sumiu?"
+   ],
+   "fatos": [
+    "promessa",
+    "adjud",
+    "usu-ord",
+    "usu-soma"
+   ],
+   "liga": [
+    "usucapiao-tipos-e-prazos",
+    "sinal-na-compra-de-imovel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "quem quitou o imóvel e nunca recebeu a escritura",
+    "comprador de loteamento antigo",
+    "herdeiros do vendedor que não colaboram"
+   ],
+   "chaves": [
+    "escritura",
+    "contrato de gaveta",
+    "adjudica"
+   ]
+  },
+  {
+   "id": "sinal-na-compra-de-imovel",
+   "papel": "apoio",
+   "busca": "sinal na compra de imóvel desistência",
+   "titulo": "Sinal na compra do imóvel: quem perde e quem devolve em dobro",
+   "perguntas": [
+    "Para que serve o sinal?",
+    "Se eu desistir, perco o sinal?",
+    "E se o vendedor desistir?",
+    "O que muda com cláusula de arrependimento?"
+   ],
+   "fatos": [
+    "arras",
+    "arras-arrep",
+    "promessa",
+    "perda-parc"
+   ],
+   "liga": [
+    "contrato-de-gaveta",
+    "distrato-imovel-na-planta",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "comprador que deu entrada e o financiamento não saiu",
+    "vendedor que recebeu proposta melhor",
+    "quem vai assinar a proposta de compra"
+   ],
+   "chaves": [
+    "sinal",
+    "arras",
+    "entrada"
+   ]
+  },
+  {
+   "id": "vicio-oculto-no-imovel",
+   "papel": "apoio",
+   "busca": "defeito oculto em imóvel comprado",
+   "titulo": "Defeito escondido no imóvel comprado: o prazo de 1 ano e o que pedir",
+   "perguntas": [
+    "O que é vício oculto?",
+    "Qual é o prazo para reclamar?",
+    "Posso devolver o imóvel?",
+    "Posso pedir desconto no preço?"
+   ],
+   "fatos": [
+    "vicio-im",
+    "arras",
+    "promessa",
+    "adjud"
+   ],
+   "liga": [
+    "atraso-na-entrega-do-imovel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "infiltração que apareceu depois da mudança",
+    "problema de estrutura que o vendedor escondeu",
+    "imóvel usado comprado de particular"
+   ],
+   "chaves": [
+    "vicio oculto",
+    "defeito",
+    "infiltra"
+   ]
+  },
+  {
+   "id": "despejo-por-falta-de-pagamento",
+   "papel": "apoio",
+   "busca": "despejo por falta de pagamento prazo",
+   "titulo": "Despejo por falta de pagamento: os 15 dias para pagar e quando cabe liminar",
+   "perguntas": [
+    "Quando o locador pode pedir o despejo?",
+    "O inquilino pode evitar pagando?",
+    "Quando o juiz dá liminar?",
+    "O fiador também é chamado?"
+   ],
+   "fatos": [
+    "l-fim",
+    "l-purga",
+    "l-liminar",
+    "l-gar",
+    "l-locat"
+   ],
+   "liga": [
+    "garantias-da-locacao",
+    "multa-por-sair-do-aluguel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "proprietário com aluguéis atrasados",
+    "inquilino que recebeu a citação",
+    "contrato sem fiador nem caução"
+   ],
+   "chaves": [
+    "despejo",
+    "aluguel atrasado"
+   ]
+  },
+  {
+   "id": "multa-por-sair-do-aluguel",
+   "papel": "apoio",
+   "busca": "multa por sair do aluguel antes do prazo",
+   "titulo": "Sair do aluguel antes do fim do contrato: a multa proporcional e o aviso de 30 dias",
+   "perguntas": [
+    "Posso sair antes do prazo?",
+    "Como a multa é calculada?",
+    "E no contrato por prazo indeterminado?",
+    "O locador pode pedir o imóvel antes do fim?"
+   ],
+   "fatos": [
+    "l-multa",
+    "l-30",
+    "l-30m",
+    "l-locat"
+   ],
+   "liga": [
+    "retomada-do-imovel-pelo-locador",
+    "despejo-por-falta-de-pagamento",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "inquilino transferido de cidade",
+    "quem comprou casa própria no meio do contrato",
+    "locador que quer cobrar a multa cheia"
+   ],
+   "chaves": [
+    "multa",
+    "rescisao de aluguel",
+    "sair do imovel"
+   ]
+  },
+  {
+   "id": "retomada-do-imovel-pelo-locador",
+   "papel": "apoio",
+   "busca": "locador pode pedir o imóvel de volta",
+   "titulo": "Quando o locador pode pedir o imóvel de volta",
+   "perguntas": [
+    "No contrato de 30 meses, o que acontece no fim?",
+    "E no contrato mais curto?",
+    "O dono pode pedir para uso próprio?",
+    "E se o imóvel for vendido?"
+   ],
+   "fatos": [
+    "l-30m",
+    "l-menos30",
+    "l-indet",
+    "l-venda",
+    "l-multa"
+   ],
+   "liga": [
+    "multa-por-sair-do-aluguel",
+    "preferencia-do-inquilino",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "proprietário que precisa do imóvel para morar",
+    "inquilino avisado para sair",
+    "imóvel vendido com inquilino dentro"
+   ],
+   "chaves": [
+    "retomada",
+    "denuncia vazia",
+    "pedir o imovel"
+   ]
+  },
+  {
+   "id": "garantias-da-locacao",
+   "papel": "apoio",
+   "busca": "caução de aluguel máximo 3 meses",
+   "titulo": "Caução, fiador e seguro: as garantias do aluguel e os limites de cada uma",
+   "perguntas": [
+    "Que garantias a lei aceita?",
+    "Pode exigir fiador e caução juntos?",
+    "Qual é o limite da caução?",
+    "O fiador pode sair?"
+   ],
+   "fatos": [
+    "l-gar",
+    "l-caucao",
+    "fiador-ordem",
+    "fiador-sai",
+    "l-sep"
+   ],
+   "liga": [
+    "despejo-por-falta-de-pagamento",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "inquilino a quem pediram duas garantias",
+    "fiador que quer deixar a fiança",
+    "casal que se separou e um ficou no imóvel"
+   ],
+   "chaves": [
+    "caucao",
+    "fiador",
+    "fianca",
+    "seguro"
+   ]
+  },
+  {
+   "id": "revisao-do-aluguel",
+   "papel": "apoio",
+   "busca": "ação revisional de aluguel",
+   "titulo": "Aluguel fora do preço de mercado: o acordo e a revisão judicial depois de 3 anos",
+   "perguntas": [
+    "O aluguel pode ser renegociado?",
+    "Quando cabe a ação revisional?",
+    "Quem pode pedir?",
+    "Reajuste e revisão são a mesma coisa?"
+   ],
+   "fatos": [
+    "l-acordo",
+    "l-rev",
+    "l-locador",
+    "l-locat"
+   ],
+   "liga": [
+    "renovacao-de-aluguel-comercial",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "inquilino com aluguel acima do mercado",
+    "proprietário com aluguel defasado",
+    "contrato antigo com índice que disparou"
+   ],
+   "chaves": [
+    "revisional",
+    "reajuste",
+    "valor do aluguel"
+   ]
+  },
+  {
+   "id": "preferencia-do-inquilino",
+   "papel": "apoio",
+   "busca": "direito de preferência do inquilino na compra",
+   "titulo": "Imóvel alugado à venda: o direito de preferência do inquilino",
+   "perguntas": [
+    "O inquilino tem preferência?",
+    "Como o locador deve avisar?",
+    "Qual é o prazo para responder?",
+    "O comprador pode tirar o inquilino?"
+   ],
+   "fatos": [
+    "l-pref",
+    "l-pref30",
+    "l-venda",
+    "l-locador"
+   ],
+   "liga": [
+    "retomada-do-imovel-pelo-locador",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "inquilino que soube da venda por terceiros",
+    "proprietário que vai colocar o imóvel à venda",
+    "comprador de imóvel com contrato em vigor"
+   ],
+   "chaves": [
+    "preferencia",
+    "venda do imovel alugado"
+   ]
+  },
+  {
+   "id": "renovacao-de-aluguel-comercial",
+   "papel": "apoio",
+   "busca": "ação renovatória aluguel comercial",
+   "titulo": "Ponto comercial: os requisitos e o prazo da ação renovatória",
+   "perguntas": [
+    "Quem tem direito à renovação?",
+    "Quais são os requisitos?",
+    "Qual é o prazo para entrar com a ação?",
+    "O que acontece se o prazo passar?"
+   ],
+   "fatos": [
+    "l-renov",
+    "l-indet",
+    "l-rev",
+    "l-subloc"
+   ],
+   "liga": [
+    "revisao-do-aluguel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "comerciante com contrato perto do fim",
+    "loja que investiu no ponto",
+    "proprietário que não quer renovar"
+   ],
+   "chaves": [
+    "renovatoria",
+    "ponto comercial",
+    "loja"
+   ]
+  },
+  {
+   "id": "deveres-de-locador-e-locatario",
+   "papel": "apoio",
+   "busca": "quem paga o conserto no imóvel alugado",
+   "titulo": "Imóvel alugado: o que cabe ao dono e o que cabe ao inquilino",
+   "perguntas": [
+    "Quais são as obrigações do locador?",
+    "E as do locatário?",
+    "Quem paga cada despesa de condomínio?",
+    "O inquilino pode sublocar?"
+   ],
+   "fatos": [
+    "l-locador",
+    "l-locat",
+    "l-subloc",
+    "l-gar"
+   ],
+   "liga": [
+    "garantias-da-locacao",
+    "multa-por-sair-do-aluguel",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "vazamento antigo que apareceu depois da mudança",
+    "inquilino cobrado por obra do prédio",
+    "devolução das chaves com discussão sobre pintura"
+   ],
+   "chaves": [
+    "conserto",
+    "reparo",
+    "obrigacoes"
+   ]
+  },
+  {
+   "id": "imovel-com-varios-donos",
+   "papel": "apoio",
+   "busca": "vender imóvel com vários donos",
+   "titulo": "Imóvel com vários donos: como sair do condomínio quando um não quer vender",
+   "perguntas": [
+    "Um dos donos pode exigir a divisão?",
+    "E se o imóvel não pode ser dividido?",
+    "Quem tem preferência na compra?",
+    "Dá para combinar de não vender por um tempo?"
+   ],
+   "fatos": [
+    "cond-div",
+    "cond-venda",
+    "usu-fam",
+    "promessa"
+   ],
+   "liga": [
+    "usucapiao-familiar",
+    "contrato-de-gaveta",
+    "guia-imobiliario"
+   ],
+   "angulos": [
+    "irmãos que herdaram a casa dos pais",
+    "ex-casal com imóvel em nome dos dois",
+    "sócio de terreno que quer sair"
+   ],
+   "chaves": [
+    "condominio",
+    "herdeiros",
+    "extincao de condominio"
+   ]
+  }
+ ]
+}

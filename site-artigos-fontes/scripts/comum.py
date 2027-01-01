@@ -16,9 +16,12 @@ def fatos(area):
 def vencida(f, hoje=None):
     hoje = hoje or datetime.date.today(); return (hoje - datetime.date.fromisoformat(f['conferido'])).days > VALIDADE_DIAS
 def area_do_cliente(nome):
-    k = chave(nome)
+    """a área cujo mapa mais combina com o nome que o cliente deu (soma do tamanho dos termos achados); empate: ordem alfabética"""
+    k = chave(nome); melhor = (0, None)
     for a in areas():
-        if any(c in k for c in mapa(a).get('casa', [])): return a
+        p = sum(len(c) for c in mapa(a).get('casa', []) if c in k)
+        if p > melhor[0]: melhor = (p, a)
+    return melhor[1]
 def palavras(t): return re.findall(r"[A-Za-zÀ-ÿ0-9]+", t)
 def trigramas(t):
     w = chave(t).split(); return {' '.join(w[i:i + 3]) for i in range(len(w) - 2)}
@@ -49,8 +52,10 @@ def le_artigo(p):
     blocos, atual = [], {'h2': None, 'ps': []}
     for par in re.split(r'\n\s*\n', m.group(2).strip()):
         par = par.strip()
-        if par.startswith('## '):
-            blocos.append(atual); atual = {'h2': par[3:].strip(), 'ps': []}
+        if par.startswith('## '):                                   # o texto pode vir colado no subtítulo, sem linha em branco
+            cab_, _, resto = par.partition('\n')
+            blocos.append(atual); atual = {'h2': cab_[3:].strip(), 'ps': []}
+            if resto.strip(): atual['ps'].append(resto.strip())
         elif par: atual['ps'].append(par)
     blocos.append(atual)
     return cab, [b for b in blocos if b['h2'] or b['ps']], m.group(2)

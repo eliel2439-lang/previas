@@ -2,7 +2,7 @@
  "area": "trabalhista",
  "nome": "Direito Trabalhista",
  "conferido": "2027-01-01",
- "como": "Cada fato foi lido em 01/01/2027 na CLT compilada do Planalto. O texto é paráfrase fiel do resumo da página. Convenção coletiva da categoria pode dar mais do que a lei: o artigo sempre avisa.",
+ "como": "Cada fato foi lido em 01/01/2027 na CLT compilada do Planalto. O texto é paráfrase fiel do resumo da página. Convenção coletiva da categoria pode dar mais do que a lei: o artigo sempre avisa. Em 01/01/2027 foram lidas também as Leis 8.036/1990 (FGTS), 12.506/2011 (aviso prévio), 4.090/1962 e 4.749/1965 (décimo terceiro), 7.998/1990 (seguro-desemprego) e 8.213/1991 (acidente do trabalho).",
  "fatos": [
   {
    "id": "jor-8h",
@@ -1002,38 +1002,243 @@
    "nums": [],
    "obs": "",
    "status": "ok"
+  },
+  {
+   "id": "av-prop",
+   "t": "O aviso prévio é de 30 dias para quem tem até 1 ano de serviço na empresa e ganha 3 dias por ano de serviço a mais, até o máximo de 60 dias de acréscimo, num total de até 90 dias.",
+   "lei": "Lei 12.506/2011, art. 1º",
+   "arts": [
+    "1"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias",
+    "1 ano",
+    "3 dias",
+    "60 dias",
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fgts-8",
+   "t": "O empregador deposita todo mês, até o dia 20, 8% da remuneração do empregado na conta do FGTS.",
+   "lei": "Lei 8.036/1990, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "8%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fgts-40",
+   "t": "Na dispensa sem justa causa, o empregador deposita na conta do FGTS do trabalhador multa de 40% sobre todos os depósitos feitos durante o contrato, atualizados.",
+   "lei": "Lei 8.036/1990, art. 18, § 1º",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "40%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fgts-20",
+   "t": "Quando a Justiça do Trabalho reconhece culpa recíproca ou força maior, a multa do FGTS é de 20%.",
+   "lei": "Lei 8.036/1990, art. 18, § 2º",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "20%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fgts-saque",
+   "t": "O FGTS pode ser sacado, entre outros casos, na dispensa sem justa causa, na aposentadoria, no falecimento do trabalhador, para pagar financiamento da casa própria, depois de 3 anos fora do regime do FGTS, em caso de câncer ou doença grave em estágio terminal e aos 70 anos de idade.",
+   "lei": "Lei 8.036/1990, art. 20",
+   "arts": [
+    "20"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 anos",
+    "70 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fgts-aniv",
+   "t": "Quem opta pelo saque-aniversário não saca o saldo do FGTS na demissão sem justa causa, mas continua com direito à multa rescisória.",
+   "lei": "Lei 8.036/1990, art. 20-A",
+   "arts": [
+    "20-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sd-req",
+   "t": "Para receber o seguro-desemprego, o trabalhador dispensado sem justa causa precisa ter recebido salários por pelo menos 12 meses nos últimos 18 meses, no primeiro pedido; por 9 meses nos últimos 12 meses, no segundo; e em cada um dos 6 meses anteriores à dispensa, nos demais.",
+   "lei": "Lei 7.998/1990, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses",
+    "18 meses",
+    "9 meses",
+    "12 meses",
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sd-parc",
+   "t": "O seguro-desemprego é pago em 3 a 5 parcelas, conforme o tempo trabalhado: no primeiro pedido, 4 parcelas para quem trabalhou de 12 a 23 meses e 5 parcelas para quem trabalhou 24 meses ou mais.",
+   "lei": "Lei 7.998/1990, art. 4º",
+   "arts": [
+    "4"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 parcelas",
+    "4 parcelas",
+    "23 meses",
+    "5 parcelas",
+    "24 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "sd-canc",
+   "t": "O seguro-desemprego é suspenso quando o trabalhador é admitido em novo emprego ou passa a receber benefício previdenciário, e é cancelado quando ele recusa emprego compatível ou quando se comprova fraude.",
+   "lei": "Lei 7.998/1990, arts. 7º e 8º",
+   "arts": [
+    "7",
+    "8"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l7998.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dt-valor",
+   "t": "O décimo terceiro salário corresponde a 1/12 da remuneração de dezembro por mês trabalhado no ano, e a fração de 15 dias ou mais de trabalho conta como mês inteiro.",
+   "lei": "Lei 4.090/1962, art. 1º",
+   "arts": [
+    "1"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dt-resc",
+   "t": "Na dispensa sem justa causa, o empregado recebe o décimo terceiro proporcional aos meses trabalhados, calculado sobre a remuneração do mês da rescisão.",
+   "lei": "Lei 4.090/1962, art. 3º",
+   "arts": [
+    "3"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "dt-data",
+   "t": "O décimo terceiro deve ser pago até 20 de dezembro, e entre fevereiro e novembro o empregador paga, de uma só vez, o adiantamento de metade do salário do mês anterior.",
+   "lei": "Lei 4.749/1965, arts. 1º e 2º",
+   "arts": [
+    "1",
+    "2"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4749.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "estab-acid",
+   "t": "Quem sofreu acidente do trabalho tem garantida a manutenção do contrato por no mínimo 12 meses depois do fim do auxílio-doença acidentário.",
+   "lei": "Lei 8.213/1991, art. 118",
+   "arts": [
+    "118"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cat",
+   "t": "A empresa deve comunicar o acidente do trabalho à Previdência (CAT) até o primeiro dia útil seguinte ao da ocorrência e, em caso de morte, de imediato.",
+   "lei": "Lei 8.213/1991, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "acid-def",
+   "t": "É acidente do trabalho o que ocorre pelo exercício do trabalho e provoca lesão ou redução da capacidade; a doença do trabalho e o acidente no percurso entre a casa e o trabalho são equiparados.",
+   "lei": "Lei 8.213/1991, arts. 19, 20 e 21",
+   "arts": [
+    "19",
+    "20",
+    "21"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
   }
  ],
  "pendencias": [
   {
-   "id": "p-fgts-40",
-   "assunto": "Multa de 40% do FGTS na dispensa sem justa causa e regras de saque",
-   "porque": "Lei 8.036/1990 não foi lida na fonte."
-  },
-  {
-   "id": "p-aviso-proporcional",
-   "assunto": "Aviso prévio proporcional ao tempo de serviço (3 dias por ano)",
-   "porque": "Lei 12.506/2011 não foi lida na fonte."
-  },
-  {
-   "id": "p-13",
-   "assunto": "Décimo terceiro salário: prazos das parcelas",
-   "porque": "Leis 4.090/1962 e 4.749/1965 não foram lidas."
-  },
-  {
    "id": "p-gestante",
    "assunto": "Estabilidade da gestante e licença-maternidade",
    "porque": "ADCT art. 10 e CLT arts. 391-A e 392 não apareceram nos trechos lidos."
-  },
-  {
-   "id": "p-acidente",
-   "assunto": "Estabilidade depois de acidente de trabalho e auxílio do INSS",
-   "porque": "Lei 8.213/1991 não foi lida."
-  },
-  {
-   "id": "p-seguro",
-   "assunto": "Seguro-desemprego: quem tem direito e quantas parcelas",
-   "porque": "Lei 7.998/1990 não foi lida."
   },
   {
    "id": "p-vinculo",

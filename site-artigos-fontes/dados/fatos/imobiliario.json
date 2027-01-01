@@ -1,0 +1,591 @@
+{
+ "area": "imobiliario",
+ "nome": "Direito Imobiliário",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na Lei do Inquilinato (8.245/1991), no Código Civil compilado e na Lei 4.591/1964 (incorporações), no site do Planalto. O texto é paráfrase fiel do resumo da página. ITBI, custas de cartório e regras de prefeitura não entram.",
+ "fatos": [
+  {
+   "id": "l-multa",
+   "t": "Durante o prazo do contrato, o locador não pode retomar o imóvel; o locatário pode devolvê-lo pagando a multa combinada, proporcional ao tempo que falta.",
+   "lei": "Lei 8.245/1991, art. 4º",
+   "arts": [
+    "4"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-30",
+   "t": "Na locação por prazo indeterminado, o locatário pode sair avisando o locador por escrito com 30 dias de antecedência; sem o aviso, o locador pode cobrar um mês de aluguel e encargos.",
+   "lei": "Lei 8.245/1991, art. 6º",
+   "arts": [
+    "6"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-venda",
+   "t": "Se o imóvel alugado for vendido, o comprador pode pedir a desocupação em 90 dias, salvo se o contrato tiver prazo determinado, cláusula de vigência em caso de venda e estiver averbado na matrícula.",
+   "lei": "Lei 8.245/1991, art. 8º",
+   "arts": [
+    "8"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "90 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-fim",
+   "t": "A locação pode ser desfeita por acordo, por infração da lei ou do contrato, por falta de pagamento do aluguel e dos encargos e para reparos urgentes determinados pelo Poder Público.",
+   "lei": "Lei 8.245/1991, art. 9º",
+   "arts": [
+    "9"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-sep",
+   "t": "Na separação, no divórcio ou no fim da união estável, a locação residencial continua com quem ficar no imóvel; o fiador pode se exonerar em 30 dias e ainda responde por 120 dias depois de notificar o locador.",
+   "lei": "Lei 8.245/1991, art. 12",
+   "arts": [
+    "12"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias",
+    "120 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-subloc",
+   "t": "Ceder, sublocar ou emprestar o imóvel depende de consentimento prévio e escrito do locador.",
+   "lei": "Lei 8.245/1991, art. 13",
+   "arts": [
+    "13"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-acordo",
+   "t": "Locador e locatário podem, de comum acordo, fixar novo valor de aluguel e mudar a cláusula de reajuste.",
+   "lei": "Lei 8.245/1991, art. 18",
+   "arts": [
+    "18"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-rev",
+   "t": "Sem acordo, depois de 3 anos de vigência do contrato ou do último acordo, qualquer das partes pode pedir a revisão judicial do aluguel para ajustá-lo ao preço de mercado.",
+   "lei": "Lei 8.245/1991, art. 19",
+   "arts": [
+    "19"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-locador",
+   "t": "O locador deve entregar o imóvel em condições de uso, garantir o uso pacífico, responder pelos defeitos anteriores à locação, dar recibo discriminado e pagar as despesas extraordinárias de condomínio.",
+   "lei": "Lei 8.245/1991, art. 22",
+   "arts": [
+    "22"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-locat",
+   "t": "O locatário deve pagar o aluguel e os encargos em dia, devolver o imóvel no estado em que recebeu, não mudar a forma do imóvel sem consentimento escrito, pagar as despesas ordinárias de condomínio e permitir a vistoria com dia e hora combinados.",
+   "lei": "Lei 8.245/1991, art. 23",
+   "arts": [
+    "23"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-pref",
+   "t": "Na venda do imóvel alugado, o locatário tem preferência para comprar em igualdade de condições, e o locador deve comunicar a ele as condições do negócio.",
+   "lei": "Lei 8.245/1991, art. 27",
+   "arts": [
+    "27"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-pref30",
+   "t": "O direito de preferência acaba se o locatário não aceitar a proposta por inteiro em 30 dias.",
+   "lei": "Lei 8.245/1991, art. 28",
+   "arts": [
+    "28"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-gar",
+   "t": "As garantias da locação são caução, fiança, seguro de fiança e cessão fiduciária de quotas de fundo de investimento; é proibido exigir mais de uma no mesmo contrato.",
+   "lei": "Lei 8.245/1991, art. 37",
+   "arts": [
+    "37"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-caucao",
+   "t": "A caução em dinheiro não pode passar de 3 meses de aluguel e fica depositada em poupança, revertendo os rendimentos ao locatário.",
+   "lei": "Lei 8.245/1991, art. 38, § 2º",
+   "arts": [
+    "38"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-30m",
+   "t": "No contrato escrito de 30 meses ou mais, a locação termina no fim do prazo, sem necessidade de aviso; se o locatário continuar por mais de 30 dias sem oposição, o contrato passa a ser por prazo indeterminado e o locador pode pedir o imóvel com 30 dias para a desocupação.",
+   "lei": "Lei 8.245/1991, art. 46",
+   "arts": [
+    "46"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 meses",
+    "30 dias",
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-menos30",
+   "t": "No contrato de menos de 30 meses, a locação se prorroga sozinha por prazo indeterminado e o locador só retoma o imóvel nos casos da lei, como uso próprio ou de familiar, obras aprovadas ou locação que já passa de 5 anos.",
+   "lei": "Lei 8.245/1991, art. 47",
+   "arts": [
+    "47"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 meses",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-renov",
+   "t": "O locatário de imóvel comercial tem direito à renovação quando o contrato é escrito e por prazo determinado, os contratos somam no mínimo 5 anos e ele explora o mesmo ramo há 3 anos; a ação deve ser proposta entre 1 ano e 6 meses antes do fim do contrato.",
+   "lei": "Lei 8.245/1991, art. 51",
+   "arts": [
+    "51"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos",
+    "3 anos",
+    "1 ano",
+    "6 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-indet",
+   "t": "Na locação não residencial por prazo indeterminado, o locador pode pedir o imóvel por escrito, com 30 dias para a desocupação.",
+   "lei": "Lei 8.245/1991, art. 57",
+   "arts": [
+    "57"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "30 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-liminar",
+   "t": "Em alguns casos, como a falta de pagamento em contrato sem garantia, o juiz pode dar liminar para desocupação em 15 dias, desde que o locador preste caução de 3 meses de aluguel.",
+   "lei": "Lei 8.245/1991, art. 59, § 1º",
+   "arts": [
+    "59"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias",
+    "3 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "l-purga",
+   "t": "Na ação de despejo por falta de pagamento, o locatário e o fiador evitam a rescisão pagando o débito atualizado em 15 dias, contados da citação; essa saída não vale se já foi usada nos 24 meses anteriores.",
+   "lei": "Lei 8.245/1991, art. 62",
+   "arts": [
+    "62"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias",
+    "24 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-ext",
+   "t": "Quem possui um imóvel como seu por 15 anos, sem interrupção nem oposição, adquire a propriedade, mesmo sem título e boa-fé; o prazo cai para 10 anos se a pessoa mora no imóvel ou fez nele obras ou serviços produtivos.",
+   "lei": "CC, art. 1.238",
+   "arts": [
+    "1.238"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 anos",
+    "10 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-rural",
+   "t": "Quem não é dono de outro imóvel e possui por 5 anos área rural de até 50 hectares, tornando-a produtiva com o seu trabalho ou o da família e morando nela, adquire a propriedade.",
+   "lei": "CC, art. 1.239",
+   "arts": [
+    "1.239"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos",
+    "50 hectares"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-urb",
+   "t": "Quem possui por 5 anos, sem oposição, área urbana de até 250 m², usando-a para morar com a família, adquire a propriedade, desde que não seja dono de outro imóvel urbano ou rural.",
+   "lei": "CC, art. 1.240",
+   "arts": [
+    "1.240"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos",
+    "250 m²"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-fam",
+   "t": "Quem fica por 2 anos, sem oposição, na posse direta e exclusiva de imóvel urbano de até 250 m² que dividia com ex-cônjuge ou ex-companheiro que abandonou o lar, usando-o para morar, adquire a propriedade integral, desde que não tenha outro imóvel.",
+   "lei": "CC, art. 1.240-A",
+   "arts": [
+    "1.240-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 anos",
+    "250 m²"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-ord",
+   "t": "Quem possui o imóvel por 10 anos com justo título e boa-fé adquire a propriedade; o prazo é de 5 anos se o imóvel foi comprado com registro depois cancelado e o possuidor mora nele ou fez investimentos de interesse social e econômico.",
+   "lei": "CC, art. 1.242",
+   "arts": [
+    "1.242"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "10 anos",
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "usu-soma",
+   "t": "Para completar o prazo da usucapião, o possuidor pode somar à sua a posse dos antecessores, desde que todas sejam contínuas e pacíficas.",
+   "lei": "CC, art. 1.243",
+   "arts": [
+    "1.243"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "promessa",
+   "t": "A promessa de compra e venda sem cláusula de arrependimento, registrada no Cartório de Registro de Imóveis, dá ao comprador direito real à aquisição do imóvel.",
+   "lei": "CC, art. 1.417",
+   "arts": [
+    "1.417"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "adjud",
+   "t": "O promitente comprador pode exigir do vendedor a escritura definitiva e, se houver recusa, pedir ao juiz a adjudicação do imóvel.",
+   "lei": "CC, art. 1.418",
+   "arts": [
+    "1.418"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arras",
+   "t": "Se quem deu o sinal não cumpre o contrato, a outra parte pode desfazê-lo e ficar com o valor; se quem recebeu o sinal é que não cumpre, devolve o sinal mais o equivalente, com correção e juros.",
+   "lei": "CC, art. 418",
+   "arts": [
+    "418"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "arras-arrep",
+   "t": "Se o contrato prevê direito de arrependimento, o sinal serve só de indenização: quem deu perde o valor e quem recebeu devolve em dobro, sem indenização a mais.",
+   "lei": "CC, art. 420",
+   "arts": [
+    "420"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "vicio-im",
+   "t": "O comprador pode rejeitar a coisa ou pedir abatimento do preço por defeito oculto que a torne imprópria ao uso ou diminua o seu valor; para imóveis, o prazo é de 1 ano, contado da entrega.",
+   "lei": "CC, arts. 441 e 445",
+   "arts": [
+    "441",
+    "445"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 ano"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cond-div",
+   "t": "Qualquer dos donos de um bem em comum pode exigir a divisão a qualquer tempo; o acordo para manter o bem indiviso não pode passar de 5 anos.",
+   "lei": "CC, art. 1.320",
+   "arts": [
+    "1.320"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "cond-venda",
+   "t": "Se o bem em comum não pode ser dividido e nenhum dos donos fica com ele, o bem é vendido e o valor repartido, com preferência para o condômino em igualdade de oferta.",
+   "lei": "CC, art. 1.322",
+   "arts": [
+    "1.322"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fiador-ordem",
+   "t": "O fiador cobrado pode exigir, até a contestação, que primeiro sejam executados os bens do devedor.",
+   "lei": "CC, art. 827",
+   "arts": [
+    "827"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Em contrato de locação é comum o fiador renunciar a esse benefício; conferir o contrato.",
+   "status": "ok"
+  },
+  {
+   "id": "fiador-sai",
+   "t": "O fiador de fiança sem prazo determinado pode se exonerar quando quiser, mas continua responsável por 60 dias depois de notificar o credor.",
+   "lei": "CC, art. 835",
+   "arts": [
+    "835"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "60 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "atraso",
+   "t": "Na compra de imóvel na planta, a entrega em até 180 dias corridos depois da data do contrato não gera multa nem rescisão, se isso estiver pactuado de forma clara e destacada; passado esse prazo, o comprador que não deu causa ao atraso pode desfazer o contrato e receber tudo o que pagou, mais a multa, em até 60 dias, ou manter o contrato e receber indenização de 1% do valor pago por mês de atraso.",
+   "lei": "Lei 4.591/1964, art. 43-A",
+   "arts": [
+    "43-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "180 dias",
+    "60 dias",
+    "1%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "distrato",
+   "t": "No distrato ou na rescisão por falta de pagamento do comprador de imóvel na planta, ele recebe de volta o que pagou, com correção, descontadas a comissão de corretagem e a multa de até 25% do valor pago, que pode chegar a 50% quando a obra está em patrimônio de afetação.",
+   "lei": "Lei 4.591/1964, art. 67-A",
+   "arts": [
+    "67-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "25%",
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "distrato-7",
+   "t": "Quando o contrato de imóvel na planta é assinado em estande de vendas ou fora da sede da incorporadora, o comprador pode se arrepender em 7 dias e receber de volta tudo o que pagou.",
+   "lei": "Lei 4.591/1964, art. 67-A, § 10",
+   "arts": [
+    "67-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "7 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "perda-parc",
+   "t": "Na compra parcelada de imóvel, é nula a cláusula que faz o comprador perder todas as parcelas pagas por causa do inadimplemento.",
+   "lei": "CDC, art. 53",
+   "arts": [
+    "53"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-extrajudicial",
+   "assunto": "Usucapião e adjudicação em cartório (Lei 6.015/1973, arts. 216-A e 216-B)",
+   "porque": "Não lida na fonte."
+  },
+  {
+   "id": "p-loteamento",
+   "assunto": "Distrato de lote (Lei 6.766/1979, art. 32-A)",
+   "porque": "Não lida na fonte."
+  }
+ ]
+}
