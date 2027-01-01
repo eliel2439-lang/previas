@@ -68,11 +68,24 @@ AREAS = [('familia-e-sucessoes', r'familia|divorcio|pensao|guarda|inventario|her
          ('previdenciario', r'previdenci|\binss\b|aposentadoria|\bbpc\b|\bloas\b'), ('bancario', r'bancari|revisional|juros|financiamento|superendivid'),
          ('imobiliario', r'imobiliari|imove|usucapi|condomin|aluguel'), ('transito', r'transito|\bcnh\b|multas'),
          ('empresarial', r'empresarial|empresas|societari|marcas|licitac'), ('saude', r'saude|erro medico')]
+# Areas ditas com todas as letras (nome + descricao). Mais de uma = o site junta os segmentos (junta.py); a primeira e a principal.
+FORTES = [('familia-e-sucessoes', r'(?<!sua )(?<!da )(?<!uma )(?<!em )\bfamilia\b|familiarista|divorcio|inventario|pensao aliment|guarda (?:de|dos|e|compart)|\bsucess(?:oes|orio)'),
+          ('trabalhista', r'trabalhist|direito do trabalho'), ('tributario', r'tributari|imposto de renda|\birpf\b'), ('consumidor', r'consumidor|consumerist'),
+          ('criminal', r'criminal|\bpenal\b'), ('previdenciario', r'previdenci|\binss\b|aposentadoria|\bbpc\b|\bloas\b'), ('bancario', r'\bbancari[oa]s?\b|superendivid|revisional'),
+          ('imobiliario', r'imobiliari|usucapi|condominial'), ('transito', r'\btransito\b(?! em julgado)|\bcnh\b'), ('empresarial', r'empresarial|societari'),
+          ('saude', r'direito (?:da|a|medico e da) saude|plano de saude|planos de saude|direito medico|erro medico')]
+def fortes(t): return [x for _, x in sorted((m.start(), a) for a, rx in FORTES for m in [re.search(rx, norm(t))] if m)]
 if A.modelo: modelo = A.modelo
 else:
-    achou = sorted((m.start(), a) for a, rx in AREAS for m in [re.search(rx, norm(A.desc) or norm(nome))] if m)
-    modelo = achou[0][1] if achou else 'geral'
-    if not achou and A.desc == '': avisos.append('sem descrição do Google: modelo geral')
+    varias = list(dict.fromkeys(fortes(nome) + fortes(A.desc)))
+    if varias:
+        if len(varias) > 4: avisos.append('atende %d áreas; o site juntou as 4 primeiras: %s' % (len(varias), ', '.join(varias[:4])))
+        elif len(varias) > 1: avisos.append('o site juntou os segmentos: ' + ', '.join(varias))
+        modelo = '+'.join(varias[:4])
+    else:
+        achou = sorted((m.start(), a) for a, rx in AREAS for m in [re.search(rx, re.sub(r'\b(?:sua|sua propria|uma|em|minha) familia\b', '', norm(A.desc)) or norm(nome))] if m)
+        modelo = achou[0][1] if achou else 'geral'
+        if not achou and A.desc == '': avisos.append('sem descrição do Google: modelo geral')
 # ---------- endereco ----------
 ABR = [(r'\bR\.\s*', 'Rua '), (r'\bAv\.\s*', 'Avenida '), (r'\bAl\.\s*', 'Alameda '), (r'\bTv\.\s*', 'Travessa '), (r'\bP[çc]a?\.\s*', 'Praça '),
        (r'\bEstr\.\s*', 'Estrada '), (r'\bRod\.\s*', 'Rodovia '), (r'\bDr\.\s*', 'Doutor '), (r'\bDra\.\s*', 'Doutora '), (r'\bProf\.\s*', 'Professor '),
