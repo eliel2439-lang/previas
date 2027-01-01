@@ -1,6 +1,7 @@
 ---
 name: site-completo
 description: Faz o site de um cliente da ES do começo ao fim, no PADRÃO DOS SITES DO ELIEL (menu à vista, faixas na cor da logo, quadros com foto, quem atende com foto grande, mapa, rodapé completo) - monta os dados e o SEO, reescreve os textos para o cliente, tira a cor e a fonte da logo, varia peças, formatos das páginas internas e uma biblioteca de efeitos do 21st sem sair do padrão, páginas de cidade com distância e fórum reais, fotos e textos variados por banco já visto, roda as 11 conferências, 10 tamanhos de tela, revisão de texto obrigatória, nota de design e conferência de gosto, e entrega o zip com prints e a prévia no ar; com o domínio, a versão no ar com endereços de verdade, fotos baixadas, cliques medidos e nota do Google acima de 90. Use sempre que o Eliel mandar formulário, print, cartão ou dados de um cliente pedindo o site, "faz o site completo", "monta o site", ou para um site não sair igual aos outros.
+---
 
 # Site completo (ES Soluções Digitais)
 
