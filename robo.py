@@ -15,6 +15,7 @@ PID = re.sub(r'[^a-z0-9-]', '', str(P.get('pedido', '')).lower())[:40] or ('p' +
 ITEM = P['item'] if isinstance(P['item'], dict) else json.loads(P['item'])
 ORIGEM = str(P.get('origem', ''))[:60] or 'Extensão'
 DESC = re.sub(r'\s+', ' ', str(P.get('desc', '') or ''))[:800]          # descrição do perfil do Google (escolhe a área)
+SEG = re.sub(r'\s+', ' ', str(P.get('segmento', '') or ''))[:200]          # o que o vendedor escreveu junto do número (se disser a área, ela manda)
 FOTO_WA = str(P.get('foto_wa', '') or '')                                  # foto de perfil do WhatsApp, enviada pela extensão (fila/<pedido>.jpg)
 FOTOS_G = [u for u in (P.get('fotos_google') or []) if isinstance(u, str) and u.startswith('https://')][:4]
 if FOTO_WA and not re.fullmatch(r'fila/[a-z0-9-]+\.jpg', FOTO_WA): FOTO_WA = ''
@@ -134,7 +135,7 @@ def escolhe_foto():
     return '', ''
 FOTO_DE, FOTO = escolhe_foto()
 
-extra = (['--desc', DESC] if DESC else []) + (['--foto', FOTO] if FOTO else [])
+extra = (['--desc', DESC] if DESC else []) + (['--seg=' + SEG] if SEG else []) + (['--foto', FOTO] if FOTO else [])
 rc, o = roda(['python3', 'cliente.py', json.dumps(ITEM, ensure_ascii=False), '--origem', ORIGEM, '--pasta', '/tmp/clientes'] + extra)
 arq = re.search(r'^ARQUIVO (.+)$', o, re.M)
 if rc or not arq: falha('ficha do cliente: ' + (o.strip().splitlines() or ['?'])[-1][:150])

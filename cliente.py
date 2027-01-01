@@ -6,7 +6,7 @@
 import re, sys, json, os, csv, unicodedata, argparse, urllib.parse
 KIT = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
-ap.add_argument('painel'); ap.add_argument('--foto'); ap.add_argument('--desc', default=''); ap.add_argument('--genero'); ap.add_argument('--modelo')
+ap.add_argument('painel'); ap.add_argument('--foto'); ap.add_argument('--desc', default=''); ap.add_argument('--seg', default=''); ap.add_argument('--genero'); ap.add_argument('--modelo')
 ap.add_argument('--pessoa'); ap.add_argument('--curta'); ap.add_argument('--marca'); ap.add_argument('--escritorio', action='store_true')
 ap.add_argument('--origem', default=''); ap.add_argument('--tel'); ap.add_argument('--pasta', default='/home/claude/clientes')
 ap.add_argument('--previas', default=os.environ.get('PREVIAS', '/home/claude/previas'))
@@ -77,7 +77,7 @@ FORTES = [('familia-e-sucessoes', r'(?<!sua )(?<!da )(?<!uma )(?<!em )\bfamilia\
 def fortes(t): return [x for _, x in sorted((m.start(), a) for a, rx in FORTES for m in [re.search(rx, norm(t))] if m)]
 if A.modelo: modelo = A.modelo
 else:
-    varias = list(dict.fromkeys(fortes(nome) + fortes(A.desc)))
+    varias = list(dict.fromkeys(fortes(A.seg) or fortes(nome) + fortes(A.desc)))   # --seg: o que o vendedor escreveu no pedido manda
     if varias:
         if len(varias) > 4: avisos.append('atende %d áreas; o site juntou as 4 primeiras: %s' % (len(varias), ', '.join(varias[:4])))
         elif len(varias) > 1: avisos.append('o site juntou os segmentos: ' + ', '.join(varias))
