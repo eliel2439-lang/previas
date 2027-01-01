@@ -20,3 +20,10 @@ Só leitura: nenhuma skill foi instalada nem executada. As skills foram lidas pe
 - Projuris, Easyjur, Conjur, Jus: palavra-chave no título e no primeiro parágrafo, responder logo na abertura, 800 a 2.000 palavras, linguagem do cliente e não do colega, tema que importa para o cliente, exemplos práticos, Provimento 205/2021.
 ## O que não deu para confirmar
 Blogs de advogado brasileiros que de fato ranqueiam (sem ferramenta de posição); o texto integral do Provimento 205/2021; o interior das skills (só a descrição).
+
+## Skills de tirar cara de IA do texto (01/jan/2027, só leitura)
+- stop-slop (hardikpandya): corta abertura de aquecimento, muleta de ênfase, jargão, advérbio, declaração vaga e metacomentário; evita contraste binário, lista de negação, frase picada, falsa agência e voz passiva; nota em 5 eixos, revisa abaixo de 35 de 50.
+- anti-slop-writing (adewale): "detalhe concreto vence importância inflada"; o lint é só triagem; o próprio projeto mede excesso de apontamento e admite que não provou melhora geral (os textos ficaram mais longos).
+- unslop (theclaymethod): auditoria primeiro, reescrita só quando pedida; a página pública não mostra o catálogo.
+- Reportagens brasileiras sobre texto de IA: travessão, oposições, frases curtas em série, estrutura igual, excesso de conectivos ("além disso", "em suma", "vale ressaltar", "dessa forma").
+Virou: `scripts/escrita_ia.py` e `dados/escrita-ia.json`, com as categorias adaptadas ao português e ao texto jurídico, em duas passadas. Não entrou: proibir todo advérbio e toda voz passiva (em português e em texto de lei isso piora), e nota subjetiva de "autenticidade".

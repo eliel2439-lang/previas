@@ -20,7 +20,8 @@ Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-f
 - `dados/fatos/<area>.json`: as fichas (fato em palavras simples, lei com número, link da fonte oficial, data da leitura, números com unidade, cuidado) e as `pendencias` (o que não foi conferido e não entra).
 - `dados/regras.json`: limites de repetição, formatos, palavras barradas pela OAB, frases de texto pronto.
 - `referencias/pesquisa.md`: o que foi estudado (skills, Google, estudos) e o que virou regra.
-- `scripts/pauta.py`, `scripts/conferir.py`, `scripts/comum.py`.
+- `dados/escrita-ia.json`: os vícios de escrita de IA em português, por categoria.
+- `scripts/pauta.py`, `scripts/conferir.py`, `scripts/duvidas.py`, `scripts/escrita_ia.py`, `scripts/comum.py`.
 Áreas prontas: **familia** (21 artigos, 73 fatos).
 
 ## Passo a passo (a pasta da skill na conta é só leitura: copiar antes)
@@ -33,6 +34,21 @@ python3 scripts/conferir.py $S                            # repete até SEM PONT
 python3 scripts/conferir.py $S --fechar                   # OBRIGATÓRIO: grava a impressão digital; depois commit e push do kit
 ```
 Sai `artigos-para-o-site.json` (rota, título, descrição, resumo, HTML com resumo, exemplos, perguntas e fontes oficiais, perguntas para os dados estruturados) e `conferencia.md`. Artigo que não passa em 3 voltas fica de fora e vira ponto aberto, com o motivo. Sai também `perguntas-para-o-advogado.md` (ver "Na prática do escritório").
+
+## Dúvidas reais do cliente (antes da pauta, quando der)
+Os artigos ficam melhores e mais diferentes de um site para outro quando respondem o que as pessoas DAQUELE cliente perguntam. Coleta, com a extensão do Chrome, na aba que o Eliel já tem aberta:
+1. **Perfil do Google do cliente:** a parte de perguntas e respostas e as avaliações que trazem uma dúvida ou um assunto ("me ajudou no inventário da minha mãe" vira "inventário de mãe falecida").
+2. **Search Console, com o site no ar há 28 dias ou mais:** Desempenho, consultas, ordenadas por impressões; pegar as que são pergunta ou assunto jurídico.
+3. **O que o advogado contou** no formulário ou na conversa ("o que mais chega é pensão atrasada").
+Gravar em `duvidas-reais.json` como `[{"texto": "...", "fonte": "perfil-google | avaliacao | search-console | advogado", "vezes": N}]`, só o ASSUNTO em palavras minhas: sem nome de pessoa, sem copiar avaliação, nada disso vai para o kit. WhatsApp do cliente não é fonte.
+```
+python3 scripts/duvidas.py $S/duvidas-reais.json --area familia --saida $S     # antes do pauta.py
+```
+A pauta passa a escolher primeiro os artigos com dúvida real, dá o ângulo que combina com ela e leva até 5 dúvidas por artigo; a conferência cobra que pelo menos 2 sejam respondidas em subtítulo ou em pergunta rápida. O que não casa com nenhum artigo sai em `duvidas-sem-artigo.md`: é candidato a artigo novo no mapa, e só entra depois de ter ficha conferida na fonte. Sem dúvidas reais, tudo funciona como antes.
+
+## Cara de IA: diagnóstico em duas passadas
+`scripts/escrita_ia.py` (roda dentro do `conferir.py`; sozinho: `python3 scripts/escrita_ia.py artigo.md`). Primeira passada: aponta o trecho e a categoria. Segunda: eu reescrevo SÓ o que foi apontado e rodo de novo. Categorias, em português (lista em `dados/escrita-ia.json`): abertura de aquecimento, importância vaga, metacomentário, vocabulário de texto pronto, falsa agência, fecho genérico, certeza sem base ("sempre terá direito", "automaticamente": em texto de lei isso também é risco de afirmar demais), contraste decorativo ("não é X, é Y"), frases picadas em sequência, pergunta e resposta no meio do parágrafo, conectivos demais, advérbios em -mente demais, listas de três em excesso e ritmo igual. Trecho GRAVE tira 3 pontos; aviso tira 1.
+Cuidados: a lista é triagem, quem decide sou eu; tirar um vício não pode criar outro (não trocar "vale ressaltar" por "cabe lembrar"); o conserto é dizer o fato, não achar sinônimo. Vício novo que o Eliel apontar entra em `dados/escrita-ia.json`.
 
 ## Como escrever cada artigo
 ```
@@ -99,4 +115,6 @@ Ordem num site novo: `pauta.py` → escrever → `conferir.py` → `fazer.py` da
 - Mapas e fichas das outras 11 áreas (uma área por vez, com leitura na fonte).
 - Família: 3 pendências abertas (divórcio em cartório com filhos menores, medidas da alienação parental, data de vigência da Lei 15.479/2026).
 - Um site inteiro com os 12 artigos ainda não foi escrito: o teste completo levou 1 artigo.
-- Imagens dentro do artigo e volume de busca por ferramenta não existem aqui.
+- A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade (só o casamento com o mapa foi testado, com dúvidas de exemplo).
+- O diagnóstico de cara de IA foi calibrado em 2 artigos bons e 1 texto ruim de propósito; pode deixar passar vício que não está na lista.
+- Imagens dentro do artigo não existem aqui.

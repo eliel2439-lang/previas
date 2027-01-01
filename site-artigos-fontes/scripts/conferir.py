@@ -4,6 +4,7 @@ uso: python3 scripts/conferir.py S [--fechar]     (--fechar grava no kit a impre
 import sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
+import escrita_ia
 S = sys.argv[1]; FECHAR = '--fechar' in sys.argv; PT = le(os.path.join(S, 'pauta.json')); C = PT['cliente']; R = regras()
 ESPECIAIS = ('em poucas palavras', 'perguntas rapidas', 'na pratica do escritorio')
 def leis_do_texto(t):
@@ -56,6 +57,12 @@ for A in PT['artigos']:
     if not (3 <= len(qs) <= 5): falha('unico', 4, 'falta o bloco final "Perguntas rápidas" com 3 a 5 perguntas em negrito e resposta curta')
     if any(len(palavras(r_)) > 60 for _, r_ in qs): falha('unico', 2, 'resposta com mais de 60 palavras nas perguntas rápidas')
     if cab.get('angulo') != str(A['angulo_n']) or cab.get('formato') != A['formato']: falha('unico', 4, f'cabeçalho sem o ângulo e o formato da pauta (angulo: {A["angulo_n"]} · formato: {A["formato"]})')
+    dr = A.get('duvidas_reais') or []
+    if dr:
+        import duvidas as _dv
+        alvo = chave(' '.join(b['h2'] for b in hs) + ' ' + ' '.join(q for q, _ in qs))
+        resp = [d for d in dr if len({w for w in _dv.termos(d) if w in alvo}) >= max(2, len(_dv.termos(d)) // 2)]
+        if len(resp) < min(2, len(dr)): falha('unico', 4, f'responde {len(resp)} das {len(dr)} dúvidas reais do cliente em subtítulo ou pergunta rápida (mínimo {min(2, len(dr))}): ' + ' | '.join(d for d in dr if d not in resp)[:200])
     pra = (C.get('pratica') or {}).get(A['id'])
     if pra and not bloco('na pratica do escritorio'): falha('unico', 5, 'o advogado respondeu sobre este assunto e falta o bloco "Na prática do escritório"')
     if not pra and bloco('na pratica do escritorio'): item['travas'].append('"Na prática do escritório" sem resposta do advogado: experiência inventada')
@@ -70,8 +77,10 @@ for A in PT['artigos']:
     kt = ' ' + chave(txt + ' ' + t + ' ' + d) + ' '
     for w in R['oab']:
         if ' ' + chave(w) + ' ' in kt: item['travas'].append(f'OAB: "{w}"')
-    ia = [w for w in R['cara_de_ia'] if ' ' + chave(w) + ' ' in kt]
-    if ia: falha('escrita', min(9, 3 * len(ia)), 'frase de texto pronto: ' + ', '.join(ia))
+    diag = escrita_ia.diagnostico(corpo, B); item['escrita_ia'] = diag
+    gr = [a for a in diag if a['grave']]; av = [a for a in diag if not a['grave']]
+    if gr: falha('escrita', min(12, 3 * len(gr)), f'cara de IA, {len(gr)} trechos para reescrever: ' + ' | '.join(f"[{a['cat']}] {a['trecho'][:90]}" for a in gr[:6]))
+    if av: falha('escrita', min(4, len(av)), 'cara de IA, avisos: ' + ' | '.join(f"[{a['cat']}] {a['como']}" for a in av[:4]))
     if '—' in corpo or ' – ' in corpo: falha('escrita', 3, 'travessão no texto')
     frases = [f_ for f_ in re.split(r'(?<=[.!?])\s+', re.sub(r'\n+', ' ', txt)) if palavras(f_)]
     media = sum(len(palavras(f_)) for f_ in frases) / max(1, len(frases)); item['media_frase'] = round(media, 1)

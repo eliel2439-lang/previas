@@ -84,6 +84,7 @@
     "quem tem bens para dividir e quer entender a escritura"
    ],
    "chaves": [
+    "cartorio",
     "divorc"
    ]
   },
@@ -152,8 +153,8 @@
     "quem mora junto sem casar e quer saber o que é dos dois"
    ],
    "chaves": [
-    "partilha",
-    "bens"
+    "bens",
+    "partilha"
    ]
   },
   {
@@ -186,9 +187,9 @@
     "quem tem empresa ou patrimônio anterior ao casamento"
    ],
    "chaves": [
-    "regime",
+    "casamento",
     "pacto",
-    "casamento"
+    "regime"
    ]
   },
   {
@@ -267,8 +268,12 @@
     "quem precisa organizar férias, feriados e datas"
    ],
    "chaves": [
-    "visita",
-    "conviv"
+    "avo",
+    "conviv",
+    "neto",
+    "ver meu filho",
+    "ver o filho",
+    "visita"
    ]
   },
   {
@@ -303,8 +308,8 @@
     "quem cuida sozinho dos filhos e não recebe nada"
    ],
    "chaves": [
-    "pens",
-    "aliment"
+    "aliment",
+    "pens"
    ]
   },
   {
@@ -335,9 +340,9 @@
     "quem quer saber quando a obrigação termina"
    ],
    "chaves": [
-    "revis",
     "exoner",
-    "pens"
+    "pens",
+    "revis"
    ]
   },
   {
@@ -370,8 +375,8 @@
     "quem quer o desconto direto na folha"
    ],
    "chaves": [
-    "execu",
     "atras",
+    "execu",
     "pens"
    ],
    "grupo": "cobranca"
@@ -474,6 +479,7 @@
     "herdeiros que deixaram o prazo passar"
    ],
    "chaves": [
+    "cartorio inventario",
     "inventar"
    ]
   },
@@ -542,8 +548,10 @@
     "quem quer entender a ordem entre os parentes"
    ],
    "chaves": [
+    "aliment",
     "avo",
-    "aliment"
+    "avo paga",
+    "avos pagam"
    ]
   },
   {
@@ -615,7 +623,9 @@
    ],
    "chaves": [
     "execu",
-    "pris"
+    "preso",
+    "pris",
+    "prisao"
    ]
   },
   {
@@ -648,8 +658,8 @@
     "quem não tem herdeiros necessários"
    ],
    "chaves": [
-    "testament",
-    "planejamento sucess"
+    "planejamento sucess",
+    "testament"
    ]
   },
   {
@@ -684,8 +694,9 @@
     "o casal que quer se organizar em vida"
    ],
    "chaves": [
-    "uniao estavel",
-    "heranc"
+    "companheir",
+    "heranc",
+    "uniao estavel"
    ]
   },
   {
@@ -718,9 +729,10 @@
     "quem já casou nesse regime e quer mudar"
    ],
    "chaves": [
-    "regime",
+    "70 anos",
+    "idos",
     "pacto",
-    "idos"
+    "regime"
    ]
   },
   {
@@ -754,9 +766,9 @@
     "familiares que acolheram a criança"
    ],
    "chaves": [
-    "violenc",
     "maria da penha",
-    "medida protetiva"
+    "medida protetiva",
+    "violenc"
    ]
   }
  ]
