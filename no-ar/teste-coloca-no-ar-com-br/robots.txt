@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teste-coloca-no-ar.com.br/sitemap.xml
