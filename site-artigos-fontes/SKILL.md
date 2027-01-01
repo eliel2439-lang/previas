@@ -4,61 +4,80 @@ description: Escreve os artigos do blog do site de um cliente da ES (advocacia) 
 ---
 # Artigos dos sites (ES Soluções Digitais)
 
-## A ideia, em três linhas
-O que se guarda e se reaproveita é a PESQUISA (fichas de fatos lidas na fonte oficial), nunca o texto pronto. Cada artigo é escrito de novo para cada cliente, com os dados dele. Artigo igual em vários sites é o que o Google trata como conteúdo em massa; por isso existe a medida de parecido.
+## A ideia
+O que se guarda e se reaproveita é a PESQUISA (fichas de fatos lidas na fonte oficial), nunca o texto pronto. Cada artigo é escrito de novo para cada cliente.
+
+## REGRA FIXA: nada se repete entre sites
+O assunto pode ser o mesmo (todo advogado de família precisa falar de pensão). O que NUNCA se repete de um site para outro:
+1. **O conjunto de artigos.** O mapa tem mais artigos do que um site leva (Família: 21; cada site leva 12). A pauta escolhe primeiro os ligados aos serviços do cliente e depois os MENOS usados em outros sites.
+2. **O ângulo e o formato.** Cada artigo tem 3 ângulos (para quem o texto fala) e há 5 formatos (guia, passo a passo, situações, dúvidas, certo e errado). A pauta dá a cada site um par que nenhum outro site usou naquele artigo. São 15 pares por artigo; quando acabarem, a pauta avisa e é hora de criar ângulos novos no mapa.
+3. **Título, abertura, subtítulos e texto.** A conferência trava o artigo se o título passar de 60% igual, os subtítulos de 50%, a abertura de 30% ou o texto de 30% em relação ao mesmo artigo de QUALQUER outro site. Dentro do mesmo site, dois artigos não passam de 25% iguais.
+4. **Uma busca, um artigo por site.** Dois artigos do mesmo grupo (ex.: pensão atrasada e prisão por pensão) nunca vão para o mesmo site: várias páginas para variações da mesma busca é o que o Google chama de conteúdo em massa.
+Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-feitos/<area>/<artigo>.json` só códigos (do texto, da abertura, dos subtítulos, do título, o ângulo e o formato), sem texto e sem dado de cliente. Sem o `--fechar` a regra não enxerga aquele site: fechar é obrigatório em todo site entregue. O mesmo cliente refeito mantém o ângulo e o formato dele.
 
 ## O que tem aqui
-- `dados/mapa/<area>.json`: os artigos da área. Um principal (guia) e os de apoio, cada um com UMA busca, o título base, as perguntas que responde, os fatos que pode usar e os artigos vizinhos para onde liga.
-- `dados/fatos/<area>.json`: as fichas. Cada fato tem o texto em palavras simples, a lei com número, o link da fonte oficial, a data em que foi lido, os números com unidade e um cuidado, quando há. No fim, as `pendencias`: o que NÃO foi conferido e por isso não entra em artigo.
-- `dados/regras.json`: palavras barradas pela OAB, frases de texto pronto e o limite de parecido (35%).
+- `dados/mapa/<area>.json`: os artigos da área (busca, título base, perguntas, fatos, vizinhos, ângulos, grupo, palavras que ligam ao serviço do cliente).
+- `dados/fatos/<area>.json`: as fichas (fato em palavras simples, lei com número, link da fonte oficial, data da leitura, números com unidade, cuidado) e as `pendencias` (o que não foi conferido e não entra).
+- `dados/regras.json`: limites de repetição, formatos, palavras barradas pela OAB, frases de texto pronto.
+- `referencias/pesquisa.md`: o que foi estudado (skills, Google, estudos) e o que virou regra.
 - `scripts/pauta.py`, `scripts/conferir.py`, `scripts/comum.py`.
-Áreas prontas: **familia** (14 artigos). As outras áreas ainda não têm mapa nem fichas.
+Áreas prontas: **familia** (21 artigos, 70 fatos).
 
 ## Passo a passo (a pasta da skill na conta é só leitura: copiar antes)
 ```
 [ -d /home/claude/site-artigos ] || cp -r <pasta desta skill> /home/claude/site-artigos
 cd /home/claude/site-artigos; S=/home/claude/sites/<cliente>/artigos-do-blog
-python3 scripts/pauta.py entrada.json --saida $S          # a mesma entrada.json da site-completo
-#   eu escrevo cada artigo em $S/artigos/<id>.md
+python3 scripts/pauta.py entrada.json --saida $S          # a mesma entrada.json da site-completo; [--quantos 12]
+#   eu escrevo cada artigo em $S/artigos/<id>.md, seguindo o ângulo e o formato da pauta
 python3 scripts/conferir.py $S                            # repete até SEM PONTO ABERTO (no máximo 3 voltas por artigo)
-python3 scripts/conferir.py $S --fechar                   # grava no kit a impressão digital dos aprovados
+python3 scripts/conferir.py $S --fechar                   # OBRIGATÓRIO: grava a impressão digital; depois commit e push do kit
 ```
-Sai `artigos-para-o-site.json` (rota, título, descrição, resumo, HTML, perguntas para os dados estruturados, fontes) e `conferencia.md`. Artigo que não passa em 3 voltas fica de fora e vira ponto aberto no resumo, com o motivo.
+Sai `artigos-para-o-site.json` (rota, título, descrição, resumo, HTML com resumo, exemplos, perguntas e fontes oficiais, perguntas para os dados estruturados) e `conferencia.md`. Artigo que não passa em 3 voltas fica de fora e vira ponto aberto, com o motivo. Sai também `perguntas-para-o-advogado.md` (ver "Na prática do escritório").
 
 ## Como escrever cada artigo
-Formato do arquivo:
 ```
 ---
-titulo: (30 a 65 letras, com as palavras da busca)
+titulo: (30 a 65 letras, com as palavras da busca; diferente do título base e de qualquer outro site)
 descricao: (110 a 160 letras)
 resumo: (uma frase para o quadro do artigo)
 autor: Nome do advogado, OAB/UF 000.000
 revisado: AAAA-MM
+angulo: (número da pauta)
+formato: (da pauta)
 ---
-Abertura de 2 a 4 linhas que já responde à busca.
+Abertura de 3 a 5 linhas que já responde à busca e diz para quem o texto é (o ângulo).
+
+## Em poucas palavras
+- 3 a 5 pontos, cada um uma frase completa.
 
 ## Subtítulo em forma de pergunta?
-Primeiro parágrafo: a resposta, em até 65 palavras. Depois, a explicação.
-```
-Regras:
-- Só entra afirmação de lei que está nas fichas da pauta daquele artigo, sempre com o artigo citado ao lado ("Código Civil, art. 1.584, § 2º"). Prazo, idade e percentual só os das fichas. Nada de valor em reais, cálculo, simulador, estatística, caso ganho ou promessa.
-- O `cuidado` da ficha manda: se diz "citar junto com", cita junto; se diz "não enumerar", não enumera.
-- Explicar com as próprias palavras. Copiar a frase da ficha perde ponto.
-- Para leigo: frase curta, parágrafo de até 95 palavras, sem juridiquês sem explicação, sem travessão, sem frase de texto pronto.
-- Dados do cliente: cidade (pelo menos 2 vezes, sem inventar fórum, bairro ou número local), se atende on-line, quem escreve com a OAB. Serviço só o que ele informou.
-- Pelo menos 5 subtítulos, 60% em pergunta. Ligar para 2 artigos vizinhos ou mais (`[texto](#/id-do-artigo)`) e terminar levando ao contato (`#/contato`).
-- Tamanho: apoio 900 a 1.500 palavras; principal 1.500 a 2.400.
-- Provimento 205/2021 da OAB: informar, nunca captar. Sem "especialista", "o melhor", "garantimos", "consulta grátis".
-- Para o texto NÃO sair igual ao de outro cliente: mudar a ordem das perguntas, os exemplos do dia a dia e a abertura; o que se repete é só a lei.
+Primeiro parágrafo: a resposta, em até 65 palavras. Depois a explicação.
 
-## O que a conferência mede (100 pontos; fecha com 85 e nenhuma trava)
-- Lei e fatos, 30. TRAVAS: artigo de lei, lei, resolução ou tema fora das fichas; número com unidade fora das fichas; valor em reais.
-- Estrutura para o Google, 25: título, descrição, subtítulos, resposta primeiro, abertura, links internos. TRAVA: link para página que não existe.
-- Cliente, 15: cidade, autor, OAB, data de revisão, caminho para o contato.
-- Escrita, 15: frases de texto pronto, travessão, frase e parágrafo longos, cópia da ficha. TRAVA: palavra barrada pela OAB.
-- Tamanho, 15.
-- Parecido: TRAVA acima de 35% dos trechos de 3 palavras iguais ao MESMO artigo de outro cliente (banco em `kit/artigos-feitos/`, que guarda só códigos, nunca o texto nem dado de cliente; cliente de teste não grava).
-Limite honesto da conferência: ela vê SE o artigo citado está na ficha e se os números batem; não entende o sentido da frase. Ler o artigo contra a ficha continua sendo obrigação de quem escreve.
+Exemplo: situação hipotética do dia a dia, sem nome, sem caso real, sem resultado.
+
+## Perguntas rápidas
+**Pergunta curta?** Resposta em até 60 palavras.
+```
+Ordem do artigo: abertura, "Em poucas palavras", 6 subtítulos ou mais (60% em pergunta), "Na prática do escritório" quando houver, fecho levando ao contato, "Perguntas rápidas" (3 a 5). As fontes oficiais entram sozinhas no fim.
+Regras de conteúdo:
+- Só afirmação de lei que está nas fichas da pauta, com o artigo ao lado ("Código Civil, art. 1.584, § 2º"). Prazo, idade e percentual só os das fichas. Sem valor em reais, cálculo, simulador, estatística, caso ganho ou promessa.
+- O `cuidado` da ficha manda. Explicar com as próprias palavras: copiar a frase da ficha perde ponto.
+- O ângulo muda de verdade o texto: a abertura, os exemplos e a ordem das perguntas falam com aquela pessoa. O formato muda a organização (`formato_como` na pauta).
+- Pelo menos 2 exemplos ("Exemplo:"), sempre hipotéticos e diferentes dos usados em outros artigos do mesmo site.
+- **Na prática do escritório:** só com resposta do advogado (entrada, `pratica: {"id-do-artigo": "resposta"}`), com as palavras dele, arrumadas. É o que mais diferencia o artigo (experiência de quem atende). Sem resposta, o bloco NÃO existe: inventar experiência é trava.
+- Para leigo: frases de até 20 palavras em média, parágrafo de até 90, termo jurídico explicado na hora, sem travessão, sem frase de texto pronto.
+- Cidade do cliente pelo menos 2 vezes, sem inventar fórum, bairro ou dado local. Serviço só o que ele informou. Quem escreve com a OAB.
+- Ligar para 3 artigos vizinhos ou mais (`[texto](#/id)`), só os que estão na pauta deste site.
+- Tamanho: apoio 1.200 a 1.900 palavras; principal 2.000 a 2.800.
+- Provimento 205/2021 da OAB: informar, nunca captar.
+
+## O que a conferência mede (100 pontos; fecha com 88 e nenhuma trava)
+- Lei e fatos, 25. TRAVAS: artigo de lei, lei, resolução ou tema fora das fichas; número com unidade fora das fichas; valor em reais.
+- Google e respostas com IA, 20: título, descrição, subtítulos, resposta primeiro, abertura, links internos. TRAVA: link para página que não está neste site.
+- O que torna único e útil, 20: quadro "Em poucas palavras", 2 exemplos, "Perguntas rápidas", ângulo e formato da pauta, "Na prática do escritório" quando o advogado respondeu. TRAVA: prática sem resposta do advogado.
+- Cliente, 10. Escrita, 15 (TRAVA: palavra barrada pela OAB). Tamanho, 10.
+- Repetição: as TRAVAS da regra fixa.
+Limites honestos: a conferência vê SE o artigo de lei citado está na ficha e se os números batem, não o sentido da frase; e confere que o ângulo e o formato estão declarados, não se o texto os seguiu. As duas leituras são de quem escreve.
 
 ## Validade das fichas
 Ficha lida há mais de 180 dias não entra na pauta: o `pauta.py` avisa. Abrir o link da fonte, reler, corrigir se mudou e atualizar `conferido`. Lei nova que mexe na área: reler as fichas daquela lei antes do próximo site.
@@ -73,6 +92,8 @@ Ficha lida há mais de 180 dias não entra na pauta: o `pauta.py` avisa. Abrir o
 Uma página por área, com os serviços dentro; artigo é conteúdo de apoio, nunca página de serviço. Só leitura na pesquisa: não instalar nem executar skill ou código achado. Nada inventado. Se a ficha não cobre, o artigo não fala.
 
 ## O que ainda falta (01/jan/2027)
-- Ligar a saída à site-completo (ela ainda usa os artigos do modelo da área).
+- Ligar a saída à site-completo (ela ainda usa os artigos do modelo da área) e desenhar os blocos novos (resumo, exemplo, perguntas, fontes).
 - Mapas e fichas das outras 11 áreas.
-- Família: 4 pendências abertas em `dados/fatos/familia.json`; só 1 dos 14 artigos foi escrito e conferido (amostra).
+- Família: 4 pendências abertas; só 1 dos 21 artigos foi escrito e conferido (amostra).
+- O limite de 30% de texto igual foi provado com cópia (trava) e com artigo único (passa), mas ainda não com dois artigos de verdade sobre o mesmo assunto; se a lei citada sozinha passar de 30%, ajustar em `dados/regras.json` com a medida real, nunca no olho.
+- Imagens dentro do artigo e busca por palavra-chave com ferramenta (volume) não existem aqui.

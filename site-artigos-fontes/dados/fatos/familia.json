@@ -921,6 +921,19 @@
    "nums": [],
    "obs": "",
    "status": "ok"
+  },
+  {
+   "id": "her-testamento-tipos",
+   "t": "Os testamentos comuns são de três tipos: o público, o cerrado e o particular.",
+   "lei": "Código Civil, art. 1.862",
+   "arts": [
+    "1.862"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Os requisitos de cada tipo não foram lidos: não descrever como se faz cada um.",
+   "status": "ok"
   }
  ],
  "pendencias": [

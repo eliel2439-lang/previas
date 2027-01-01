@@ -24,6 +24,11 @@ def trigramas(t):
     w = chave(t).split(); return {' '.join(w[i:i + 3]) for i in range(len(w) - 2)}
 def codigos(t): return sorted({hashlib.sha1(x.encode()).hexdigest()[:10] for x in trigramas(t)})
 def cod_cliente(c): return hashlib.sha1(re.sub(r'\D', '', str(c.get('telefone') or c.get('nome') or '')).encode() or b'x').hexdigest()[:12]
+def regras(): return le(os.path.join(RAIZ, 'dados', 'regras.json'))
+def banco(area, aid):
+    p = os.path.join(KIT, 'artigos-feitos', area, aid + '.json'); return le(p) if os.path.exists(p) else {}
+def limpo(corpo): return re.sub(r'\*\*', '', re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', corpo))
+def cod_palavras(t): return sorted({hashlib.sha1(w.encode()).hexdigest()[:10] for w in chave(t).split() if len(w) > 3})
 def le_artigo(p):
     """Artigo em texto simples: cabeçalho entre --- e corpo com ## títulos, parágrafos e listas com '- '."""
     t = open(p, encoding='utf-8').read(); m = re.match(r'---\n(.*?)\n---\n(.*)', t, re.S)

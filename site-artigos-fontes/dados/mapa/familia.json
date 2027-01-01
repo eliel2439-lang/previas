@@ -44,7 +44,13 @@
     "partilha-comunhao-parcial",
     "inventario-prazo",
     "quem-herda"
-   ]
+   ],
+   "angulos": [
+    "quem está começando uma separação e não sabe por onde ir",
+    "quem quer organizar a vida da família antes de um problema aparecer",
+    "quem perdeu um familiar e precisa entender os próximos passos"
+   ],
+   "chaves": []
   },
   {
    "id": "divorcio-cartorio",
@@ -70,6 +76,14 @@
    "liga": [
     "divorcio-sem-acordo",
     "partilha-comunhao-parcial"
+   ],
+   "angulos": [
+    "o casal que já combinou tudo e quer resolver rápido",
+    "quem não sabe se o seu caso pode ir para o cartório",
+    "quem tem bens para dividir e quer entender a escritura"
+   ],
+   "chaves": [
+    "divorc"
    ]
   },
   {
@@ -96,6 +110,15 @@
     "divorcio-cartorio",
     "guarda-compartilhada",
     "pensao-como-define"
+   ],
+   "angulos": [
+    "quem quer se divorciar e o outro não aceita",
+    "quem recebeu a citação de um divórcio",
+    "quem tem medo de o processo travar por causa dos bens"
+   ],
+   "chaves": [
+    "divorc",
+    "litig"
    ]
   },
   {
@@ -121,6 +144,15 @@
    "liga": [
     "regimes-de-bens",
     "divorcio-cartorio"
+   ],
+   "angulos": [
+    "quem comprou imóvel durante o casamento",
+    "quem recebeu herança ou doação e quer saber se divide",
+    "quem mora junto sem casar e quer saber o que é dos dois"
+   ],
+   "chaves": [
+    "partilha",
+    "bens"
    ]
   },
   {
@@ -146,6 +178,16 @@
    "liga": [
     "partilha-comunhao-parcial",
     "uniao-estavel"
+   ],
+   "angulos": [
+    "quem vai casar e precisa escolher",
+    "quem já casou e quer mudar o regime",
+    "quem tem empresa ou patrimônio anterior ao casamento"
+   ],
+   "chaves": [
+    "regime",
+    "pacto",
+    "casamento"
    ]
   },
   {
@@ -180,6 +222,14 @@
     "visitas-convivencia",
     "alienacao-parental",
     "pensao-como-define"
+   ],
+   "angulos": [
+    "quem está se separando agora e tem filhos pequenos",
+    "quem já tem um combinado e ele parou de funcionar",
+    "quem mora em cidade diferente do outro genitor"
+   ],
+   "chaves": [
+    "guarda"
    ]
   },
   {
@@ -205,6 +255,15 @@
    "liga": [
     "guarda-compartilhada",
     "alienacao-parental"
+   ],
+   "angulos": [
+    "quem não mora com os filhos e quer manter a rotina com eles",
+    "os avós que foram afastados dos netos",
+    "quem precisa organizar férias, feriados e datas"
+   ],
+   "chaves": [
+    "visita",
+    "conviv"
    ]
   },
   {
@@ -232,6 +291,15 @@
     "pensao-revisao",
     "pensao-atrasada",
     "guarda-compartilhada"
+   ],
+   "angulos": [
+    "quem vai pedir a pensão pela primeira vez",
+    "quem vai pagar e quer saber como o valor é pensado",
+    "quem cuida sozinho dos filhos e não recebe nada"
+   ],
+   "chaves": [
+    "pens",
+    "aliment"
    ]
   },
   {
@@ -255,6 +323,16 @@
    "liga": [
     "pensao-como-define",
     "pensao-atrasada"
+   ],
+   "angulos": [
+    "quem paga e teve queda de renda",
+    "quem recebe e viu as despesas do filho crescerem",
+    "quem quer saber quando a obrigação termina"
+   ],
+   "chaves": [
+    "revis",
+    "exoner",
+    "pens"
    ]
   },
   {
@@ -280,7 +358,18 @@
    "liga": [
     "pensao-como-define",
     "pensao-revisao"
-   ]
+   ],
+   "angulos": [
+    "quem não recebe há alguns meses",
+    "quem está devendo e quer regularizar",
+    "quem quer o desconto direto na folha"
+   ],
+   "chaves": [
+    "execu",
+    "atras",
+    "pens"
+   ],
+   "grupo": "cobranca"
   },
   {
    "id": "uniao-estavel",
@@ -307,6 +396,14 @@
    "liga": [
     "regimes-de-bens",
     "partilha-comunhao-parcial"
+   ],
+   "angulos": [
+    "o casal que mora junto e nunca formalizou",
+    "quem quer fazer um contrato de convivência",
+    "quem terminou a união e precisa dividir os bens"
+   ],
+   "chaves": [
+    "uniao estavel"
    ]
   },
   {
@@ -331,6 +428,14 @@
    "liga": [
     "guarda-compartilhada",
     "visitas-convivencia"
+   ],
+   "angulos": [
+    "quem percebe o filho sendo afastado",
+    "quem foi acusado de alienação parental",
+    "avós e parentes que convivem com a criança"
+   ],
+   "chaves": [
+    "alienac"
    ]
   },
   {
@@ -356,6 +461,14 @@
    ],
    "liga": [
     "quem-herda"
+   ],
+   "angulos": [
+    "a família nos primeiros dias depois do falecimento",
+    "herdeiros que estão todos de acordo",
+    "herdeiros que deixaram o prazo passar"
+   ],
+   "chaves": [
+    "inventar"
    ]
   },
   {
@@ -381,6 +494,262 @@
    ],
    "liga": [
     "inventario-prazo"
+   ],
+   "angulos": [
+    "quem perdeu o pai ou a mãe",
+    "o viúvo ou a viúva",
+    "quem quer planejar a própria sucessão"
+   ],
+   "chaves": [
+    "heranc",
+    "sucess"
+   ]
+  },
+  {
+   "id": "pensao-avos",
+   "papel": "apoio",
+   "busca": "avós pagam pensão alimentícia",
+   "titulo": "Avós pagam pensão? Quando a lei chama os avós",
+   "perguntas": [
+    "Os avós podem ser obrigados a pagar pensão?",
+    "Em que ordem a lei chama os parentes?",
+    "Os avós pagam tudo ou só completam?",
+    "Como o valor é definido?",
+    "A pensão dos avós pode mudar?"
+   ],
+   "fatos": [
+    "alim-avos",
+    "alim-complementa",
+    "alim-quando",
+    "alim-proporcao",
+    "alim-quem",
+    "alim-revisao"
+   ],
+   "liga": [
+    "pensao-como-define",
+    "pensao-revisao",
+    "visitas-convivencia"
+   ],
+   "angulos": [
+    "a mãe ou o pai que não recebe do outro genitor",
+    "os avós que foram chamados ao processo",
+    "quem quer entender a ordem entre os parentes"
+   ],
+   "chaves": [
+    "avo",
+    "aliment"
+   ]
+  },
+  {
+   "id": "pensao-ex-conjuge",
+   "papel": "apoio",
+   "busca": "pensão para ex-cônjuge",
+   "titulo": "Pensão para ex-cônjuge: quando existe e quando acaba",
+   "perguntas": [
+    "Ex-marido ou ex-mulher pode pedir pensão?",
+    "Como o valor é definido?",
+    "Isso entra no acordo do divórcio?",
+    "Quando essa pensão acaba?",
+    "Dá para rever o valor?"
+   ],
+   "fatos": [
+    "alim-quem",
+    "alim-proporcao",
+    "alim-quando",
+    "alim-cessa",
+    "alim-revisao",
+    "alim-irrenunciavel",
+    "div-consensual-conteudo"
+   ],
+   "liga": [
+    "pensao-como-define",
+    "pensao-revisao",
+    "divorcio-cartorio",
+    "divorcio-sem-acordo"
+   ],
+   "angulos": [
+    "quem deixou de trabalhar para cuidar da família",
+    "quem paga pensão ao ex e quer saber até quando",
+    "o casal que está montando o acordo do divórcio"
+   ],
+   "chaves": [
+    "aliment",
+    "pens"
+   ]
+  },
+  {
+   "id": "prisao-pensao",
+   "papel": "apoio",
+   "busca": "prisão por pensão alimentícia",
+   "titulo": "Prisão por pensão alimentícia: quando cabe e por quanto tempo",
+   "perguntas": [
+    "Quando o devedor de pensão pode ser preso?",
+    "Quanto tempo dura a prisão?",
+    "Quais parcelas permitem pedir a prisão?",
+    "A prisão quita a dívida?",
+    "Existe outro caminho além da prisão?"
+   ],
+   "fatos": [
+    "alim-3dias",
+    "alim-prisao",
+    "alim-3prestacoes",
+    "alim-prisao-nao-quita",
+    "alim-desconto-folha",
+    "alim-transferencia-2027"
+   ],
+   "liga": [
+    "pensao-como-define",
+    "pensao-revisao"
+   ],
+   "grupo": "cobranca",
+   "angulos": [
+    "quem tem parcelas recentes sem receber",
+    "quem recebeu a intimação para pagar",
+    "a família de quem foi preso por pensão"
+   ],
+   "chaves": [
+    "execu",
+    "pris"
+   ]
+  },
+  {
+   "id": "testamento",
+   "papel": "apoio",
+   "busca": "testamento como funciona",
+   "titulo": "Testamento: o que pode e o que não pode ser deixado",
+   "perguntas": [
+    "Quem pode fazer testamento?",
+    "Dá para deixar tudo para quem quiser?",
+    "O que é a parte reservada aos herdeiros?",
+    "Quais são os tipos de testamento?",
+    "Com testamento, o inventário pode ser em cartório?"
+   ],
+   "fatos": [
+    "her-testamento",
+    "her-legitima",
+    "her-necessarios",
+    "her-ordem",
+    "her-testamento-tipos",
+    "inv-cartorio-testamento"
+   ],
+   "liga": [
+    "quem-herda",
+    "inventario-prazo"
+   ],
+   "angulos": [
+    "quem quer proteger uma pessoa específica",
+    "quem tem filhos de relações diferentes",
+    "quem não tem herdeiros necessários"
+   ],
+   "chaves": [
+    "testament",
+    "planejamento sucess"
+   ]
+  },
+  {
+   "id": "heranca-uniao-estavel",
+   "papel": "apoio",
+   "busca": "herança na união estável",
+   "titulo": "Herança na união estável: os direitos do companheiro",
+   "perguntas": [
+    "Quem vive em união estável tem direito à herança?",
+    "O companheiro herda igual ao cônjuge?",
+    "O que é preciso para ser união estável?",
+    "Como ficam os bens comprados durante a união?",
+    "A herança já passa aos herdeiros no falecimento?"
+   ],
+   "fatos": [
+    "her-companheiro",
+    "her-ordem",
+    "ue-conceito",
+    "ue-regime",
+    "her-transmite",
+    "her-necessarios"
+   ],
+   "liga": [
+    "uniao-estavel",
+    "quem-herda",
+    "inventario-prazo"
+   ],
+   "angulos": [
+    "quem perdeu o companheiro",
+    "os filhos de quem vivia em união estável",
+    "o casal que quer se organizar em vida"
+   ],
+   "chaves": [
+    "uniao estavel",
+    "heranc"
+   ]
+  },
+  {
+   "id": "casamento-70-anos",
+   "papel": "apoio",
+   "busca": "casamento depois dos 70 anos regime de bens",
+   "titulo": "Casamento depois dos 70 anos: como fica o regime de bens",
+   "perguntas": [
+    "A separação de bens é obrigatória depois dos 70 anos?",
+    "O que o STF decidiu?",
+    "Como o casal escolhe outro regime?",
+    "O que muda na separação de bens?",
+    "Vale também para a união estável?"
+   ],
+   "fatos": [
+    "reg-obrigatoria",
+    "reg-70-escritura",
+    "reg-separacao",
+    "reg-parcial-regra",
+    "reg-mudar"
+   ],
+   "liga": [
+    "regimes-de-bens",
+    "uniao-estavel",
+    "quem-herda"
+   ],
+   "angulos": [
+    "o casal que vai casar depois dos 70",
+    "os filhos de quem vai casar de novo",
+    "quem já casou nesse regime e quer mudar"
+   ],
+   "chaves": [
+    "regime",
+    "pacto",
+    "idos"
+   ]
+  },
+  {
+   "id": "guarda-violencia-domestica",
+   "papel": "apoio",
+   "busca": "guarda dos filhos e violência doméstica",
+   "titulo": "Guarda dos filhos e violência doméstica: o que a lei mudou",
+   "perguntas": [
+    "A violência doméstica muda a guarda?",
+    "O que o juiz pergunta no começo do processo?",
+    "Qual é o prazo para apresentar provas?",
+    "A decisão pode sair logo no início?",
+    "E se a criança não puder ficar com nenhum dos dois?"
+   ],
+   "fatos": [
+    "guarda-regra",
+    "guarda-violencia-pergunta",
+    "guarda-provisoria",
+    "guarda-tipos",
+    "guarda-terceiro",
+    "visitas"
+   ],
+   "liga": [
+    "guarda-compartilhada",
+    "visitas-convivencia",
+    "alienacao-parental"
+   ],
+   "angulos": [
+    "a mãe que sofreu violência e teme pela guarda",
+    "quem precisa reunir provas em pouco tempo",
+    "familiares que acolheram a criança"
+   ],
+   "chaves": [
+    "violenc",
+    "maria da penha",
+    "medida protetiva"
    ]
   }
  ]
