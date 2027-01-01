@@ -1,0 +1,387 @@
+{
+ "area": "familia",
+ "nome": "Direito de Família e Sucessões",
+ "casa": [
+  "famil",
+  "divorc",
+  "sucess",
+  "inventar"
+ ],
+ "artigos": [
+  {
+   "id": "guia-familia",
+   "papel": "principal",
+   "busca": "direito de família",
+   "titulo": "Direito de Família: o que a lei diz sobre divórcio, guarda, pensão e herança",
+   "perguntas": [
+    "O que o Direito de Família cobre?",
+    "Como funciona o divórcio?",
+    "Como fica a guarda dos filhos?",
+    "Como a pensão é definida?",
+    "O que acontece com os bens?",
+    "E a herança?"
+   ],
+   "fatos": [
+    "div-fim-casamento",
+    "div-cartorio",
+    "fam-consenso",
+    "reg-parcial-regra",
+    "guarda-tipos",
+    "guarda-regra",
+    "visitas",
+    "alim-proporcao",
+    "alim-revisao",
+    "ue-conceito",
+    "ue-regime",
+    "inv-prazo",
+    "her-legitima",
+    "div-direto"
+   ],
+   "liga": [
+    "divorcio-cartorio",
+    "guarda-compartilhada",
+    "pensao-como-define",
+    "partilha-comunhao-parcial",
+    "inventario-prazo",
+    "quem-herda"
+   ]
+  },
+  {
+   "id": "divorcio-cartorio",
+   "papel": "apoio",
+   "busca": "divórcio em cartório",
+   "titulo": "Divórcio em cartório: quando é possível e o que precisa",
+   "perguntas": [
+    "Quem pode se divorciar em cartório?",
+    "Precisa de advogado?",
+    "O que a escritura tem que trazer?",
+    "E se não houver acordo sobre os bens?",
+    "O juiz precisa aprovar?"
+   ],
+   "fatos": [
+    "div-cartorio",
+    "div-cartorio-advogado",
+    "div-consensual-conteudo",
+    "div-partilha-depois",
+    "div-sem-partilha",
+    "div-nome",
+    "div-direto"
+   ],
+   "liga": [
+    "divorcio-sem-acordo",
+    "partilha-comunhao-parcial"
+   ]
+  },
+  {
+   "id": "divorcio-sem-acordo",
+   "papel": "apoio",
+   "busca": "divórcio litigioso como funciona",
+   "titulo": "Divórcio sem acordo: como o processo funciona",
+   "perguntas": [
+    "O que muda quando não há acordo?",
+    "Existe audiência de conciliação?",
+    "O divórcio pode sair antes da partilha?",
+    "Como ficam guarda e pensão enquanto o processo corre?"
+   ],
+   "fatos": [
+    "fam-consenso",
+    "fam-audiencia",
+    "div-sem-partilha",
+    "div-fim-casamento",
+    "alim-provisorios",
+    "guarda-regra",
+    "div-direto"
+   ],
+   "liga": [
+    "divorcio-cartorio",
+    "guarda-compartilhada",
+    "pensao-como-define"
+   ]
+  },
+  {
+   "id": "partilha-comunhao-parcial",
+   "papel": "apoio",
+   "busca": "partilha de bens comunhão parcial",
+   "titulo": "Partilha de bens na comunhão parcial: o que entra e o que fica fora",
+   "perguntas": [
+    "O que é a comunhão parcial?",
+    "Quais bens entram na partilha?",
+    "Quais bens ficam fora?",
+    "E o bem comprado no nome de um só?",
+    "Herança e doação entram?"
+   ],
+   "fatos": [
+    "reg-parcial-regra",
+    "reg-parcial-entra",
+    "reg-parcial-fora",
+    "div-sem-partilha",
+    "div-partilha-depois",
+    "ue-regime"
+   ],
+   "liga": [
+    "regimes-de-bens",
+    "divorcio-cartorio"
+   ]
+  },
+  {
+   "id": "regimes-de-bens",
+   "papel": "apoio",
+   "busca": "regimes de bens do casamento",
+   "titulo": "Regimes de bens: comunhão parcial, comunhão universal e separação",
+   "perguntas": [
+    "Qual regime vale se o casal não escolher?",
+    "O que muda em cada regime?",
+    "Dá para trocar de regime depois de casar?",
+    "Quando a separação de bens é imposta pela lei?"
+   ],
+   "fatos": [
+    "reg-parcial-regra",
+    "reg-parcial-entra",
+    "reg-universal",
+    "reg-separacao",
+    "reg-mudar",
+    "reg-obrigatoria",
+    "reg-70-escritura"
+   ],
+   "liga": [
+    "partilha-comunhao-parcial",
+    "uniao-estavel"
+   ]
+  },
+  {
+   "id": "guarda-compartilhada",
+   "papel": "apoio",
+   "busca": "guarda compartilhada como funciona",
+   "titulo": "Guarda compartilhada: como a lei define e quando ela não se aplica",
+   "perguntas": [
+    "O que é guarda compartilhada?",
+    "Ela é a regra?",
+    "Como fica o tempo com cada um?",
+    "Quando a guarda compartilhada não é aplicada?",
+    "O que acontece se o combinado for descumprido?",
+    "A decisão pode sair antes do fim do processo?"
+   ],
+   "fatos": [
+    "guarda-tipos",
+    "guarda-tempo",
+    "guarda-regra",
+    "guarda-violencia-pergunta",
+    "guarda-supervisao",
+    "guarda-descumprir",
+    "pais-poder",
+    "guarda-pedido",
+    "guarda-audiencia-explica",
+    "guarda-terceiro",
+    "guarda-informacao",
+    "guarda-provisoria",
+    "guarda-maior-incapaz"
+   ],
+   "liga": [
+    "visitas-convivencia",
+    "alienacao-parental",
+    "pensao-como-define"
+   ]
+  },
+  {
+   "id": "visitas-convivencia",
+   "papel": "apoio",
+   "busca": "direito de visitas pai avós",
+   "titulo": "Visitas e convivência: o direito de quem não tem a guarda e dos avós",
+   "perguntas": [
+    "Quem não tem a guarda pode ver os filhos?",
+    "Como as visitas são definidas?",
+    "Os avós têm direito de visita?",
+    "Quem não tem a guarda pode acompanhar a escola e a saúde?"
+   ],
+   "fatos": [
+    "visitas",
+    "visitas-avos",
+    "guarda-supervisao",
+    "pais-poder",
+    "guarda-descumprir",
+    "guarda-informacao",
+    "guarda-provisoria"
+   ],
+   "liga": [
+    "guarda-compartilhada",
+    "alienacao-parental"
+   ]
+  },
+  {
+   "id": "pensao-como-define",
+   "papel": "apoio",
+   "busca": "pensão alimentícia como é calculada",
+   "titulo": "Pensão alimentícia: quem pode pedir e como o valor é definido",
+   "perguntas": [
+    "Quem pode pedir pensão?",
+    "Como o juiz define o valor?",
+    "A pensão começa a valer quando?",
+    "Os avós podem ser chamados a pagar?",
+    "Dá para abrir mão da pensão?"
+   ],
+   "fatos": [
+    "alim-quem",
+    "alim-proporcao",
+    "alim-quando",
+    "alim-provisorios",
+    "alim-avos",
+    "alim-complementa",
+    "alim-irrenunciavel"
+   ],
+   "liga": [
+    "pensao-revisao",
+    "pensao-atrasada",
+    "guarda-compartilhada"
+   ]
+  },
+  {
+   "id": "pensao-revisao",
+   "papel": "apoio",
+   "busca": "revisão de pensão alimentícia",
+   "titulo": "Revisão e fim da pensão: quando o valor pode mudar",
+   "perguntas": [
+    "Quando a pensão pode ser revista?",
+    "Quem pode pedir a revisão?",
+    "A pensão acaba sozinha?",
+    "O que faz o dever de pagar cessar?"
+   ],
+   "fatos": [
+    "alim-revisao",
+    "alim-revisao-sempre",
+    "alim-cessa",
+    "alim-proporcao",
+    "alim-irrenunciavel"
+   ],
+   "liga": [
+    "pensao-como-define",
+    "pensao-atrasada"
+   ]
+  },
+  {
+   "id": "pensao-atrasada",
+   "papel": "apoio",
+   "busca": "pensão alimentícia atrasada o que fazer",
+   "titulo": "Pensão atrasada: o que a lei prevê para a cobrança",
+   "perguntas": [
+    "Como a pensão atrasada é cobrada?",
+    "Quando cabe prisão?",
+    "Cumprir a prisão quita a dívida?",
+    "A pensão pode ser descontada da folha?",
+    "O que muda com a lei da transferência automática?"
+   ],
+   "fatos": [
+    "alim-3dias",
+    "alim-prisao",
+    "alim-3prestacoes",
+    "alim-prisao-nao-quita",
+    "alim-desconto-folha",
+    "alim-transferencia-2027"
+   ],
+   "liga": [
+    "pensao-como-define",
+    "pensao-revisao"
+   ]
+  },
+  {
+   "id": "uniao-estavel",
+   "papel": "apoio",
+   "busca": "união estável direitos",
+   "titulo": "União estável: o que é, como ficam os bens e a conversão em casamento",
+   "perguntas": [
+    "O que a lei chama de união estável?",
+    "Precisa de contrato?",
+    "Como ficam os bens?",
+    "Quais são os deveres dos companheiros?",
+    "Dá para converter em casamento?"
+   ],
+   "fatos": [
+    "ue-conceito",
+    "ue-regime",
+    "ue-deveres",
+    "ue-converter",
+    "reg-parcial-entra",
+    "div-cartorio",
+    "her-companheiro",
+    "reg-70-escritura"
+   ],
+   "liga": [
+    "regimes-de-bens",
+    "partilha-comunhao-parcial"
+   ]
+  },
+  {
+   "id": "alienacao-parental",
+   "papel": "apoio",
+   "busca": "alienação parental o que é",
+   "titulo": "Alienação parental: o que a lei considera e o que o juiz pode fazer",
+   "perguntas": [
+    "O que é alienação parental?",
+    "Quais condutas a lei dá como exemplo?",
+    "O que acontece quando há indício?",
+    "Que medidas o juiz pode tomar?"
+   ],
+   "fatos": [
+    "ap-conceito",
+    "ap-exemplos",
+    "ap-prioridade",
+    "ap-medidas",
+    "visitas",
+    "guarda-descumprir"
+   ],
+   "liga": [
+    "guarda-compartilhada",
+    "visitas-convivencia"
+   ]
+  },
+  {
+   "id": "inventario-prazo",
+   "papel": "apoio",
+   "busca": "prazo para abrir inventário",
+   "titulo": "Inventário: prazo, cartório ou Justiça",
+   "perguntas": [
+    "Qual é o prazo para abrir o inventário?",
+    "Quando pode ser feito em cartório?",
+    "Quando tem que ser na Justiça?",
+    "Precisa de advogado?",
+    "A herança já é dos herdeiros antes do inventário?"
+   ],
+   "fatos": [
+    "inv-prazo",
+    "inv-cartorio",
+    "inv-advogado",
+    "her-transmite",
+    "her-habitacao",
+    "inv-cartorio-menor",
+    "inv-cartorio-testamento"
+   ],
+   "liga": [
+    "quem-herda"
+   ]
+  },
+  {
+   "id": "quem-herda",
+   "papel": "apoio",
+   "busca": "quem tem direito à herança",
+   "titulo": "Quem herda: a ordem da herança e a parte que a lei reserva",
+   "perguntas": [
+    "Quem a lei chama primeiro à herança?",
+    "O que são herdeiros necessários?",
+    "Quanto da herança é reservado?",
+    "O testamento pode deixar tudo para outra pessoa?",
+    "O cônjuge pode continuar morando no imóvel?"
+   ],
+   "fatos": [
+    "her-ordem",
+    "her-necessarios",
+    "her-legitima",
+    "her-testamento",
+    "her-habitacao",
+    "her-transmite",
+    "her-companheiro"
+   ],
+   "liga": [
+    "inventario-prazo"
+   ]
+  }
+ ]
+}

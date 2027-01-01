@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+"""Partes comuns da skill site-artigos."""
+import json, re, os, hashlib, unicodedata, datetime
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KIT = os.environ.get('KIT', '/home/claude/kit')
+VALIDADE_DIAS = 180          # ficha conferida há mais tempo do que isso tem que ser relida na fonte
+def le(p): return json.load(open(p, encoding='utf-8'))
+def grava(p, d):
+    os.makedirs(os.path.dirname(p) or '.', exist_ok=True); json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+def sem_acento(s): return ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')
+def chave(s): return re.sub(r'[^a-z0-9]+', ' ', sem_acento(s.lower())).strip()
+def areas(): return sorted(f[:-5] for f in os.listdir(os.path.join(RAIZ, 'dados', 'mapa')) if f.endswith('.json'))
+def mapa(area): return le(os.path.join(RAIZ, 'dados', 'mapa', area + '.json'))
+def fatos(area):
+    d = le(os.path.join(RAIZ, 'dados', 'fatos', area + '.json')); return d, {x['id']: x for x in d['fatos']}
+def vencida(f, hoje=None):
+    hoje = hoje or datetime.date.today(); return (hoje - datetime.date.fromisoformat(f['conferido'])).days > VALIDADE_DIAS
+def area_do_cliente(nome):
+    k = chave(nome)
+    for a in areas():
+        if any(c in k for c in mapa(a).get('casa', [])): return a
+def palavras(t): return re.findall(r"[A-Za-zÀ-ÿ0-9]+", t)
+def trigramas(t):
+    w = chave(t).split(); return {' '.join(w[i:i + 3]) for i in range(len(w) - 2)}
+def codigos(t): return sorted({hashlib.sha1(x.encode()).hexdigest()[:10] for x in trigramas(t)})
+def cod_cliente(c): return hashlib.sha1(re.sub(r'\D', '', str(c.get('telefone') or c.get('nome') or '')).encode() or b'x').hexdigest()[:12]
+def le_artigo(p):
+    """Artigo em texto simples: cabeçalho entre --- e corpo com ## títulos, parágrafos e listas com '- '."""
+    t = open(p, encoding='utf-8').read(); m = re.match(r'---\n(.*?)\n---\n(.*)', t, re.S)
+    if not m: raise SystemExit(f'{p}: falta o cabeçalho entre ---')
+    cab = dict((k.strip(), v.strip()) for k, v in (l.split(':', 1) for l in m.group(1).splitlines() if ':' in l))
+    blocos, atual = [], {'h2': None, 'ps': []}
+    for par in re.split(r'\n\s*\n', m.group(2).strip()):
+        par = par.strip()
+        if par.startswith('## '):
+            blocos.append(atual); atual = {'h2': par[3:].strip(), 'ps': []}
+        elif par: atual['ps'].append(par)
+    blocos.append(atual)
+    return cab, [b for b in blocos if b['h2'] or b['ps']], m.group(2)

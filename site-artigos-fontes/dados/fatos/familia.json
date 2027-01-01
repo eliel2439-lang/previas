@@ -1,0 +1,948 @@
+{
+ "area": "familia",
+ "nome": "Direito de Família e Sucessões",
+ "conferido": "2027-01-01",
+ "como": "Cada fato foi lido em 01/01/2027 na página oficial do Planalto indicada em \"fonte\". O texto é paráfrase fiel; o artigo cita a lei pelo número. Fato com status diferente de ok não entra em artigo.",
+ "fatos": [
+  {
+   "id": "div-sem-partilha",
+   "t": "O divórcio pode ser concedido sem que a partilha dos bens tenha sido feita antes.",
+   "lei": "Código Civil, art. 1.581",
+   "arts": [
+    "1.581"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-fim-casamento",
+   "t": "O casamento válido só se dissolve pela morte de um dos cônjuges ou pelo divórcio.",
+   "lei": "Código Civil, art. 1.571, § 1º",
+   "arts": [
+    "1.571"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-nome",
+   "t": "Depois do divórcio, o cônjuge pode manter o nome de casado.",
+   "lei": "Código Civil, art. 1.571, § 2º",
+   "arts": [
+    "1.571"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-cartorio",
+   "t": "Divórcio e extinção de união estável consensuais podem ser feitos por escritura pública em cartório, desde que não haja nascituro nem filhos incapazes.",
+   "lei": "Código de Processo Civil, art. 733",
+   "arts": [
+    "733"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "O CNJ noticiou em 2026 mudança para permitir divórcio em cartório com filhos menores; o texto da regra não foi lido. No artigo: dizer só o que o CPC diz e que há norma do CNJ ampliando, a conferir no cartório.",
+   "status": "ok"
+  },
+  {
+   "id": "div-cartorio-advogado",
+   "t": "A escritura de divórcio não depende de homologação do juiz, e o tabelião só a lavra se as partes estiverem assistidas por advogado ou defensor público.",
+   "lei": "Código de Processo Civil, art. 733, §§ 1º e 2º",
+   "arts": [
+    "733"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-consensual-conteudo",
+   "t": "O pedido de divórcio consensual traz a partilha dos bens comuns, a pensão entre os cônjuges, a guarda e as visitas dos filhos incapazes e o valor da contribuição para criá-los e educá-los.",
+   "lei": "Código de Processo Civil, art. 731",
+   "arts": [
+    "731"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-partilha-depois",
+   "t": "Sem acordo sobre a partilha, ela pode ser feita depois de homologado o divórcio.",
+   "lei": "Código de Processo Civil, art. 731, parágrafo único",
+   "arts": [
+    "731"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fam-consenso",
+   "t": "Nas ações de família, a lei manda buscar a solução consensual, com mediação e conciliação.",
+   "lei": "Código de Processo Civil, art. 694",
+   "arts": [
+    "694"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "fam-audiencia",
+   "t": "Recebido o pedido, o juiz manda citar a outra parte para uma audiência de mediação e conciliação, com antecedência mínima de 15 dias, e as partes comparecem com advogado ou defensor público.",
+   "lei": "Código de Processo Civil, art. 695",
+   "arts": [
+    "695"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "15 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-parcial-regra",
+   "t": "Sem pacto antenupcial válido, vale o regime da comunhão parcial de bens.",
+   "lei": "Código Civil, art. 1.640",
+   "arts": [
+    "1.640"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-parcial-entra",
+   "t": "Na comunhão parcial, comunicam-se os bens adquiridos pelo casal durante o casamento, inclusive os comprados em nome de um só dos cônjuges.",
+   "lei": "Código Civil, arts. 1.658 e 1.660",
+   "arts": [
+    "1.658",
+    "1.660"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-parcial-fora",
+   "t": "Ficam fora da comunhão parcial os bens que cada um já tinha ao casar e os recebidos por doação ou herança, entre outros.",
+   "lei": "Código Civil, art. 1.659",
+   "arts": [
+    "1.659"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-universal",
+   "t": "Na comunhão universal, comunicam-se todos os bens presentes e futuros dos cônjuges e as suas dívidas, com as exceções da lei.",
+   "lei": "Código Civil, art. 1.667",
+   "arts": [
+    "1.667"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-separacao",
+   "t": "Na separação de bens, cada cônjuge administra sozinho os próprios bens.",
+   "lei": "Código Civil, art. 1.687",
+   "arts": [
+    "1.687"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-mudar",
+   "t": "O regime de bens pode ser alterado durante o casamento, com autorização do juiz, em pedido motivado dos dois cônjuges.",
+   "lei": "Código Civil, art. 1.639, § 2º",
+   "arts": [
+    "1.639"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-obrigatoria",
+   "t": "A lei impõe a separação de bens em alguns casos, como no casamento de pessoa maior de 70 anos.",
+   "lei": "Código Civil, art. 1.641",
+   "arts": [
+    "1.641"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "70 anos"
+   ],
+   "obs": "Citar sempre junto com o fato reg-70-escritura (STF, Tema 1.236).",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-tipos",
+   "t": "A guarda pode ser unilateral, atribuída a um só dos pais, ou compartilhada, em que pai e mãe que não moram juntos respondem em conjunto pelos filhos.",
+   "lei": "Código Civil, art. 1.583, § 1º",
+   "arts": [
+    "1.583"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-tempo",
+   "t": "Na guarda compartilhada, o tempo de convívio com os filhos é dividido de forma equilibrada entre a mãe e o pai, conforme os fatos e os interesses dos filhos.",
+   "lei": "Código Civil, art. 1.583, § 2º",
+   "arts": [
+    "1.583"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-regra",
+   "t": "Quando não há acordo e os dois estão aptos a exercer o poder familiar, aplica-se a guarda compartilhada, salvo se um deles declarar ao juiz que não deseja a guarda ou se houver elementos que indiquem risco de violência doméstica ou familiar.",
+   "lei": "Código Civil, art. 1.584, § 2º, com a redação da Lei 14.713/2023",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14713.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-violencia-pergunta",
+   "t": "Nas ações de guarda, antes da audiência de conciliação, o juiz pergunta às partes e ao Ministério Público se há risco de violência doméstica ou familiar e abre prazo de 5 dias para a apresentação de provas.",
+   "lei": "Código de Processo Civil, art. 699-A",
+   "arts": [
+    "699-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14713.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "5 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-supervisao",
+   "t": "Quem não tem a guarda unilateral continua com o dever de acompanhar os interesses dos filhos e pode pedir informações e prestação de contas.",
+   "lei": "Código Civil, art. 1.583, § 5º",
+   "arts": [
+    "1.583"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-descumprir",
+   "t": "O descumprimento sem motivo de cláusula de guarda pode reduzir prerrogativas de quem a detém.",
+   "lei": "Código Civil, art. 1.584, § 4º",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "visitas",
+   "t": "O pai ou a mãe que não tem a guarda pode visitar os filhos e tê-los em sua companhia, conforme o acordo ou a decisão do juiz, e fiscalizar a manutenção e a educação deles.",
+   "lei": "Código Civil, art. 1.589",
+   "arts": [
+    "1.589"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "visitas-avos",
+   "t": "O direito de visita se estende aos avós, a critério do juiz e conforme o interesse da criança ou do adolescente.",
+   "lei": "Código Civil, art. 1.589, parágrafo único",
+   "arts": [
+    "1.589"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pais-poder",
+   "t": "O poder familiar cabe aos dois pais, qualquer que seja a situação conjugal deles.",
+   "lei": "Código Civil, art. 1.634",
+   "arts": [
+    "1.634"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-quem",
+   "t": "Parentes, cônjuges e companheiros podem pedir alimentos uns aos outros.",
+   "lei": "Código Civil, art. 1.694",
+   "arts": [
+    "1.694"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-proporcao",
+   "t": "Os alimentos são fixados na proporção das necessidades de quem pede e dos recursos de quem paga.",
+   "lei": "Código Civil, art. 1.694, § 1º",
+   "arts": [
+    "1.694"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-quando",
+   "t": "Os alimentos são devidos quando quem pede não tem bens suficientes nem consegue se manter pelo trabalho, e quem é chamado a pagar pode fazê-lo sem prejuízo do próprio sustento.",
+   "lei": "Código Civil, art. 1.695",
+   "arts": [
+    "1.695"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-avos",
+   "t": "O direito a alimentos é recíproco entre pais e filhos e alcança os ascendentes; a obrigação recai nos mais próximos e só passa aos mais distantes na falta deles.",
+   "lei": "Código Civil, art. 1.696",
+   "arts": [
+    "1.696"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-complementa",
+   "t": "Se o parente que deve alimentos em primeiro lugar não consegue arcar com tudo, são chamados os de grau imediato, e todos contribuem na proporção dos próprios recursos.",
+   "lei": "Código Civil, art. 1.698",
+   "arts": [
+    "1.698"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-provisorios",
+   "t": "Ao receber o pedido de alimentos, o juiz fixa desde logo alimentos provisórios, salvo se quem pede declarar que não precisa deles.",
+   "lei": "Lei 5.478/1968, art. 4º",
+   "arts": [
+    "4º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5478.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-revisao",
+   "t": "Se mudar a situação financeira de quem paga ou de quem recebe, o interessado pode pedir ao juiz a exoneração, a redução ou o aumento da pensão.",
+   "lei": "Código Civil, art. 1.699",
+   "arts": [
+    "1.699"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-revisao-sempre",
+   "t": "A decisão sobre alimentos pode ser revista a qualquer tempo, diante de mudança na situação financeira dos interessados.",
+   "lei": "Lei 5.478/1968, art. 15",
+   "arts": [
+    "15"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l5478.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-cessa",
+   "t": "O dever de pagar alimentos cessa com o casamento, a união estável ou o concubinato de quem os recebe.",
+   "lei": "Código Civil, art. 1.708",
+   "arts": [
+    "1.708"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-irrenunciavel",
+   "t": "Quem tem direito a alimentos pode deixar de exercê-lo, mas não pode renunciar a ele.",
+   "lei": "Código Civil, art. 1.707",
+   "arts": [
+    "1.707"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-3dias",
+   "t": "Na cobrança da pensão fixada em decisão judicial, o devedor é intimado pessoalmente para, em 3 dias, pagar, provar que pagou ou justificar a impossibilidade de pagar.",
+   "lei": "Código de Processo Civil, art. 528",
+   "arts": [
+    "528"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 dias"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-prisao",
+   "t": "Sem pagamento e sem justificativa aceita, o juiz manda protestar a decisão e decreta a prisão do devedor pelo prazo de 1 a 3 meses, em regime fechado e separado dos presos comuns.",
+   "lei": "Código de Processo Civil, art. 528, §§ 1º, 3º e 4º",
+   "arts": [
+    "528"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "1 a 3 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-3prestacoes",
+   "t": "A prisão pode ser pedida pelo débito das 3 prestações anteriores ao início da cobrança e das que vencerem durante o processo.",
+   "lei": "Código de Processo Civil, art. 528, § 7º",
+   "arts": [
+    "528"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "3 prestações"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-prisao-nao-quita",
+   "t": "Cumprir a prisão não livra o devedor de pagar as prestações vencidas e as que vencerem.",
+   "lei": "Código de Processo Civil, art. 528, § 5º",
+   "arts": [
+    "528"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-desconto-folha",
+   "t": "Quando o devedor é servidor público, militar, diretor ou gerente de empresa ou empregado com carteira, a pensão pode ser descontada direto da folha de pagamento; o débito atrasado pode ser descontado em parcelas, desde que o total não passe de 50% dos ganhos líquidos.",
+   "lei": "Código de Processo Civil, art. 529",
+   "arts": [
+    "529"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "50%"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "alim-transferencia-2027",
+   "t": "A Lei 15.479/2026 cria a transferência automática e mensal da pensão para a conta de quem recebe, a pedido do credor; ela só entra em vigor um ano depois da publicação oficial.",
+   "lei": "Lei 15.479/2026, que inclui o art. 529-A no Código de Processo Civil",
+   "arts": [
+    "529-A"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15479.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Ainda NÃO está em vigor em jan/2027: o artigo só pode falar dela como lei futura, com a data conferida no Diário Oficial.",
+   "status": "ok"
+  },
+  {
+   "id": "ue-conceito",
+   "t": "A união estável é a convivência pública, contínua e duradoura, com o objetivo de constituir família.",
+   "lei": "Código Civil, art. 1.723",
+   "arts": [
+    "1.723"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "O texto da lei fala em homem e mulher; a união entre pessoas do mesmo sexo foi reconhecida pelo STF (a conferir antes de citar).",
+   "status": "ok"
+  },
+  {
+   "id": "ue-regime",
+   "t": "Na união estável, sem contrato escrito entre os companheiros, vale para os bens o regime da comunhão parcial.",
+   "lei": "Código Civil, art. 1.725",
+   "arts": [
+    "1.725"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ue-deveres",
+   "t": "Os companheiros se devem lealdade, respeito e assistência, e têm o dever de guarda, sustento e educação dos filhos.",
+   "lei": "Código Civil, art. 1.724",
+   "arts": [
+    "1.724"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ue-converter",
+   "t": "A união estável pode ser convertida em casamento, a pedido dos companheiros ao juiz, com registro no Registro Civil.",
+   "lei": "Código Civil, art. 1.726",
+   "arts": [
+    "1.726"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ap-conceito",
+   "t": "A lei considera alienação parental a interferência na formação psicológica da criança ou do adolescente, promovida ou induzida por um dos pais, pelos avós ou por quem a tenha sob guarda, para que repudie o outro genitor ou para prejudicar o vínculo com ele.",
+   "lei": "Lei 12.318/2010, art. 2º",
+   "arts": [
+    "2º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ap-exemplos",
+   "t": "A lei dá exemplos de alienação parental, como fazer campanha para desqualificar o outro genitor, dificultar o contato da criança com ele, omitir informações relevantes sobre ela e apresentar denúncia falsa.",
+   "lei": "Lei 12.318/2010, art. 2º, parágrafo único",
+   "arts": [
+    "2º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ap-prioridade",
+   "t": "Havendo indício de alienação parental, o processo tem tramitação prioritária e o juiz pode determinar medidas provisórias urgentes, ouvido o Ministério Público.",
+   "lei": "Lei 12.318/2010, art. 4º",
+   "arts": [
+    "4º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "ap-medidas",
+   "t": "Caracterizada a alienação parental, o juiz pode aplicar medidas conforme a gravidade do caso.",
+   "lei": "Lei 12.318/2010, art. 6º",
+   "arts": [
+    "6º"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "A lista de medidas foi alterada pela Lei 14.340/2022 (um inciso revogado): não enumerar as medidas sem reler o art. 6º na fonte.",
+   "status": "ok"
+  },
+  {
+   "id": "inv-prazo",
+   "t": "O inventário deve ser aberto em 2 meses a contar do falecimento e concluído nos 12 meses seguintes; o juiz pode prorrogar esses prazos.",
+   "lei": "Código de Processo Civil, art. 611",
+   "arts": [
+    "611"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [
+    "2 meses",
+    "12 meses"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inv-cartorio",
+   "t": "Se todos os herdeiros forem capazes e estiverem de acordo, o inventário e a partilha podem ser feitos por escritura pública em cartório; havendo testamento ou interessado incapaz, o inventário é judicial.",
+   "lei": "Código de Processo Civil, art. 610",
+   "arts": [
+    "610"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Citar sempre junto com inv-cartorio-menor e inv-cartorio-testamento (CNJ 571/2024), que ampliaram o cartório.",
+   "status": "ok"
+  },
+  {
+   "id": "inv-advogado",
+   "t": "No inventário em cartório, o tabelião só lavra a escritura se todas as partes estiverem assistidas por advogado ou defensor público.",
+   "lei": "Código de Processo Civil, art. 610, § 2º",
+   "arts": [
+    "610"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-transmite",
+   "t": "Com o falecimento, a herança se transmite desde logo aos herdeiros.",
+   "lei": "Código Civil, art. 1.784",
+   "arts": [
+    "1.784"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-ordem",
+   "t": "A lei chama à herança primeiro os descendentes, em concorrência com o cônjuge em certos casos; depois os ascendentes, também com o cônjuge; depois o cônjuge sozinho; e por fim os colaterais.",
+   "lei": "Código Civil, art. 1.829",
+   "arts": [
+    "1.829"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-necessarios",
+   "t": "São herdeiros necessários os descendentes, os ascendentes e o cônjuge.",
+   "lei": "Código Civil, art. 1.845",
+   "arts": [
+    "1.845"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-legitima",
+   "t": "Metade dos bens da herança pertence de pleno direito aos herdeiros necessários; é a chamada legítima.",
+   "lei": "Código Civil, art. 1.846",
+   "arts": [
+    "1.846"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-testamento",
+   "t": "Toda pessoa capaz pode dispor dos seus bens por testamento, mas a parte reservada aos herdeiros necessários não pode ser incluída nele.",
+   "lei": "Código Civil, art. 1.857",
+   "arts": [
+    "1.857"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "her-habitacao",
+   "t": "Qualquer que seja o regime de bens, o cônjuge sobrevivente tem direito de continuar morando no imóvel que servia de residência à família, se for o único dessa natureza a inventariar.",
+   "lei": "Código Civil, art. 1.831",
+   "arts": [
+    "1.831"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "div-direto",
+   "t": "Depois da Emenda Constitucional 66/2010, a separação judicial deixou de ser requisito para o divórcio, segundo o Supremo Tribunal Federal.",
+   "lei": "Constituição Federal, art. 226, § 6º; entendimento do STF",
+   "arts": [
+    "226"
+   ],
+   "fonte": "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirBase=CF&abrirArtigo=226",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inv-cartorio-menor",
+   "t": "Pela Resolução 571/2024 do CNJ, o inventário pode ser feito em cartório mesmo com herdeiro menor ou incapaz, desde que ele receba a sua parte ideal em cada bem e o Ministério Público se manifeste a favor.",
+   "lei": "Resolução CNJ 35/2007, art. 12-A, incluído pela Resolução CNJ 571/2024",
+   "arts": [
+    "12-A"
+   ],
+   "fonte": "https://atos.cnj.jus.br/atos/detalhar/5705",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "inv-cartorio-testamento",
+   "t": "A Resolução 571/2024 do CNJ autoriza o inventário consensual em cartório mesmo quando há testamento, desde que cumpridos os requisitos que ela lista.",
+   "lei": "Resolução CNJ 35/2007, art. 12-B, incluído pela Resolução CNJ 571/2024",
+   "arts": [
+    "12-B"
+   ],
+   "fonte": "https://atos.cnj.jus.br/files/compilado1337242024090266d5bf9453961.pdf",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "Os requisitos do art. 12-B não foram lidos um a um: não enumerar.",
+   "status": "ok"
+  },
+  {
+   "id": "her-companheiro",
+   "t": "O Supremo Tribunal Federal decidiu que é inconstitucional tratar o companheiro de forma diferente do cônjuge na herança: vale para a união estável a mesma ordem do art. 1.829 do Código Civil.",
+   "lei": "STF, Tema 809 da repercussão geral (RE 878.694)",
+   "arts": [
+    "1.829",
+    "1.790"
+   ],
+   "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4744004&numeroProcesso=878694&classeProcesso=RE&numeroTema=809",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "reg-70-escritura",
+   "t": "Segundo o Supremo Tribunal Federal, no casamento e na união estável de pessoa maior de 70 anos a separação de bens pode ser afastada pela vontade do casal, declarada em escritura pública.",
+   "lei": "STF, Tema 1.236 da repercussão geral (ARE 1.309.642)",
+   "arts": [
+    "1.641"
+   ],
+   "fonte": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6096433&numeroProcesso=1309642&classeProcesso=ARE&numeroTema=1236",
+   "conferido": "2027-01-01",
+   "nums": [
+    "70 anos"
+   ],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-pedido",
+   "t": "A guarda pode ser pedida de comum acordo pelos pais, no divórcio ou na dissolução da união estável, ou ser decidida pelo juiz conforme as necessidades do filho.",
+   "lei": "Código Civil, art. 1.584, I e II",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-audiencia-explica",
+   "t": "Na audiência de conciliação, o juiz explica ao pai e à mãe o significado da guarda compartilhada e as sanções pelo descumprimento.",
+   "lei": "Código Civil, art. 1.584, § 1º",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-terceiro",
+   "t": "Se o juiz entender que o filho não deve ficar com o pai nem com a mãe, a guarda vai para outra pessoa, de preferência parente com quem a criança tenha afinidade e afetividade.",
+   "lei": "Código Civil, art. 1.584, § 5º",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-informacao",
+   "t": "Estabelecimentos públicos e privados são obrigados a prestar informações sobre os filhos a qualquer dos pais.",
+   "lei": "Código Civil, art. 1.584, § 6º",
+   "arts": [
+    "1.584"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "A lei prevê multa diária; não citar o valor.",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-provisoria",
+   "t": "A decisão sobre a guarda, mesmo provisória, é tomada de preferência depois de ouvidas as duas partes, salvo se a proteção dos filhos exigir uma decisão imediata.",
+   "lei": "Código Civil, art. 1.585",
+   "arts": [
+    "1.585"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-maior-incapaz",
+   "t": "As regras sobre guarda e sobre alimentos dos filhos menores valem também para os filhos maiores incapazes.",
+   "lei": "Código Civil, art. 1.590",
+   "arts": [
+    "1.590"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  }
+ ],
+ "pendencias": [
+  {
+   "id": "p-cnj-cartorio",
+   "assunto": "Divórcio em cartório com filhos menores (regra atual do CNJ)",
+   "porque": "Inventário com menor já foi conferido (Res. 571/2024). Para o divórcio só há a notícia do CNJ; falta ler o artigo da resolução."
+  },
+  {
+   "id": "p-stf-mesmo-sexo",
+   "assunto": "União estável entre pessoas do mesmo sexo",
+   "porque": "Reconhecida pelo STF; falta a fonte oficial para citar."
+  },
+  {
+   "id": "p-l15479-data",
+   "assunto": "Data exata em que a Lei 15.479/2026 (transferência automática da pensão) entra em vigor",
+   "porque": "A página indica publicação em 30/07/2026 e vigência um ano depois; conferir no Diário Oficial."
+  },
+  {
+   "id": "p-ap-medidas",
+   "assunto": "Lista atual das medidas do art. 6º da Lei 12.318/2010 depois da Lei 14.340/2022",
+   "porque": "A leitura automática da página ficou ambígua sobre qual inciso foi revogado."
+  }
+ ]
+}
