@@ -87,3 +87,10 @@ contábil
 contábeis
 print
 prints
+# termos dos artigos (site-artigos, 01/jan/2027)
+incômodo
+superendividamento
+superendividado
+hipossuficiente
+verossímil
+verossimilhança

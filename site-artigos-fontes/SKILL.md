@@ -53,7 +53,7 @@ Cuidados: a lista é triagem, quem decide sou eu; tirar um vício não pode cria
 ## Como escrever cada artigo
 ```
 ---
-titulo: (30 a 65 letras, com as palavras da busca; diferente do título base e de qualquer outro site)
+titulo: (30 a 60 letras, com as palavras da busca; diferente do título base e de qualquer outro site)
 descricao: (110 a 160 letras)
 resumo: (uma frase para o quadro do artigo)
 autor: Nome do advogado, OAB/UF 000.000
@@ -126,7 +126,7 @@ administrativo, bancário, civil, condominial, consumidor, criminal, digital, em
 
 ## O que ainda falta (01/jan/2027)
 - As fichas vêm do resumo que a leitura de página devolve, não da letra da lei. A conferência confere número de artigo e números, não o sentido: por isso o texto do artigo nunca vai além do que a ficha diz.
-- Nas 13 áreas novas, só Consumidor teve artigo escrito e conferido de ponta a ponta. Nas outras, o mapa, as fichas e a pauta foram testados (12 artigos por área), mas o primeiro artigo de cada uma ainda vai ser escrito no primeiro cliente.
+- Nas 13 áreas novas, só Consumidor teve artigo escrito e conferido de ponta a ponta (3 artigos, num cliente de teste, com as quatro skills em sequência; a conferência barrou um número que não estava nas fichas, como deve). Nas outras, o mapa, as fichas e a pauta foram testados (12 artigos por área), mas o primeiro artigo de cada uma ainda vai ser escrito no primeiro cliente.
 - Pendências por área (o que falta ler na fonte) estão em cada arquivo de fichas: súmulas do STJ (bancário), resoluções da ANS (saúde) e da ANPD (digital), decisões do STF sobre plataformas, maconha e nomeação em concurso, usucapião em cartório, aposentadoria especial, divórcio em cartório com filhos menores.
 - Um site inteiro com os 12 artigos ainda não foi escrito.
 - A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade.

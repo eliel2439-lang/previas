@@ -255,7 +255,8 @@ def main():
         fora = [ma for ma in M['areas'] if ma['rota'] not in dono and ma not in novas]
         for ma in fora:
             nm = CURTO.get(chave(ma['rota']), chave(ma['nome']))
-            if nm not in removidas and nm != 'Civil': removidas.append(nm)   # 'civil' não vira filtro de texto: Código Civil, estado civil e registro civil aparecem em Família e em Imobiliário
+            if norm(nm) in ('primeira', 'areas', 'area', 'documentos', 'orientacao', 'atendimento', 'servicos', 'situacoes', 'ferramentas', 'conteudos', 'duvidas', 'contato'): pass   # página de apoio do modelo listada como área: sai, mas o nome dela é palavra comum e não vira filtro de texto (dava 257 menções falsas no modelo de consumidor)
+            elif nm not in removidas and nm != 'Civil': removidas.append(nm)   # 'civil' não vira filtro de texto: Código Civil, estado civil e registro civil aparecem em Família e em Imobiliário
             if nm == 'Civil': civil_saiu = True
             redir[ma['rota']] = renomes.get(ma['rota'], '')
             for r in list(P):

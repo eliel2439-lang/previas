@@ -36,7 +36,7 @@ for A in PT['artigos']:
     if re.search(r'R\$\s*\d', txt): item['travas'].append('valor em reais no texto')
     # 2. estrutura para o Google e para as respostas com IA (resposta primeiro, texto fácil de entender)
     t, d = cab.get('titulo', ''), cab.get('descricao', ''); kb = [w for w in chave(A['busca']).split() if len(w) > 3]
-    if not (30 <= len(t) <= 65): falha('google', 3, f'título com {len(t)} letras (de 30 a 65)')
+    if not (30 <= len(t) <= 60): falha('google', 3, f'título com {len(t)} letras (de 30 a 60: acima disso a site-completo reprova o título da página)')
     if sum(w in chave(t) for w in kb) < max(1, len(kb) - 1): falha('google', 4, f'título sem as palavras da busca "{A["busca"]}"')
     if not (110 <= len(d) <= 160): falha('google', 2, f'descrição com {len(d)} letras (de 110 a 160)')
     if len(hs) < 6: falha('google', 4, f'{len(hs)} subtítulos (mínimo 6)')

@@ -104,6 +104,11 @@ Se existir `<pasta do site>/artigos-do-blog/artigos-para-o-site.json` (ou `artig
 
 **Site fechado sem os artigos ainda (vale também quando esta skill é chamada direto, sem a faz-o-site, como na tarefa automática do Gestão 360):** antes da primeira passada, se a skill `site-artigos` existir (anthropic-skills:site-artigos) e ainda não houver `<pasta do site>/artigos-do-blog/artigos-para-o-site.json`, carregar a site-artigos e seguir o SKILL.md dela nessa pasta, com a MESMA `entrada.json`: pauta, escrever, conferir até SEM PONTO ABERTO. Ela tem mapa de 15 áreas; área sem mapa fica com os artigos do modelo e o resumo diz qual. Não fazer isso em prévia, nem para cliente que pediu site enxuto, pouco texto ou sem blog. Com o site fechado, rodar `conferir.py <pasta>/artigos-do-blog --fechar` da site-artigos e fazer push do kit (é o que impede o mesmo artigo de se repetir em outro site). Se a site-artigos não existir, seguir sem ela e dizer no resumo que os artigos são os do modelo.
 
+Erros que a primeira rodada das quatro skills em sequência achou (01/jan/2027, cliente de teste de Consumidor) e que viraram regra:
+- Link para artigo do modelo dentro de pergunta, resposta ou texto de OUTRA página continuava apontando para o artigo que saiu (página inexistente). O `artigos_proprios.py` agora percorre o conteúdo inteiro e manda esses links para a página de conteúdos.
+- No modelo de Consumidor, páginas de apoio listadas como "áreas" (primeira orientação, áreas, documentos) saíam e o nome delas virava filtro de texto: 257 menções falsas de "área que o cliente não atende". Nome que é palavra comum não vira filtro (`estrutura.py`).
+- Título de artigo com mais de 60 letras reprovava a conferência de títulos: a site-artigos passou a aceitar de 30 a 60.
+
 ## 3. Como o site deixa de ser igual aos outros
 Quatro camadas, da mais barata para a mais forte. O padrão da seção 1 não muda em nenhuma.
 1. **Peças** (`PECAS` no compor.py, tabela em `referencias/pecas.md`): cada lugar da página tem algumas versões; entra a menos usada, diferente do site anterior.
