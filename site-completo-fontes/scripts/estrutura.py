@@ -114,6 +114,16 @@ def main():
                 log.append('áreas do formulário que são o mesmo modelo viraram uma só: ' + ' + '.join(x.get('nome', '') for x in g) + ' = ' + nome_)
             areas_cli = nova; E['areas'] = nova
     redir = dict(M.get('redir') or {}); P = {p['rota']: p for p in M['paginas']}
+    # 01/jan/2027: os 11 modelos por área ganharam páginas de apoio (primeira consulta, áreas de atuação, documentos) que o motor lê como área.
+    # Com a lista de áreas do cliente elas já saíam; sem a lista (cliente só com o número ou a descrição) ficavam no site com blocos crus (texto colado, link repetido).
+    # O site tem o funil, a lista de documentos e os quadros de área dele: as páginas de apoio saem sempre.
+    APOIO = ('primeira-consulta', 'areas-de-atuacao', 'documentos')
+    ap_ = [r for r in P if r in APOIO or r.split('/')[0] in APOIO]
+    if ap_:
+        for r in ap_: redir[r] = ''
+        M['areas'] = [a for a in M.get('areas', []) if a['rota'] not in ap_]
+        M['assuntos'] = [x for x in M.get('assuntos', []) if not (isinstance(x, dict) and x.get('rota') in ap_)]
+        log.append('páginas de apoio do modelo saíram: ' + ', '.join(ap_))
     removidas = []   # nomes curtos das áreas que saíram (para conferir que não sobrou no texto)
 
     # ---------------- 1. áreas ----------------
@@ -293,8 +303,8 @@ def main():
             for p_ in M['paginas']:   # página de conteúdos e de perguntas: título e descrição sem a área que saiu
                 if p_['tipo'] in ('conteudos', 'faq') and rx.search(norm((p_.get('title') or '') + ' ' + (p_.get('desc') or ''))):
                     nm = M['cli']['nome']; ar_ = ', '.join(a.get('curto') or a['nome'] for a in novas)
-                    if p_['tipo'] == 'conteudos': p_['title'] = f'Artigos jurídicos | {nm}'[:60]; p_['desc'] = f'Artigos do escritório {nm} sobre Direito {ar_}: o que observar, quais documentos separar e quando procurar um advogado.'[:158]
-                    else: p_['title'] = f'Perguntas frequentes | {nm}'[:60]; p_['desc'] = f'Respostas do escritório {nm} às dúvidas mais comuns sobre atendimento, documentos, prazos e Direito {ar_}.'[:158]
+                    if p_['tipo'] == 'conteudos': p_['title'] = (f'Artigos jurídicos | {nm}' if len(f'Artigos jurídicos | {nm}') <= 60 else 'Artigos jurídicos do escritório'); p_['desc'] = f'Artigos do escritório {nm} sobre Direito {ar_}: o que observar, quais documentos separar e quando procurar um advogado.'[:158]
+                    else: p_['title'] = (f'Perguntas frequentes | {nm}' if len(f'Perguntas frequentes | {nm}') <= 60 else 'Perguntas frequentes sobre o atendimento'); p_['desc'] = f'Respostas do escritório {nm} às dúvidas mais comuns sobre atendimento, documentos, prazos e Direito {ar_}.'[:158]
                     for x in (M['ld'].get(p_['rota']) or []) if isinstance(M['ld'].get(p_['rota']), list) else []:
                         if isinstance(x, dict) and x.get('@type') in ('WebPage', 'CollectionPage', 'Blog'): x['name'] = p_['title']; x['description'] = p_['desc']
             for p_ in M['paginas']:   # dentro das páginas também: perguntas, quadros e links que falam da área que saiu

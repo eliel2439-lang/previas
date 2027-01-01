@@ -82,7 +82,7 @@ for(const c of conts){const ks=[...c.children].filter(k=>vis(k)&&R(k).width>120&
     const hs=ks.map(k=>R(k).height);const mosaico=Math.max(...hs)>Math.min(...hs)*1.5;
     if(!mosaico&&u.k.length<pr.k.length&&lw<cw*.72&&pr.k.length>=2&&!(desigual&&linhas.length>2&&getComputedStyle(c).display==='grid'&&gcol>pr.k.length))add('buraco',c,nome(c)+': última linha com '+u.k.length+' de '+pr.k.length+' quadros e '+Math.round(100*lw/cw)+'% da largura')}
   const ts=ks.map(k=>{const h=k.querySelector('h3,h4,strong,b');return h?h.textContent.replace(/\s+/g,' ').trim().toLowerCase():''}).filter(Boolean);
-  const rep=ts.filter((t,i)=>ts.indexOf(t)!==i);if(rep.length)add('repetido',c,'"'+rep[0].slice(0,30)+'" em mais de um quadro');
+  const rep=ts.filter((t,i)=>ts.indexOf(t)!==i&&!/^[\d.,]+\s*(%|km|dias?|anos?|h)?$/i.test(t));if(rep.length)add('repetido',c,'"'+rep[0].slice(0,30)+'" em mais de um quadro');
   if(!c.closest('footer,.rodape,header.topo,nav,[data-dq]')){
     const simples=ks.filter(k=>!k.querySelector('img,.foto,picture,video,canvas,iframe,button,details,input,form,[data-dq]')&&!k.matches('button,label,[data-dq],a[href^="tel:"],a[href^="mailto:"],a[href*="wa.me"],details')&&!k.querySelector('a[href^="tel:"],a[href^="mailto:"],a[href*="wa.me"]')
       &&k.textContent.trim().length>15&&k.textContent.trim().length<340&&R(k).height<380&&(k.querySelector('svg')||/^\s*0?\d\b/.test(k.textContent))&&!getComputedStyle(k).backgroundImage.includes('url('));

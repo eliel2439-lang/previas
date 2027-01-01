@@ -54,8 +54,11 @@ JS = r"""([tipo, VW]) => {
      if (tops.size > 1 || larg > bw.width + 2) pior = Math.min(pior, bw.width / (larg * 1.04)); } }
    if (pior < 1) { out.cortado.push(sel(e)); out.cabe[sel(e)] = [parseFloat(cs.fontSize), pior]; } });
  const h1 = pg.querySelector('h1');
- if (h1 && vis(h1)) { const rg = document.createRange(); rg.selectNodeContents(h1); const L = {}; [...rg.getClientRects()].forEach(r => { const y = Math.round(r.top / 4); L[y] = (L[y] || 0) + r.width; });
-   const ws = Object.values(L); if (ws.length > 1 && ws[ws.length - 1] < Math.max(...ws) * .38 && h1.innerText.trim().split(/\s+/).pop().length < 9) out.orfa = sel(h1);
+ if (h1 && vis(h1)) {   // 01/jan/2027: as linhas são juntadas pelo MEIO de cada pedaço de texto. Antes era pelo topo, e o itálico (4 px mais alto) virava outra "linha": "Advogado / perto de Sabará" saía como palavra sozinha
+   const fs = parseFloat(getComputedStyle(h1).fontSize) || 40; const rs = []; const tw1 = document.createTreeWalker(h1, NodeFilter.SHOW_TEXT); let n1;
+   while (n1 = tw1.nextNode()) { if (!n1.nodeValue.trim()) continue; const rg = document.createRange(); rg.selectNodeContents(n1); [...rg.getClientRects()].forEach(r => { if (r.width > 1) rs.push([r.top + r.height / 2, r.width]); }); }
+   rs.sort((a, b) => a[0] - b[0]); const ws = []; let c0 = null; rs.forEach(([c, w]) => { if (c0 === null || c - c0 > fs * .5) { ws.push(w); c0 = c; } else ws[ws.length - 1] += w; });
+   if (ws.length > 1 && ws[ws.length - 1] < Math.max(...ws) * .38 && h1.innerText.trim().split(/\s+/).pop().length < 9) out.orfa = sel(h1);
    const hb = h1.getBoundingClientRect().bottom + scrollY; const ct = [...document.querySelectorAll('a[href*="wa.me"], a[href^="tel:"], .bt')].filter(vis).some(a => { const r = a.getBoundingClientRect(); return r.top + scrollY >= 0 && r.bottom + scrollY <= H + 2; });
    out.primeira = {h1: hb <= H + 2, contato: ct}; }
  if (tipo === 'cel') pg.querySelectorAll('section').forEach(s => { const f = s.querySelector('.pr-fig, .bk-quem-f, .cp-fig'), t = s.querySelector('h1, h2');
@@ -139,11 +142,18 @@ def regras(P):
                 if cb and cb[0] and 0 < cb[1] < 1: add(dado[1], f'{dado[2]}{{font-size:{max(22, int(cb[0] * cb[1] * .97))}px!important;hyphens:manual!important;overflow-wrap:normal!important;word-break:normal!important}}')
                 else: add(dado[1], f'{dado[2]}{{hyphens:manual!important;overflow-wrap:normal!important}}')
             else: add(dado[1], f'{dado[2]}{{white-space:normal!important;height:auto!important;min-height:44px;text-align:center;overflow-wrap:anywhere;padding-block:.55em}}')
-        elif k == 'orfa': add(None, f'{dado[2]}{{text-wrap:balance}}')
+        elif k == 'orfa':
+            add(None, f'{dado[2]}{{text-wrap:balance}}')
+            if r != 'inicio' and tn.split()[0] in ('notebook', 'computador', 'tela', 'tablet'):   # o título já é equilibrado e a palavra continuava sozinha ("Advogado perto de / Sabará"): o destaque em itálico não quebra no meio, só nesta página e em tela larga
+                add(None, f'@media(min-width:1000px){{section.pg[data-rota="{r}"] {dado[2]} em{{white-space:nowrap}}}}')
         elif k == 'sozinho':
             _, fx, s, n, prim, gw = dado
             cs = [c for c in (4, 3, 2) if c <= max(prim, 2) + 1 and n % c != 1 and gw / c >= 220]
-            if cs: add(fx, f'{s}:has(>:nth-child({n}):last-child){{grid-template-columns:repeat({cs[0]},minmax(0,1fr))!important}}')
+            if cs:
+                c = cs[0]; rem = n % c
+                if rem == 0: add(fx, f'{s}:has(>:nth-child({n}):last-child){{grid-template-columns:repeat({c},minmax(0,1fr))!important}}')
+                else:   # 01/jan/2027: 5 quadros em 3 colunas deixavam a última linha com 2 de 3 (a varredura reprova linha que não fecha). A grade ganha colunas finas e os quadros da última linha ficam mais largos, fechando a linha
+                    add(fx, f'{s}:has(>:nth-child({n}):last-child){{grid-template-columns:repeat({c * rem},minmax(0,1fr))!important}}{s}:has(>:nth-child({n}):last-child)>*{{grid-column:span {rem}!important}}{s}:has(>:nth-child({n}):last-child)>:nth-last-child(-n+{rem}){{grid-column:span {c}!important}}')
     return R
 
 def aplica(site, R):

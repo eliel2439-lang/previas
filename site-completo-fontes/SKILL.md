@@ -228,3 +228,30 @@ para o próximo site já nascer certo (bloco `erros-raiz` do `pecas/pecas.css`, 
 Conferido só com a montagem rápida do site de teste 2 e a conferência de vida (sem falha). A bateria dos seis clientes não foi rodada depois disso.
 Depois de montar um site, rodar a site-celular e, por último, a site-erros.
 
+## Décima rodada: o que a leitura do texto inteiro e a bateria acharam (01/jan/2027, noite)
+A revisão da site-erros foi feita de verdade num site de teste (texto lido inteiro) e a bateria dos 6 clientes foi rodada de novo. Tudo abaixo estava passando nas conferências automáticas.
+- **Título do Google cortado**: "… presencial e on-lin" (o corte tirava letras, não palavras), "… Advocacia do" e "… Advocacia do Cons". Todo corte de título agora é por palavra inteira e sem palavra de ligação no fim (cidades.py, etapa1/extras.py, artigos_proprios.py, estrutura.py, página 404).
+- **Descrição da página inicial com dois pontos finais** (".."): tirado na etapa 1 e na montagem.
+- **Título do escritório colado** ("Escritório de advocacia em Curitiba Moreira Lins…"): o título em duas partes do modelo vira "parte 1: parte 2" (motor/conteudo.py).
+- **Artigo próprio**: a mensagem do WhatsApp era a do artigo do modelo (falava de outro assunto); agora cita o assunto do artigo. "Fontes oficiais" mostrava um artigo de lei só; agora traz todos os citados (site-artigos, conferir.py). O link solto com o nome do artigo do modelo, no fim de cada resposta das perguntas, sai inteiro.
+- **Página de perguntas**: o título era o do primeiro grupo do modelo com o contador grudado ("Atendimento e primeiro contato 4"). O contato mostra só 4 perguntas e leva à página de perguntas (as mesmas 10 nas duas era página repetida).
+- **Política, termos e cookies**: o título repetia o primeiro item, havia o link "Todas as perguntas" e parte ficava atrás de "Ver mais perguntas". Saíram.
+- **Termos de uso**: "A lista de documentos… Eles não são" virou "Ela não é".
+- **Página de cidade**: "Consumidor, com a mesma atenção…" virou "Direito do Consumidor, com…".
+- **Quadro de assunto**: "Em Curitiba e on-line Bancos e…" ganhou o ponto entre os dois pedaços. **Faixa com foto**: nome comprido saía cortado em letra grande ("Advogado de Direito…"); agora entra a cidade ou "Atendimento".
+- **Página de artigos**: título de nível 2 escondido antes dos quadros (o Google via pulo de H1 para H3).
+- **Chamada com câmera**: o botão ficava invisível e clicável antes de o texto aparecer; agora só recebe clique quando aparece.
+- **Abertura rápida da página interna** (ROTA_CEDO): no cabeçalho em faixa o texto subia aos trancos enquanto o arquivo chegava (pulo de 0,21 no celular). O cabeçalho agora só aparece quando chegou inteiro. Medido: pulo 0.
+- **Passo de tamanhos**: título com palavra sozinha que o equilíbrio não resolvia ("Advogado perto de / Sabará") ganha o destaque em itálico sem quebra, só naquela página e em tela larga.
+- **Conferência de gosto**: duas seções do mesmo fundo com uma faixa de foto de largura inteira entre elas não são vizinhas (era alarme falso).
+- **Modelo de Consumidor** (kit): o parágrafo final da página de compras on-line falava de planos de saúde; corrigido no modelo.
+- **Modelos novos por área (kit, 01/jan 13h38)**: os 11 modelos ganharam as páginas de apoio primeira consulta, áreas de atuação e documentos, que o motor lê como área. Com a lista de áreas do cliente elas saíam; sem a lista (cliente só com o número ou a descrição) ficavam no site com texto colado ("escritórioO"), link repetido e a conta de áreas errada ("4 áreas" num escritório de uma). Agora o passo de estrutura roda SEMPRE e tira as três. Achado na bateria: os clientes 2, 3, 4 e 5 não têm lista de áreas.
+- **Montagem reaproveitada esconde conserto**: mudança em etapa1/ ou motor/ só aparece montando do zero (apagar `etapa1` e `trabalho` da pasta do site, ou a pasta `site` do cliente da bateria). A bateria de 01/jan passou duas vezes com a montagem antiga antes de mostrar as falhas.
+- **Mais de 8 quadros com foto num bloco**: os 8 primeiros ficam em quadro e o resto vira uma linha de links ("Também: …"), nos blocos de assuntos e de cartões.
+- **Grade com 5 quadros**: o conserto de tamanhos punha 3 + 2 e a varredura reprovava a linha que não fecha. Agora os quadros da última linha ficam mais largos e fecham a linha.
+- **Título com palavra sozinha**: a conta das linhas juntava pelo topo e o itálico (4 px mais alto) virava outra linha; era alarme falso. Agora junta pelo meio do texto.
+- **Varredura**: número igual em dois quadros da faixa de números ("5 assuntos", "5 cidades") não é título repetido.
+- **Banco de fatos da lei**: chave de anotação do arquivo (`_conferido`) parava a montagem quando a página não casava com nenhuma área.
+- **Título de capítulo** (formato capítulos): não parte mais a palavra ("finan-ciamento").
+- **Dicionário**: carteirinha.
+

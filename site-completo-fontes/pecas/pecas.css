@@ -563,7 +563,7 @@ a.or-pt:hover{color:var(--ac)}
 .arc .foto{display:block;aspect-ratio:16/10;margin-bottom:1.1rem;position:relative;overflow:hidden;min-height:0;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 26%,var(--bg-2)),var(--bg-3) 70%)}   /* display:block: num span a proporção não vale e a foto sumia (largura 0) */
 .arc .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}   /* foto em pé esticava o cartão (397x428 no lugar de 16/10) e abria um buraco de 800 px */
 .arc-a{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);font-weight:600}
-.arc h3{margin:.5rem 0 .6rem;font-size:clamp(1.25rem,1.05rem + .7vw,1.6rem)}
+.arc :is(h2,h3){margin:.5rem 0 .6rem;font-size:clamp(1.25rem,1.05rem + .7vw,1.6rem)}
 .arc p{font-size:1.02rem}
 /*@fim*/
 
@@ -742,7 +742,7 @@ a.or-pt:hover{color:var(--ac)}
 .pf-capitulos{counter-reset:cap}
 .pf-capitulos>section.bk>.wrap:has(>.cab){display:grid;grid-template-columns:minmax(0,.36fr) minmax(0,1fr);column-gap:clamp(2rem,5vw,6.5rem);align-items:start}
 .pf-capitulos>section.bk>.wrap>.cab{grid-row:1/span 20;position:sticky;top:6.5rem;counter-increment:cap;margin-bottom:0}
-.pf-capitulos>section.bk>.wrap>.cab h2{font-size:clamp(1.7rem,1.1rem + 1.7vw,2.8rem);overflow-wrap:break-word;hyphens:auto}
+.pf-capitulos>section.bk>.wrap>.cab h2{font-size:clamp(1.7rem,1.1rem + 1.7vw,2.8rem);overflow-wrap:break-word;hyphens:manual}
 .pf-capitulos>section.bk>.wrap>.cab::before{content:counter(cap,decimal-leading-zero);display:block;font:400 clamp(3.4rem,2rem + 4.6vw,7.2rem)/.86 var(--ft);color:transparent;-webkit-text-stroke:1px var(--ac);margin-bottom:.9rem;letter-spacing:-.04em}
 .pf-capitulos>section.bk>.wrap:has(>.cab)>:not(.cab){grid-column:2;min-width:0}
 .pf-capitulos>section+section{border-top:1px solid var(--line)}
@@ -995,6 +995,7 @@ a.or-pt:hover{color:var(--ac)}
 /*@fim*/
 
 /*@bk-fotos*/
+.bk-tb{margin-top:1.4rem;line-height:1.9}.bk-tb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ac);text-underline-offset:.2em;padding:.35em 0;display:inline-block}
 .bk-as-fotos{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
 .bk-as-f{position:relative;overflow:hidden;padding:0;min-height:340px;aspect-ratio:4/4.4;display:flex;flex-direction:column;justify-content:flex-end;background:#0b0d12;box-shadow:none;isolation:isolate}
 .bk-as-f .foto{position:absolute;inset:0;border-radius:0}
@@ -1338,7 +1339,7 @@ footer.r-painel{background:var(--bg);border-top:0}
 .hr-g .arc .foto{position:absolute;inset:0;display:block}
 .hr-g .arc .arc-a{white-space:normal;overflow-wrap:anywhere;min-width:0}.hr-g .arc .sobre-foto{min-width:0;max-width:100%}
 .hr-dest{min-height:clamp(420px,56vh,580px)!important}.hr-mini{min-height:200px!important}
-.hr-dest h3{font-size:clamp(1.8rem,1.3rem + 1.8vw,2.9rem);line-height:1.08;max-width:22ch}.hr-mini h3{font-size:clamp(1.2rem,1rem + .7vw,1.6rem);line-height:1.15}
+.hr-dest :is(h2,h3){font-size:clamp(1.8rem,1.3rem + 1.8vw,2.9rem);line-height:1.08;max-width:22ch}.hr-mini :is(h2,h3){font-size:clamp(1.2rem,1rem + .7vw,1.6rem);line-height:1.15}
 .hr-dest .arc-r{font-size:1.04rem;max-width:52ch}
 .arq-g{display:flex;flex-wrap:wrap;gap:clamp(.9rem,1.5vw,1.4rem)}.arq-g>.arq{flex:1 1 calc(33.333% - 1.4rem);min-width:min(100%,300px)}
 .arq{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(300px,24vw,360px)}
@@ -1679,7 +1680,7 @@ section.sec,section.sec-c,header.pcab{overflow-x:clip}.op-cid{max-width:100%;fle
 .arc{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(380px,32vw,470px)}
 .arc .foto{position:absolute;inset:0;aspect-ratio:auto;margin:0}
 .arc .sobre-foto{position:relative;display:grid;gap:.55rem}
-.arc h3{margin:0;font-size:clamp(1.4rem,1.1rem + .95vw,1.95rem);line-height:1.12;color:#fff}
+.arc :is(h2,h3){margin:0;font-size:clamp(1.4rem,1.1rem + .95vw,1.95rem);line-height:1.12;color:#fff}
 .arc-a{font-size:.9rem;color:var(--ac)}
 .arc-r{font-size:1.02rem;line-height:1.5;color:rgba(255,255,255,.84);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .arc-ir{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:1rem;color:#fff;margin-top:.2rem}.arc-ir svg{width:20px;height:20px;color:var(--ac);transition:transform .4s var(--ease)}
@@ -1908,7 +1909,8 @@ section.sec,section.sec-c,header.pcab{overflow-x:clip}.op-cid{max-width:100%;fle
 .fx .chc-foto::after{opacity:calc(.25 + var(--b)*.75)}
 .fx .chc-aros{display:block;position:absolute;inset:0;z-index:-1;pointer-events:none}
 .fx .chc-aros i{position:absolute;left:50%;top:50%;width:38vw;height:66vh;margin:-33vh 0 0 -19vw;border-radius:30px;border:1px solid color-mix(in srgb,var(--ac) 70%,transparent);--k:calc(var(--q,0)*2.4 - var(--j)*.22);transform:scale(calc(1.12 + var(--j)*.2 + max(var(--k),0)*4.5));opacity:calc(.75 - var(--j)*.2 - max(var(--k),0)*1.7)}
-.fx .chc-in{opacity:var(--b);transform:translate3d(0,calc((1 - var(--b))*44px),0)}
+.fx .chc-in{opacity:var(--b);transform:translate3d(0,calc((1 - var(--b))*44px),0);animation:chcToque 1s linear both paused;animation-delay:calc(var(--b)*-1s)}
+@keyframes chcToque{0%,8%{visibility:hidden;pointer-events:none}9%,100%{visibility:visible;pointer-events:auto}}
 .fx .chc-dica{display:flex;align-items:center;gap:.8rem;position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);opacity:calc(1 - var(--a)*3)}
 .fx .chc-dica::before{content:"";width:1px;height:34px;background:linear-gradient(var(--ac),transparent)}
 }
@@ -2067,6 +2069,10 @@ h1,h2,h3,h4,.bt{hyphens:manual;-webkit-hyphens:manual}
 .alivia :is(.tq-lat,.tq-tela,.tq-tile .foto,.tq-revista .tq-foto,.cp-fundo) img{animation:none!important}
 /* 31/dez: no fundo claro os tons alt e alt2 eram a MESMA cor (duas seções vizinhas ficavam iguais); alt2 passa a puxar um pouco para a cor da logo */
 .tema-claro .sec.alt2,.tema-claro .sec-c.alt2,.tema-claro .bk.alt2{background-color:color-mix(in srgb,var(--bg-2) 84%,var(--ac))}
+/* 01/jan/2027 (bateria): página de área com muitos assuntos passava de 10 telas no celular. No celular a faixa de foto do meio da página sai, a lista de documentos mostra 4 antes de abrir e os links do fim da página ficam numa linha que rola */
+@media (min-width:861px) and (max-width:1399px){.pcab.h-lado .pc-h1.h1-longo{font-size:clamp(2.1rem,1rem + 2.8vw,3.5rem);max-width:none}}   /* cabeçalho com foto ao lado: a coluna do texto é estreita e o título comprido ficava em 5 linhas no notebook baixo */
+@media (min-width:861px){.doc-lista>.doc-i:last-child:nth-child(odd){grid-column:1/-1}}   /* número ímpar de documentos deixava o último sozinho em meia largura */
+@media (max-width:600px){section.pg :is(.pf-guia,.pf-capitulos,.pf-faixas,.pf-painel)>.pf-faixa{display:none!important}section.pg .doc-tg:not(:checked)+.doc-lista .doc-i:nth-child(n+5){display:none!important}section.pg :is(.pf-guia,.pf-capitulos,.pf-faixas,.pf-painel)>.ch-foto{min-height:56svh!important}section.pg .liga{padding-block:1.4rem!important}section.pg .liga-l{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;max-width:100%;padding-bottom:2px;overscroll-behavior-x:contain}section.pg .liga-l::-webkit-scrollbar{display:none}section.pg .liga-l li{flex:none}section.pg .liga-l a{white-space:nowrap}}
 /*@fim*/
 /*@celular-regras*/
 /* as mesmas regras da skill site-celular (regras/site-completo.css): o site já nasce com elas. Mudou lá, copiar para cá. */

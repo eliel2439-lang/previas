@@ -1437,7 +1437,7 @@ class Site:
         except Exception: return ''
         import unicodedata
         nm = unicodedata.normalize('NFKD', (ar['nome'] + ' ' + (ar.get('curto') or '')).lower()).encode('ascii', 'ignore').decode()
-        fs = next((v['fatos'] for k, v in B.items() if k != '_sobre' and any(c in nm for c in v['casa'])), None)
+        fs = next((v['fatos'] for k, v in B.items() if isinstance(v, dict) and v.get('fatos') and any(c in nm for c in v.get('casa') or [])), None)   # chaves de anotação do arquivo (_sobre, _conferido) são texto: sem o isinstance a montagem parava
         if not fs or len(fs) < 3: return ''
         s.css('interna', 'lei'); curto_ = ar.get('curto') or ar['nome']
         def um(f):
@@ -1537,7 +1537,8 @@ class Site:
         if fmt in ('pf-faixas', 'pcid-faixas') or (fmt == 'pcid-radar' and cid and cid != s.cid): return ''   # esses já têm o destaque deles (foto em tela cheia; radar com os quilômetros gigantes). A cidade da sede não tem quilômetro: leva a foto
         palavra = cid or (re.sub(r'^Direito (d[oae]s? )?', '', nome).strip() or nome)
         s.css('pf-faixas')
-        return s.faixa_foto(p, idx, curto(palavra, 22)).replace('class="pf-faixa"', 'class="pf-faixa dq"', 1)
+        if len(palavra) > 22: palavra = 'On-line' if p['tipo'] == 'online' else (s.cid if s.cid and len(s.cid) <= 22 else 'Atendimento')   # nome comprido saía cortado ("Advogado de Direito…") em letra grande sobre a foto
+        return s.faixa_foto(p, idx, palavra).replace('class="pf-faixa"', 'class="pf-faixa dq"', 1)
     def pag_cab(s, p, idx):
         k = s.E['pagcab']; s.css('pagcab', k)
         tipo = p['tipo']; leg = tipo in ('legal', '404')
@@ -1562,7 +1563,7 @@ class Site:
             def qd(a, i, cls): return (f'<a class="arc cartao {cls}" href="#/{esc(a["rota"])}"><span class="foto">{img(a.get("foto") or s.foto_banco(i), "", "(max-width:860px) 90vw, 50vw", prio=i == 0)}</span><span class="sobre-foto"><span class="arc-a">{esc(a.get("area") or "Artigo")}</span>'
                                        f'<h3>{esc(a["t"])}</h3>' + (f'<span class="arc-r">{esc(a.get("resumo") or "")}</span>' if i == 0 else '') + f'<span class="arc-ir">Ler o artigo {ICO["seta"]}</span></span></a>')
             return (f'<header class="pcab h-rev" data-fx="capa-artigos"><div class="wrap">{trilha}<div class="hr-top"><div>{s.olho(olho)}{h1}</div><div class="hr-lead">{lead}<p class="hr-n"><b data-conta="{len(A)}">{len(A)}</b><span>artigos para ler antes da conversa</span></p></div></div>'
-                    f'<div class="hr-g" data-stg>{qd(A[0], 0, "hr-dest")}<div class="hr-lado">{qd(A[1], 1, "hr-mini")}{qd(A[2], 2, "hr-mini")}</div></div></div></header>')
+                    f'<h2 class="sr">Artigos em destaque</h2><div class="hr-g" data-stg>{qd(A[0], 0, "hr-dest")}<div class="hr-lado">{qd(A[1], 1, "hr-mini")}{qd(A[2], 2, "hr-mini")}</div></div></div></header>')
         s.css('interna'); vida = '<span class="cp-vida pc-vida" aria-hidden="true"><i></i><i></i><i></i></span>'; fatos = s.fatos(p)
         if k == 'h-lado':
             ret = tipo == 'o-escritorio' and len(s.retratos) >= 2
@@ -1612,6 +1613,12 @@ class Site:
                     + (f'<p class="om-l cd-end">{ICO["pino"]}<span>{esc(d["end"])}</span></p>' if c.get('rua') else '')
                     + f'<div class="bts"><a class="bt" href="{esc(rota_url)}" target="_blank" rel="noopener">{ICO["pino"]}Rota de {esc(d["cidade"])}</a>{s.bt_wa("Falar no WhatsApp", p.get("wa"), cls="bt bt-l")}</div>'
                     + (f'<div class="cd-viz"><p class="olho">Cidades vizinhas também atendidas</p><ul class="op-cid">{viz}</ul></div>' if viz else '') + '</div></div></section>')
+        if k == 'faq' and p['tipo'] == 'legal':   # política e termos: os itens não são perguntas (o título repetia o primeiro item, havia o link "Todas as perguntas" e metade ficava atrás de "Ver mais perguntas")
+            _q0 = ((b.get('faq') or [{}])[0].get('q') or '').strip().lower()
+            _h2 = 'Ponto por ponto' if not h2 or re.sub(r'<[^>]+>', '', h2).strip().lower() == _q0 else h2
+            return re.sub(r'<button type="button" class="bt bt-l fq-mais-bt">.*?</button>', '', s.faq(b.get('faq'), _h2, '', mais=False), flags=re.S)
+        if k == 'faq' and p['tipo'] == 'faq':   # página de perguntas: o título vinha do primeiro grupo do modelo com o contador grudado ("Atendimento e primeiro contato 4") em cima das perguntas de todos os grupos
+            h2 = 'Dúvidas <em>mais comuns</em>' if sum(1 for x in p['blocos'] if x['k'] == 'faq') == 1 else re.sub(r'\s+\d+\s*(?=(</em>)?$)', '', h2 or '')
         if k == 'faq': return s.faq(b.get('faq'), h2 or 'Dúvidas frequentes', ol or 'Dúvidas', mais=p['tipo'] != 'faq')
         if k == 'chamada': return s.chamada({'olho': ol, 'h2': h2 or 'Fale com o escritório', 'ps': b.get('ps')}, p.get('wa'))
         if k == 'artigos' and p['tipo'] == 'conteudos' and len(s.M['artigos']) >= 3:
@@ -1634,7 +1641,8 @@ class Site:
             links = re.findall(r'<a href="#/([^"]+)"[^>]*>(.*?)</a>', b.get('html') or '', re.S); its = []
             for r, inner in links:
                 t = re.search(r'<b>(.*?)</b>', inner, re.S); t = re.sub(r'<[^>]+>', '', t.group(1)).strip() if t else re.sub(r'<[^>]+>', ' ', inner).strip()
-                d = re.sub(r'<[^>]+>', ' ', re.sub(r'<b>.*?</b>', '', inner, count=1, flags=re.S)); d = re.sub(r'\s+', ' ', d).strip()
+                _pd = [re.sub(r'\s+', ' ', x).strip() for x in re.split(r'<[^>]+>', re.sub(r'<b>.*?</b>', '', inner, count=1, flags=re.S))]; _pd = [x for x in _pd if x]
+                d = ' '.join(x + ('.' if i < len(_pd) - 1 and not re.search(r'[.!?:;,…]$', x) and _pd[i + 1][:1].isupper() else '') for i, x in enumerate(_pd))   # "Em Curitiba e on-line Bancos e…" saía sem ponto entre os dois pedaços
                 d = re.sub(r'^\d+\s*', '', d)   # número do modelo grudado ("01Contrato…")
                 if t and d.lower().startswith(t.lower()): d = d[len(t):].strip(' .:-')
                 ar_ = next((a for a in s.M['areas'] if a['rota'] == r), None)
@@ -1658,8 +1666,11 @@ class Site:
             fotos = [s.foto_de_rota(r) for r, _, _ in its]
             if all(fotos):
                 s.css('bk-fotos')
+                tb_ = ''
+                if len(its) > 8:   # mais de 8 quadros com foto de uma vez é parede de quadros (reprovado): os 8 primeiros em quadro, o resto numa linha de links, sem perder nenhum
+                    tb_ = '<p class="bk-tb mudo">Também: ' + ' · '.join(f'<a href="#/{esc(r)}">{esc(t)}</a>' for r, t, _ in its[8:]) + '</p>'; its = its[:8]; fotos = fotos[:8]
                 lis = ''.join(f'<a class="bk-as bk-as-f cartao" href="#/{esc(r)}"><span class="foto">{img(fotos[i], "", "(max-width:860px) 85vw, 66vw")}</span>{s.cm_logo()}<span class="sobre-foto"><span class="num">{i + 1:02d}</span><h3>{esc(t)}</h3>' + (f'<span class="bk-as-d">{esc(curto(d, 150))}</span>' if d and d.lower() != t.lower() and not ecoa(t, d) else '') + f'<span class="bk-mais">Ver o assunto {ICO["seta"]}</span></span></a>' for i, (r, t, d) in enumerate(its))
-                return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-as-grade bk-as-fotos" data-car data-stg>{lis}</div><div class="car-pts"></div></div></section>'
+                return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-as-grade bk-as-fotos" data-car data-stg>{lis}</div><div class="car-pts"></div>{tb_}</div></section>'
             lis = ''.join(f'<a class="bk-as cartao" href="#/{esc(r)}"><span class="num">{i + 1:02d}</span><h3>{esc(t)}</h3>{f'<p class="mudo">{esc(d)}</p>' if d and d.lower() != t.lower() and not ecoa(t, d) else ''}<span class="bk-mais">{ICO["seta"]}</span></a>' for i, (r, t, d) in enumerate(its))
             return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-as-grade" data-stg>{lis}</div></div></section>'
         if k == 'docs':
@@ -1709,9 +1720,12 @@ class Site:
                     if not fotos[i] and isinstance(x, dict): fotos[i] = foto_por_texto(x.get('t', '') + ' ' + (x.get('d') or ''), s.c.get('tel') or s.c['nome'], tirar=set(f for f in fotos if f))
             if all(fotos) and len(set(fotos)) == len(fotos):   # cada cartão com a foto dele: quadro com foto e texto por cima
                 s.css('bk-fotos')
+                tb2_ = ''
+                if len(itens) > 8:   # mesma regra dos assuntos: até 8 quadros com foto de uma vez; o resto vira linha de links
+                    tb2_ = '<p class="bk-tb mudo">Também: ' + ' · '.join((f'<a href="#/{esc(x["rota"])}">{esc(x["t"])}</a>' if x.get('rota') else esc(x['t'])) for x in itens[8:]) + '</p>'; itens = itens[:8]; fotos = fotos[:8]
                 cs = ''.join((f'<a class="bk-cart bk-as-f cartao" href="#/{esc(x["rota"])}">' if x.get('rota') else '<div class="bk-cart bk-as-f cartao">') + f'<span class="foto">{img(fotos[i], "", "(max-width:860px) 85vw, 66vw")}</span>{s.cm_logo()}<span class="sobre-foto"><span class="num">{i + 1:02d}</span><h3>{esc(x["t"])}</h3>'
                              + (f'<span class="bk-as-d">{esc(curto(x["d"], 150))}</span>' if x.get("d") and x["d"].strip().lower() != x["t"].strip().lower() and not ecoa(x["t"], x["d"]) else '') + ('</span></a>' if x.get('rota') else '</span></div>') for i, x in enumerate(itens))
-                return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-as-grade bk-as-fotos" data-car data-stg>{cs}</div><div class="car-pts"></div></div></section>'
+                return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-as-grade bk-as-fotos" data-car data-stg>{cs}</div><div class="car-pts"></div>{tb2_}</div></section>'
             cs = ''.join((f'<a class="bk-cart cartao" href="#/{esc(x["rota"])}">' if x.get('rota') else '<div class="bk-cart">') + f'<span class="num">{i + 1:02d}</span><h3>{esc(x["t"])}</h3>' + (f'<p class="mudo">{esc(x["d"])}</p>' if x.get("d") and x["d"].strip().lower() != x["t"].strip().lower() and not ecoa(x["t"], x["d"]) else '') + ('</a>' if x.get('rota') else '</div>') for i, x in enumerate(itens))
             return f'<section class="sec bk{alt}"><div class="wrap">{cab}<div class="bk-cart-grade" data-stg>{cs}</div></div></section>'
         if k == 'montador':
@@ -1850,7 +1864,7 @@ class Site:
     def pagina(s, p, idx):
         if p['tipo'] == '404':
             s.css('pagcab')
-            return (f'<section class="pg" data-rota="404" data-title="Página não encontrada | {esc(s.c["nome"])[:30]}"><header class="pcab h-tipo p404"><div class="wrap"><p class="olho">Erro 404</p><h1>Esta página <em>não existe</em></h1>'
+            return (f'<section class="pg" data-rota="404" data-title="Página não encontrada | {esc(s.c["nome"] if len(s.c["nome"]) <= 34 else (s.c.get("curta") or re.sub(r"(\s+(de|do|da|dos|das|e|em))+$", "", s.c["nome"][:34].rsplit(" ", 1)[0])))}"><header class="pcab h-tipo p404"><div class="wrap"><p class="olho">Erro 404</p><h1>Esta página <em>não existe</em></h1>'
                     f'<p class="lead">O endereço pode ter mudado. Volte ao início ou fale direto com o escritório.</p><div class="bts"><a class="bt" href="#/">Voltar ao início</a>{s.bt_wa(cls="bt bt-l")}</div></div></header></section>')
         partes = [s.pag_cab(p, idx)]
         for j, b in enumerate(p['blocos']):
@@ -1880,7 +1894,7 @@ class Site:
             hd = s.horario_destaque()
             if hd: blocos.insert(min(1, len(blocos)), hd)
         if p['tipo'] == 'contato' and s.M.get('faq') and not any(b['k'] == 'faq' for b in p['blocos']):   # as perguntas gerais moram aqui (saíram da página inicial)
-            fq = s.faq(None, 'Antes do <em>primeiro contato</em>', 'Perguntas frequentes')
+            fq = s.faq(s.M['faq'][:4] if any(x['rota'] == 'perguntas-frequentes' for x in s.M['paginas']) else None, 'Antes do <em>primeiro contato</em>', 'Perguntas frequentes')   # com a página de perguntas no site, o contato mostra só 4 e leva a ela (as mesmas 10 nas duas páginas eram página repetida para o Google)
             if fq: blocos.append(fq)
         fmt = s.formato(p)
         if p['tipo'] == 'artigo':   # o resumo do artigo em destaque, antes do texto (os pontos são do próprio artigo, reescritos com o resto)
@@ -2103,7 +2117,7 @@ class Site:
                    '<h2>WhatsApp, mapa e outros serviços</h2><p>Ao tocar nos botões de WhatsApp, telefone, e-mail, mapa ou redes sociais, você sai deste site e passa a usar o serviço escolhido, que tem as próprias regras de privacidade e de cookies.</p>'
                    '<h2>Como recusar, mudar de ideia ou apagar</h2><p>No aviso de cookies você pode tocar em Recusar: a medição não é ligada e o site funciona do mesmo jeito. Para mudar a sua escolha a qualquer momento, <a href="#/politica-de-cookies" data-ck-muda>abra o aviso de novo</a>. Você também pode bloquear ou apagar cookies nas configurações do seu navegador.</p>'
                    f'<h2>Dúvidas</h2><p>Em caso de dúvida sobre os seus dados, fale com a {esc(nome_)} pelos canais da página de contato. Veja também a <a href="#/politica-de-privacidade">Política de privacidade</a>.</p>')
-            M['paginas'].append({'rota': 'politica-de-cookies', 'tipo': 'legal', 'title': f'Política de Cookies | {nome_}'[:60], 'desc': f'Quais cookies o site da {nome_} usa, para que servem, o que fica guardado no seu aparelho e como recusar ou apagar no navegador.'[:158],
+            M['paginas'].append({'rota': 'politica-de-cookies', 'tipo': 'legal', 'title': (f'Política de Cookies | {nome_}' if len(f'Política de Cookies | {nome_}') <= 60 else 'Política de Cookies do site do escritório'), 'desc': f'Quais cookies o site da {nome_} usa, para que servem, o que fica guardado no seu aparelho e como recusar ou apagar no navegador.'[:158],
                                  'h1': 'Política de Cookies', 'wa': mod.get('wa'), 'olho': mod.get('olho') or 'Informações legais', 'lead': mod.get('lead') or '', 'pontos': [], 'foto': None,
                                  'blocos': [{'k': 'texto', 'olho': '', 'h2': '', 'ps': [], 'lis': [], 'faq': [], 'html': txt, 'foto': None}]})
             _lp = M['ld'].get('politica-de-privacidade') or M['ld'].get(mod['rota'])
@@ -2224,6 +2238,8 @@ class Site:
                 if 30 <= len(t + suf) <= 60 and suf.strip(' |') and suf.strip(' |').lower() not in t.lower(): return 'data-title="' + esc(t + suf) + '"'
             return m.group(0)
         corpo = re.sub(r'data-title="([^"]*)"', _tit, corpo)
+        corpo = re.sub(r'(data-title="[^"]*?)(?:\s+(?:de|do|da|dos|das|e|em|com|para|no|na|ou))+"', r'\1"', corpo)   # "… Advocacia do"
+        corpo = re.sub(r'(data-desc="[^"]*[^."])\.\.(?=")', r'\1.', corpo)
         if s.claro:   # 31/dez (lote 8): no fundo claro duas seções vizinhas não ficam com o mesmo tom (a faixa na cor da logo antes da chamada na cor da logo; a faixa clara ao lado dos quadros de situação, que já têm esse tom)
             def _tom(c):
                 k = c.split()
@@ -2347,8 +2363,9 @@ def horario_dados(h, almoco=None):
 # a fonte é arquivo pré-carregado e este trecho é retirado (no_ar.py).
 # 01/jan/2027: no arquivo único, quem abre direto uma página interna (#/rota) só via a página depois de baixar o arquivo INTEIRO (o script que troca de página fica no fim): 6,3 s no 4G lento.
 # Este script curto, no <head>, já mostra a seção da rota enquanto o arquivo chega (1,6 s). O motor.js tira esta folha quando assume.
+# O cabeçalho só aparece quando chegou inteiro (já existe o bloco seguinte): no cabeçalho em faixa o texto fica preso embaixo e subia aos trancos enquanto o arquivo chegava (pulo de 0,21 no celular, achado na bateria de 01/jan/2027).
 ROTA_CEDO = ("<script>/*rota-cedo*/(function(){var h=decodeURIComponent(location.hash).split('?')[0].replace(/\\/$/,'');if(h.indexOf('#/')!==0||h.length<3)return;"
-             "var s=document.createElement('style');s.id='rota-cedo';s.textContent='section.pg{display:none!important}section.pg[data-rota=\"'+h.slice(2).replace(/[^a-zA-Z0-9\\/_-]/g,'')+'\"]{display:block!important}';"
+             "var s=document.createElement('style');s.id='rota-cedo';s.textContent='section.pg{display:none!important}section.pg[data-rota=\"'+h.slice(2).replace(/[^a-zA-Z0-9\\/_-]/g,'')+'\"]{display:block!important}section.pg>header:not(:has(+*))>*{visibility:hidden}';"
              "document.head.appendChild(s)})()</script>")
 ESPERA_FONTE = ("<style>.sf body{visibility:hidden}</style><script>/*espera-fonte*/(function(d){var h=d.documentElement,f=function(){h.classList.remove('sf')};h.classList.add('sf');"
                 "try{Promise.all([d.fonts.load('1em T'),d.fonts.load('italic 1em T'),d.fonts.load('1em X')]).then(f,f)}catch(e){f()}setTimeout(f,450)})(document)</script>")
@@ -2473,6 +2490,7 @@ def main():
     html = re.sub(r'<h[23][^>]*>\s*Ferramentas e resultados aproximados\s*</h[23]>\s*<p>.*?</p>', '', html, flags=re.S)
     html = re.sub(r'<details\b[^>]*>\s*<summary>\s*<span>Ferramentas e resultados aproximados</span>.*?</details>', '', html, count=1, flags=re.S)   # só o bloco dele: um padrão mais largo apagava a página de termos inteira
     html = html.replace(', ferramentas com resultado aproximado', ', contato pelo WhatsApp')
+    html = re.sub(r'(lista de documentos dá um resultado aproximado[^.<]*\. )Eles não são parecer jurídico e precisam ser conferidos', r'\1Ela não é parecer jurídico e precisa ser conferida', html)
     html = html.replace('O contador de prazos, as calculadoras de rescisão e de horas extras e a lista de documentos dão resultados aproximados, a partir do que você informa. Eles não são parecer jurídico e precisam ser conferidos com o advogado.', '')
     try:   # menu de celular e barra de baixo no padrão do Eliel (30/dez/2026): o mesmo arquivo da skill site-celular
         import menu_cel; html = menu_cel.aplica(html)

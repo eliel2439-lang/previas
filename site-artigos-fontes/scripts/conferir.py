@@ -118,7 +118,15 @@ for A in PT['artigos']:
             return f'<p>{x}</p>'
         cls = {'em poucas palavras': ' class="art-resumo"', 'perguntas rapidas': ' class="art-faq"', 'na pratica do escritorio': ' class="art-pratica"'}
         corpo_h = ''.join(f'<section{cls.get(chave(b["h2"] or ""), "")}>' + (f'<h2>{html.escape(b["h2"])}</h2>' if b['h2'] else '') + ''.join(par(x) for x in b['ps']) + '</section>' for b in B)
-        fontes = list({x['fonte']: dict(lei=x['lei'], url=x['fonte']) for x in usados}.values())
+        _gr = {}
+        for x in usados: _gr.setdefault(x['fonte'], []).append(x['lei'])
+        def _rot(ls):   # vários artigos da mesma lei viram uma linha só, com todos ("CDC: arts. 6º, VIII; 18, § 1º; 26"); antes ficava só o último e parecia que o texto inteiro vinha de um artigo
+            ls = list(dict.fromkeys(ls))
+            if len(ls) == 1: return ls[0]
+            pr = [re.split(r',?\s*arts?\.\s*', l, 1) for l in ls]
+            if all(len(p) == 2 and p[0] == pr[0][0] for p in pr): return pr[0][0] + ': arts. ' + '; '.join(p[1] for p in pr)
+            return '; '.join(ls)
+        fontes = [dict(lei=_rot(ls), url=u) for u, ls in _gr.items()]
         corpo_h += '<section class="art-fontes"><h2>Fontes oficiais</h2><ul>' + ''.join(f'<li><a href="{html.escape(x["url"])}" rel="noopener">{html.escape(x["lei"])}</a></li>' for x in fontes) + f'</ul><p>Texto revisado em {html.escape(cab.get("revisado", ""))}. Traz a regra geral da lei e não substitui a análise do caso.</p></section>'
         meio = ''.join((f'<h2>{html.escape(b["h2"])}</h2>' if b['h2'] else '') + ''.join(par(x) for x in b['ps']) for b in B if not (b['h2'] and chave(b['h2']) in ('em poucas palavras', 'perguntas rapidas')))
         item['site'] = dict(rota=A['id'], t=t, descricao=d, resumo=cab.get('resumo', d), area=mapa(A['area'])['nome'], busca=A['busca'], autor=aut, revisado=cab.get('revisado'), html=corpo_h,

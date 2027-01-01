@@ -49,19 +49,21 @@ def gera(M, E, semente, maximo=8):
         lead = (f'O escritório fica em {cid}, a cerca de {dk} km de {n} em linha reta. '
                 + (f'A conversa pode ser presencial, com hora marcada, ou on-line, sem sair de {n}.' if online else f'O atendimento é presencial, com hora marcada.'))
         desc = f'{c["nome"]}: escritório em {cid}, a cerca de {dk} km de {n}' + (', com atendimento on-line' if online else '') + (f'. {lista_e(ns)}.' if ns else '.')
+        if len(desc) < 122: desc += f' Atendimento presencial com hora marcada em {cid}' + (' ou on-line.' if online else '.')   # nome curto de escritório e de cidade deixava a descrição com menos de 120 letras (reprovava no SEO)
+        if len(desc) < 122: desc += ' Fale com o escritório pelo WhatsApp.'
         faq = [{'q': f'Quem mora em {n} precisa ir até {cid}?',
                 'a': (f'<p>Não necessariamente. A conversa pode ser on-line, por vídeo ou telefone, e os documentos podem ser enviados pelo WhatsApp' + (' ou por e-mail' if c.get('email') else '') + '. '
                       if online else '<p>') + (f'Para o atendimento presencial, o endereço do escritório é {end}, a cerca de {dk} km de {n} em linha reta.</p>' if c.get('rua') else f'O escritório fica em {cid}, a cerca de {dk} km de {n} em linha reta.</p>')},
                {'q': f'Como marcar o atendimento estando em {n}?',
                 'a': f'<p>Pelo WhatsApp {c.get("tel_fmt") or ""}: você conta em poucas linhas o que aconteceu e o escritório combina o dia e o horário' + (f' ({c["horario"][0].lower() + c["horario"][1:]})' if c.get('horario') else '') + '.</p>'}]
-        if ns: faq.append({'q': f'Quais assuntos o escritório atende para quem mora em {n}?', 'a': f'<p>{lista_e(ns)}, com a mesma atenção dada a quem é de {cid}.</p>'})
+        if ns: faq.append({'q': f'Quais assuntos o escritório atende para quem mora em {n}?', 'a': f'<p>{lista_e([x if x.lower().startswith(("direito", "advocacia")) or " " in x else "Direito " + ("do " if x.lower() in ("consumidor", "trabalho") else "") + x for x in ns])}, com a mesma atenção dada a quem é de {cid}.</p>'})
         blocos = [{'k': 'cidade-dados', 'olho': 'Distância e acesso', 'h2': f'De {n} até o escritório', 'cidade': n, 'ps': [], 'lis': [], 'faq': [], 'html': ''},
                   {'k': 'cartoes', 'olho': 'Áreas de atuação', 'h2': f'O que o escritório atende para quem mora em {n}', 'ps': [], 'lis': [], 'faq': [], 'html': '',
                    'itens': [{'t': a['nome'], 'd': a.get('lead') or '', 'rota': a['rota']} for a in areas]},
                   {'k': 'funil', 'olho': 'Comece por aqui', 'h2': f'Qual é a sua situação?', 'ps': ['Escolha a frase que mais se parece com o seu caso. Em poucas respostas, a mensagem para o escritório já sai pronta.'], 'lis': [], 'faq': [], 'html': ''},
                   {'k': 'faq', 'olho': 'Dúvidas', 'h2': f'Dúvidas de quem mora em {n}', 'ps': [], 'lis': [], 'faq': faq, 'html': ''},
                   {'k': 'chamada', 'olho': 'Atendimento', 'h2': f'Fale com o escritório sem sair de {n}' if online else f'Fale com o escritório', 'ps': [f'Conte em poucas linhas o que aconteceu. O escritório responde e combina a conversa' + (' presencial em ' + cid + ' ou on-line.' if online else ' em ' + cid + '.')], 'lis': [], 'faq': [], 'html': ''}]
-        p = {'tipo': 'cidade', 'rota': r, 'h1': h1, 'title': (lambda t_, c_: t_ if len(t_) <= 60 else (f'Advogado para {n} | {c_.get("curta") or c_["nome"]}' if len(f'Advogado para {n} | {c_.get("curta") or c_["nome"]}') <= 60 else f'Advogado para {n}: atendimento presencial e on-line'[:60].rstrip(' e')))(f'Advogado para {n} | {c["nome"]}', c), 'desc': desc[:158], 'lead': lead, 'olho': 'Onde atende',
+        p = {'tipo': 'cidade', 'rota': r, 'h1': h1, 'title': (lambda t_, c_: t_ if len(t_) <= 60 else (f'Advogado para {n} | {c_.get("curta") or c_["nome"]}' if len(f'Advogado para {n} | {c_.get("curta") or c_["nome"]}') <= 60 else (f'Advogado para {n}: atendimento presencial e on-line' if len(f'Advogado para {n}: atendimento presencial e on-line') <= 60 else f'Advogado para {n}: presencial e on-line'[:60].rsplit(' ', 1)[0])))(f'Advogado para {n} | {c["nome"]}', c), 'desc': desc[:158], 'lead': lead, 'olho': 'Onde atende',
              'pontos': [f'{dk} km até o escritório, em linha reta'] + (['Atendimento on-line por vídeo ou telefone'] if online else []) + ['Documentos pelo WhatsApp'],
              'foto': None, 'blocos': blocos, 'gerada': True, 'wa': f'{c.get("ola") or "Olá!"} Moro em {n} e gostaria de falar com o escritório.'}
         fp = next((x.get('foto') for x in M['paginas'] if x['tipo'] == 'cidade' and x.get('foto')), None)

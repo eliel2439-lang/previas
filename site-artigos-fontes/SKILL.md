@@ -132,3 +132,7 @@ administrativo, bancário, civil, condominial, consumidor, criminal, digital, em
 - A coleta das dúvidas reais pela extensão do Chrome está descrita, mas ainda não foi feita num cliente de verdade.
 - O diagnóstico de cara de IA pode deixar passar vício que não está na lista.
 - Imagens dentro do artigo não existem aqui.
+
+## Fontes oficiais (01/jan/2027)
+A lista de fontes do artigo junta todos os artigos de lei citados da mesma lei numa linha ("CDC: arts. 6º, VIII; 18, § 1º; 26"). Antes ficava só o último e parecia que o texto inteiro vinha de um artigo.
+

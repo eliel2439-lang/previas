@@ -56,7 +56,7 @@ JS_SIMPLES = r"""() => {
     const fmt = s.matches('header, .capa') ? 'CAPA' : presa ? 'PRESA' : q('textarea, select, input:not([type=hidden]), [data-funil] .fn-op, .fn-op') >= 1 || s.matches('[data-funil]') ? 'FERRAMENTA'
               : q('.om-mapa, .or-radar, iframe') ? 'MAPA' : q('[data-conta], .lei-n') >= 2 ? 'NUMEROS' : cards.length >= 3 ? 'G' + cols : q('details') >= 3 ? 'PERGUNTAS' : fotoG ? 'FOTO'
               : q('ol > li') >= 3 ? 'ETAPAS' : cards.length ? 'C' + cards.length : 'TEXTO';
-    return { c: s.className.split(' ').slice(0, 4).join(' '), bg: cs.backgroundColor, fotoFundo, fmt, h: Math.round(r.height), dq: s.hasAttribute('data-dq') || !!s.querySelector('[data-dq]') }; });
+    return { c: s.className.split(' ').slice(0, 4).join(' '), bg: cs.backgroundColor, fotoFundo, fmt, h: Math.round(r.height), sep: !!(s.previousElementSibling && s.previousElementSibling.matches('figure.pf-faixa') && vis(s.previousElementSibling) && s.previousElementSibling.getBoundingClientRect().height > 120), dq: s.hasAttribute('data-dq') || !!s.querySelector('[data-dq]') }; });
   const capa = pgs.querySelector('.capa'); let prof = null;
   if (capa) { const els = [...capa.querySelectorAll('*')];
     prof = { tresD: els.some(e => { const c = getComputedStyle(e); return c.perspective !== 'none' || /matrix3d/.test(c.transform) || c.transformStyle === 'preserve-3d'; }) || !!capa.querySelector('[data-tilt]'),
@@ -68,6 +68,7 @@ def simples(d, onde, add, interna=False):
     """o que o Eliel chama de simples: fundo igual em seções vizinhas, três blocos seguidos no mesmo formato, capa chapada, página interna com menos de dois destaques"""
     S = d.get('secs') or []
     for a, b in zip(S, S[1:]):
+        if b.get('sep'): continue   # entre as duas há uma faixa de foto de largura inteira: não são vizinhas de fundo igual
         if a['bg'] == b['bg'] and not a['fotoFundo'] and not b['fotoFundo'] and 'capa' not in a['c'] and 'pcab' not in a['c'] and 'CAPA' not in (a['fmt'], b['fmt']):
             add('falha', f'{onde}: duas seções seguidas com o mesmo fundo ({a["c"].split(" ")[1] if " " in a["c"] else a["c"]} e {b["c"].split(" ")[1] if " " in b["c"] else b["c"]}): faltou alternar as faixas')
             break

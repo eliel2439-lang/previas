@@ -72,7 +72,7 @@ if not reusa:
         rc, out = roda(py + c)
         if rc: para(os.path.basename(c[0]) + ': ' + out[-600:])
     # áreas do cliente e o que ele marcou no Formulário de Estruturação (site enxuto, pouco texto, partes da home, fotos sem rosto)
-    if E.get('areas') or E.get('estrutura'):
+    if True:   # 01/jan/2027: roda sempre. Sem a lista de áreas o passo era pulado e as páginas de apoio dos modelos novos (primeira consulta, áreas de atuação, documentos) ficavam no site com blocos crus
         import shutil as _sh; _sh.copy(f'{TR}/modelo.json', f'{TR}/modelo-da-area.json')   # como saiu do modelo, antes das áreas e da estrutura do cliente
         rc, out = roda(py + [f'{AQUI}/estrutura.py', o.entrada, f'{TR}/modelo.json', '--trabalho', TR, '--montado', A], timeout=590)
         print(out.strip())
