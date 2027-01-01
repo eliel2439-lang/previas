@@ -35,7 +35,8 @@
     "ue-regime",
     "inv-prazo",
     "her-legitima",
-    "div-direto"
+    "div-direto",
+    "ue-mesmo-sexo"
    ],
    "liga": [
     "divorcio-cartorio",
@@ -216,7 +217,9 @@
     "guarda-terceiro",
     "guarda-informacao",
     "guarda-provisoria",
-    "guarda-maior-incapaz"
+    "guarda-maior-incapaz",
+    "guarda-cidade-base",
+    "pais-mudanca-municipio"
    ],
    "liga": [
     "visitas-convivencia",
@@ -250,7 +253,9 @@
     "pais-poder",
     "guarda-descumprir",
     "guarda-informacao",
-    "guarda-provisoria"
+    "guarda-provisoria",
+    "guarda-cidade-base",
+    "pais-mudanca-municipio"
    ],
    "liga": [
     "guarda-compartilhada",
@@ -391,7 +396,8 @@
     "reg-parcial-entra",
     "div-cartorio",
     "her-companheiro",
-    "reg-70-escritura"
+    "reg-70-escritura",
+    "ue-mesmo-sexo"
    ],
    "liga": [
     "regimes-de-bens",
@@ -664,7 +670,8 @@
     "ue-conceito",
     "ue-regime",
     "her-transmite",
-    "her-necessarios"
+    "her-necessarios",
+    "ue-mesmo-sexo"
    ],
    "liga": [
     "uniao-estavel",

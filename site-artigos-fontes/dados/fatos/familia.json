@@ -562,7 +562,7 @@
    "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
    "conferido": "2027-01-01",
    "nums": [],
-   "obs": "O texto da lei fala em homem e mulher; a união entre pessoas do mesmo sexo foi reconhecida pelo STF (a conferir antes de citar).",
+   "obs": "Citar junto com ue-mesmo-sexo (STF, ADI 4277).",
    "status": "ok"
   },
   {
@@ -934,18 +934,52 @@
    "nums": [],
    "obs": "Os requisitos de cada tipo não foram lidos: não descrever como se faz cada um.",
    "status": "ok"
+  },
+  {
+   "id": "ue-mesmo-sexo",
+   "t": "O Supremo Tribunal Federal reconheceu, em 2011, a união estável entre pessoas do mesmo sexo como entidade familiar, com os mesmos direitos e deveres da união estável entre homem e mulher.",
+   "lei": "STF, ADI 4277 e ADPF 132",
+   "arts": [
+    "1.723"
+   ],
+   "fonte": "https://noticias.stf.jus.br/postsnoticias/decisao-do-stf-que-reconheceu-uniao-homoafetiva-completa-15-anos/",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "guarda-cidade-base",
+   "t": "Na guarda compartilhada, a cidade considerada base de moradia dos filhos é a que melhor atende aos interesses deles.",
+   "lei": "Código Civil, art. 1.583, § 3º",
+   "arts": [
+    "1.583"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
+  },
+  {
+   "id": "pais-mudanca-municipio",
+   "t": "Cabe aos dois pais consentir com a mudança de residência permanente do filho para outro município.",
+   "lei": "Código Civil, art. 1.634",
+   "arts": [
+    "1.634"
+   ],
+   "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "conferido": "2027-01-01",
+   "nums": [],
+   "obs": "",
+   "status": "ok"
   }
  ],
  "pendencias": [
   {
    "id": "p-cnj-cartorio",
    "assunto": "Divórcio em cartório com filhos menores (regra atual do CNJ)",
-   "porque": "Inventário com menor já foi conferido (Res. 571/2024). Para o divórcio só há a notícia do CNJ; falta ler o artigo da resolução."
-  },
-  {
-   "id": "p-stf-mesmo-sexo",
-   "assunto": "União estável entre pessoas do mesmo sexo",
-   "porque": "Reconhecida pelo STF; falta a fonte oficial para citar."
+   "porque": "Inventário com menor já foi conferido (Res. 571/2024). Para o divórcio só há a notícia do CNJ; falta ler o artigo da resolução. Em 01/01/2027 o site de atos do CNJ não abriu pela leitura de página (duas tentativas)."
   },
   {
    "id": "p-l15479-data",
@@ -955,7 +989,7 @@
   {
    "id": "p-ap-medidas",
    "assunto": "Lista atual das medidas do art. 6º da Lei 12.318/2010 depois da Lei 14.340/2022",
-   "porque": "A leitura automática da página ficou ambígua sobre qual inciso foi revogado."
+   "porque": "A leitura automática da página ficou ambígua sobre qual inciso foi revogado. Relido em 01/01/2027: a página do Planalto mostra dois incisos VII e não deixa claro qual foi revogado."
   }
  ]
 }

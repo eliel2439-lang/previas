@@ -6,8 +6,8 @@ import sys, os, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comum import *
 ap = argparse.ArgumentParser(); ap.add_argument('cliente'); ap.add_argument('--saida', required=True); ap.add_argument('--area'); ap.add_argument('--so'); ap.add_argument('--quantos', type=int)
-a = ap.parse_args(); C = le(a.cliente); R = regras(); cod = cod_cliente(C); N = a.quantos or R['artigos_por_site']
-ars = [a.area] if a.area else [x for x in dict.fromkeys(area_do_cliente(n) for n in (C.get('areas') or [C.get('area', '')])) if x]
+a = ap.parse_args(); C = cliente(le(a.cliente)); R = regras(); cod = cod_cliente(C); N = a.quantos or R['artigos_por_site']
+ars = [a.area] if a.area else [x for x in dict.fromkeys(area_do_cliente(n) for n in C['areas']) if x]
 if not ars: raise SystemExit('Nenhuma área do cliente tem mapa de artigos ainda. Áreas com mapa: ' + ', '.join(areas()))
 antiga = le(os.path.join(a.saida, 'pauta.json')) if os.path.exists(os.path.join(a.saida, 'pauta.json')) else None
 fixo = {x['id']: x for x in antiga['artigos']} if antiga and antiga.get('cod') == cod else {}      # o mesmo cliente, de novo, mantém ângulo e formato
@@ -45,7 +45,7 @@ for ar in ars:
                       fatos=[dict(id=x['id'], fato=x['t'], lei=x['lei'], cuidado=x.get('obs') or '') for x in fs], liga=[l for l in art['liga'] if l in ids],
                       tamanho='2000 a 2800 palavras' if art['papel'] == 'principal' else '1200 a 1900 palavras', arquivo=f"artigos/{art['id']}.md"))
 cli = {k: C.get(k) for k in ('nome', 'advogado', 'oab', 'cidade', 'uf', 'cidades_atendidas', 'areas', 'servicos', 'online', 'sobre', 'genero', 'pratica') if C.get(k)}
-grava(os.path.join(a.saida, 'pauta.json'), dict(cliente=cli, cod=cod, teste=re.sub(r'\D', '', str(C.get('telefone', ''))).endswith('900000000') and not os.environ.get('GRAVA_TESTE'), hoje=str(datetime.date.today()), artigos=P, avisos=avisos))
+grava(os.path.join(a.saida, 'pauta.json'), dict(cliente=cli, cod=cod, teste=bool(re.search(r'9000000\d\d$', re.sub(r'\D', '', str(C.get('telefone', ''))))) and not os.environ.get('GRAVA_TESTE'), hoje=str(datetime.date.today()), artigos=P, avisos=avisos))
 os.makedirs(os.path.join(a.saida, 'artigos'), exist_ok=True)
 if not C.get('pratica'):
     open(os.path.join(a.saida, 'perguntas-para-o-advogado.md'), 'w', encoding='utf-8').write('# Perguntas para o advogado (opcional)\n\nAs respostas entram nos artigos como "Na prática do escritório", com as palavras dele. Sem resposta, os artigos saem sem essa parte: nada é inventado.\n\n' + '\n'.join(f"{i}. Sobre {x['busca']}: qual é a dúvida que mais chega ao escritório e o que o senhor costuma orientar primeiro?" for i, x in enumerate(P, 1)) + '\n\nGravar as respostas na entrada, em "pratica": {"id-do-artigo": "resposta"}.\n')

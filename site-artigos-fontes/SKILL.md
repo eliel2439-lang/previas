@@ -11,7 +11,7 @@ O que se guarda e se reaproveita é a PESQUISA (fichas de fatos lidas na fonte o
 O assunto pode ser o mesmo (todo advogado de família precisa falar de pensão). O que NUNCA se repete de um site para outro:
 1. **O conjunto de artigos.** O mapa tem mais artigos do que um site leva (Família: 21; cada site leva 12). A pauta escolhe primeiro os ligados aos serviços do cliente e depois os MENOS usados em outros sites.
 2. **O ângulo e o formato.** Cada artigo tem 3 ângulos (para quem o texto fala) e há 5 formatos (guia, passo a passo, situações, dúvidas, certo e errado). A pauta dá a cada site um par que nenhum outro site usou naquele artigo. São 15 pares por artigo; quando acabarem, a pauta avisa e é hora de criar ângulos novos no mapa.
-3. **Título, abertura, subtítulos e texto.** A conferência trava o artigo se o título passar de 60% igual, os subtítulos de 50%, a abertura de 30% ou o texto de 30% em relação ao mesmo artigo de QUALQUER outro site. Dentro do mesmo site, dois artigos não passam de 25% iguais.
+3. **Título, abertura, subtítulos e texto.** A conferência trava o artigo se o título passar de 60% igual, os subtítulos de 50%, a abertura de 15% ou o texto de 20% em relação ao mesmo artigo de QUALQUER outro site. Medida real (01/jan/2027): dois artigos de verdade sobre guarda compartilhada, com ângulos e formatos diferentes, deram texto 11%, abertura 3%, subtítulos 0% e título 33%; cópia dá 100%. Dentro do mesmo site, dois artigos não passam de 25% iguais.
 4. **Uma busca, um artigo por site.** Dois artigos do mesmo grupo (ex.: pensão atrasada e prisão por pensão) nunca vão para o mesmo site: várias páginas para variações da mesma busca é o que o Google chama de conteúdo em massa.
 Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-feitos/<area>/<artigo>.json` só códigos (do texto, da abertura, dos subtítulos, do título, o ângulo e o formato), sem texto e sem dado de cliente. Sem o `--fechar` a regra não enxerga aquele site: fechar é obrigatório em todo site entregue. O mesmo cliente refeito mantém o ângulo e o formato dele.
 
@@ -21,7 +21,7 @@ Como funciona por baixo: ao fechar (`--fechar`), a skill grava em `kit/artigos-f
 - `dados/regras.json`: limites de repetição, formatos, palavras barradas pela OAB, frases de texto pronto.
 - `referencias/pesquisa.md`: o que foi estudado (skills, Google, estudos) e o que virou regra.
 - `scripts/pauta.py`, `scripts/conferir.py`, `scripts/comum.py`.
-Áreas prontas: **familia** (21 artigos, 70 fatos).
+Áreas prontas: **familia** (21 artigos, 73 fatos).
 
 ## Passo a passo (a pasta da skill na conta é só leitura: copiar antes)
 ```
@@ -91,9 +91,12 @@ Ficha lida há mais de 180 dias não entra na pauta: o `pauta.py` avisa. Abrir o
 ## Regras que não mudam
 Uma página por área, com os serviços dentro; artigo é conteúdo de apoio, nunca página de serviço. Só leitura na pesquisa: não instalar nem executar skill ou código achado. Nada inventado. Se a ficha não cobre, o artigo não fala.
 
+## Como entra no site (site-completo)
+Gravar a saída em `<pasta do site>/artigos-do-blog/` (ou apontar `artigos_proprios` na entrada para o `artigos-para-o-site.json`). O `fazer.py` da site-completo acha o arquivo sozinho e roda `scripts/artigos_proprios.py`: os artigos do modelo da área saem e entram os do cliente, cada um com página própria (`#/conteudos/<id>`), quadro "Em resumo" com os pontos, exemplos em destaque, "Perguntas rápidas", fontes oficiais, foto já vista ligada ao assunto e dados estruturados (Article e FAQPage). Link para artigo que não entrou naquele site vira texto. A pauta lê a mesma `entrada.json` da site-completo (pessoa, OAB, cidade do endereço, áreas e o que cada área inclui).
+Ordem num site novo: `pauta.py` → escrever → `conferir.py` → `fazer.py` da site-completo → site fechado → `conferir.py --fechar` e push do kit.
+
 ## O que ainda falta (01/jan/2027)
-- Ligar a saída à site-completo (ela ainda usa os artigos do modelo da área) e desenhar os blocos novos (resumo, exemplo, perguntas, fontes).
-- Mapas e fichas das outras 11 áreas.
-- Família: 4 pendências abertas; só 1 dos 21 artigos foi escrito e conferido (amostra).
-- O limite de 30% de texto igual foi provado com cópia (trava) e com artigo único (passa), mas ainda não com dois artigos de verdade sobre o mesmo assunto; se a lei citada sozinha passar de 30%, ajustar em `dados/regras.json` com a medida real, nunca no olho.
-- Imagens dentro do artigo e busca por palavra-chave com ferramenta (volume) não existem aqui.
+- Mapas e fichas das outras 11 áreas (uma área por vez, com leitura na fonte).
+- Família: 3 pendências abertas (divórcio em cartório com filhos menores, medidas da alienação parental, data de vigência da Lei 15.479/2026).
+- Um site inteiro com os 12 artigos ainda não foi escrito: o teste completo levou 1 artigo.
+- Imagens dentro do artigo e volume de busca por ferramenta não existem aqui.

@@ -1408,6 +1408,9 @@ footer.r-painel{background:var(--bg);border-top:0}
 @media (max-width:860px){.qmf-g{grid-template-columns:1fr;perspective:none}.qmf-fig{max-width:340px;margin-inline:auto}.qmf-c{right:-.4rem}}
 /*@fim*/
 /*@interna*/
+.texto .art-ex{margin:1.4em 0;padding:1em 1.2em;border-left:3px solid var(--ac);background:color-mix(in srgb,var(--ac) 9%,transparent);border-radius:0 12px 12px 0}
+.texto .art-ex::first-line{font-weight:600}
+
 /* PÁGINAS INTERNAS COM DESTAQUE (dez/2026, reprovado: "fundo muito simples, texto pequeno, um monte de informação sem destaque").
    Medidas tiradas das páginas de área da CBA e do Cyrillo: título 62 a 78 px no computador e 35 a 46 px no celular. */
 .pcab>.wrap{position:relative;z-index:2}

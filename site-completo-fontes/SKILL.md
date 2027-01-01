@@ -98,6 +98,9 @@ Olho a folha `prints/fotos-de-banco.jpg` foto por foto (as NOVAS). Fora do assun
 ### Locais das cidades
 A 1ª passada lista em `textos/locais-para-pesquisar.json` os fóruns, Justiça do Trabalho e INSS que faltam. Pesquiso no site oficial e gravo com o link da fonte; depois `python3 scripts/locais.py enviar`. Sem fonte oficial, não entra.
 
+## 2b. Artigos escritos para o cliente (skill site-artigos, 01/jan/2027)
+Se existir `<pasta do site>/artigos-do-blog/artigos-para-o-site.json` (ou `artigos_proprios` na entrada), o `fazer.py` roda `scripts/artigos_proprios.py` antes da montagem: os artigos do modelo da área saem e entram os escritos para este cliente pela skill site-artigos (conferidos na lei e diferentes dos de qualquer outro site), cada um com página `#/conteudos/<id>`, quadro "Em resumo", exemplos em destaque (`art-ex` no pecas.css), "Perguntas rápidas", fontes oficiais, foto já vista ligada ao assunto e dados estruturados. Sem esse arquivo, nada muda: ficam os artigos do modelo. Os artigos próprios não passam pela reescrita.
+
 ## 3. Como o site deixa de ser igual aos outros
 Quatro camadas, da mais barata para a mais forte. O padrão da seção 1 não muda em nenhuma.
 1. **Peças** (`PECAS` no compor.py, tabela em `referencias/pecas.md`): cada lugar da página tem algumas versões; entra a menos usada, diferente do site anterior.

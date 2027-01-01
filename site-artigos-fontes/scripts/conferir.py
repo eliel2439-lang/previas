@@ -111,7 +111,9 @@ for A in PT['artigos']:
         corpo_h = ''.join(f'<section{cls.get(chave(b["h2"] or ""), "")}>' + (f'<h2>{html.escape(b["h2"])}</h2>' if b['h2'] else '') + ''.join(par(x) for x in b['ps']) + '</section>' for b in B)
         fontes = list({x['fonte']: dict(lei=x['lei'], url=x['fonte']) for x in usados}.values())
         corpo_h += '<section class="art-fontes"><h2>Fontes oficiais</h2><ul>' + ''.join(f'<li><a href="{html.escape(x["url"])}" rel="noopener">{html.escape(x["lei"])}</a></li>' for x in fontes) + f'</ul><p>Texto revisado em {html.escape(cab.get("revisado", ""))}. Traz a regra geral da lei e não substitui a análise do caso.</p></section>'
-        item['site'] = dict(rota=A['id'], t=t, descricao=d, resumo=cab.get('resumo', d), area=mapa(A['area'])['nome'], autor=aut, revisado=cab.get('revisado'), html=corpo_h,
+        meio = ''.join((f'<h2>{html.escape(b["h2"])}</h2>' if b['h2'] else '') + ''.join(par(x) for x in b['ps']) for b in B if not (b['h2'] and chave(b['h2']) in ('em poucas palavras', 'perguntas rapidas')))
+        item['site'] = dict(rota=A['id'], t=t, descricao=d, resumo=cab.get('resumo', d), area=mapa(A['area'])['nome'], busca=A['busca'], autor=aut, revisado=cab.get('revisado'), html=corpo_h,
+                            pontos=[l[2:] for l in itens], corpo_html=meio, rapidas=[dict(q=q, a=limpo(r_)) for q, r_ in qs], palavras=n,
                             faq=[dict(q=q, a=limpo(r_)) for q, r_ in qs] + [dict(q=b['h2'], a=limpo(b['ps'][0])) for b in perg if b['ps']][:4], fontes=fontes)
     rel.append(item)
 ok = [x for x in rel if x.get('ok')]

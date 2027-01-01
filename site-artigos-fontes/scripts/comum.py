@@ -24,6 +24,18 @@ def trigramas(t):
     w = chave(t).split(); return {' '.join(w[i:i + 3]) for i in range(len(w) - 2)}
 def codigos(t): return sorted({hashlib.sha1(x.encode()).hexdigest()[:10] for x in trigramas(t)})
 def cod_cliente(c): return hashlib.sha1(re.sub(r'\D', '', str(c.get('telefone') or c.get('nome') or '')).encode() or b'x').hexdigest()[:12]
+def cliente(E):
+    """lê a entrada.json da site-completo (ou uma ficha simples) e devolve os dados que os artigos usam"""
+    C = dict(E); ars = E.get('areas') or ([E['area']] if E.get('area') else [])
+    C['areas'] = [a['nome'] if isinstance(a, dict) else str(a) for a in ars]
+    C['servicos'] = [x if isinstance(x, str) else str(x.get('nome') or '') for x in (E.get('servicos') or [])] + [i for a in ars if isinstance(a, dict) for i in (a.get('inclui') or [])]
+    C['advogado'] = E.get('advogado') or E.get('pessoa') or ''
+    oab = str(E.get('oab') or '')
+    C['oab'] = oab if 'OAB' in oab.upper() else (f"OAB/{E.get('oab_uf')} {oab}" if oab and E.get('oab_uf') else oab)
+    if not E.get('cidade') and E.get('endereco'):
+        m = re.search(r'-\s*([^-,]+?)\s*-\s*([A-Z]{2})\b', str(E['endereco']))
+        if m: C['cidade'], C['uf'] = m.group(1).strip(), m.group(2)
+    return C
 def regras(): return le(os.path.join(RAIZ, 'dados', 'regras.json'))
 def banco(area, aid):
     p = os.path.join(KIT, 'artigos-feitos', area, aid + '.json'); return le(p) if os.path.exists(p) else {}

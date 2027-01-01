@@ -1,5 +1,5 @@
 {
- "parecido_max": 0.3,
+ "parecido_max": 0.2,
  "oab": [
   "o melhor escritório",
   "a melhor advogada",
@@ -58,7 +58,7 @@
   "sem dúvida",
   "imagine a seguinte situação"
  ],
- "abertura_max": 0.3,
+ "abertura_max": 0.15,
  "subtitulos_max": 0.5,
  "titulo_max": 0.6,
  "mesmo_site_max": 0.25,

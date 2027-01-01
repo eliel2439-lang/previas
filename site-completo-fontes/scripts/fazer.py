@@ -122,6 +122,13 @@ try: tema = json.loads(out[out.find('{'):out.rfind('}') + 1])
 except Exception: tema = {}
 json.dump(tema, open(f'{TR}/tema.json', 'w', encoding='utf-8'), ensure_ascii=False)
 marca('cor e fonte pela logo')
+# 3b. artigos escritos para este cliente (skill site-artigos): entram no lugar dos artigos do modelo da área
+art_linha = ''
+_ap = E.get('artigos_proprios') or (f'{S}/artigos-do-blog/artigos-para-o-site.json' if os.path.exists(f'{S}/artigos-do-blog/artigos-para-o-site.json') else None)
+if _ap and os.path.exists(_ap):
+    rc_a, out_a = roda(py + [f'{AQUI}/artigos_proprios.py', f'{TR}/modelo.json', _ap, '--semente', str(int(re.sub(r'\D', '', str(E.get('telefone') or '7'))[-6:] or 7))])
+    art_linha = (out_a.strip().splitlines() or [''])[-1]; print(art_linha)
+    marca('artigos do cliente')
 # 4. montagem pelas peças
 cmdc = py + [f'{AQUI}/compor.py', f'{TR}/modelo.json', f'{S}/index.html', '--tema', f'{TR}/tema.json', '--reserva', A] + (['--fotos', ','.join(fotos)] if fotos else []) + (['--logo', logo] if logo else [])
 if o.forcar: cmdc += ['--forcar', o.forcar]
