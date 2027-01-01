@@ -261,6 +261,7 @@
     "abrir_nao_lidas": [
       "Gustavo11"
     ],
+    "pedidos": { "ativo": true, "grupos": ["Raquel", "Marcos", "Rafisa"], "espera_seg": 15, "foto": true },
     "financeiro": {
       "ativo": true,
       "grupo": "Financeiro",
